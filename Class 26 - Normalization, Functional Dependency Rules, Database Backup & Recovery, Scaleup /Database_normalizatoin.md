@@ -479,6 +479,7 @@ Follow these steps:
 <img width="1097" height="727" alt="image" src="https://github.com/user-attachments/assets/73b260f8-1116-4668-a46c-e6acaeab94f8" />
 <img width="1231" height="602" alt="image" src="https://github.com/user-attachments/assets/585e9ae4-91a5-4434-a487-5ed99e297ba4" />
 <img width="1128" height="588" alt="image" src="https://github.com/user-attachments/assets/cb379945-e484-4a5a-a57d-9faf0aaa44f5" />
+<img width="556" height="359" alt="image" src="https://github.com/user-attachments/assets/ac88fa76-20b0-436c-8c12-5bab7b40324c" />
 
 ## 4. Example 1: Calculate A⁺
 
@@ -686,6 +687,197 @@ AB⁺ = {A, B, C, D, E}
 Because A⁺ contains all attributes of R, and A is minimal.
 
 ---
+
+# Decomposition Method in DBMS
+
+## 1. Definition
+
+**English Definition:**
+
+Decomposition is the process of dividing a large database relation (table) into two or more smaller relations (tables) to reduce data redundancy, eliminate database anomalies, and maintain data consistency.
+
+**বাংলা অর্থ:**
+
+Decomposition হলো একটি বড় Database Table-কে একাধিক ছোট Table-এ বিভক্ত করার প্রক্রিয়া, যাতে Data Redundancy কমানো যায়, Database Anomalies দূর করা যায় এবং Data Consistency বজায় থাকে।
+
+**Simple English:**
+
+Breaking a large table into smaller tables is called Decomposition.
+
+## 2. Why is Decomposition Needed?
+
+The main purposes of decomposition are:
+
+1. **Reduce Data Redundancy:** Avoid storing the same data repeatedly.
+2. **Avoid Update Anomaly:** Prevent problems when updating duplicate data.
+3. **Avoid Insertion Anomaly:** Allow inserting data without requiring unrelated information.
+4. **Avoid Deletion Anomaly:** Prevent accidental loss of important information.
+5. **Improve Database Design:** Make database tables more organized.
+
+## 3. Example of Decomposition
+
+Suppose we have the following Student table:
+
+### Before Decomposition
+
+| Student_ID | Student_Name | Dept_ID | Dept_Name |
+|---|---|---|---|
+| 101 | Mamun | D01 | CSE |
+| 102 | Rahim | D01 | CSE |
+| 103 | Karim | D02 | ICT |
+| 104 | Hasan | D02 | ICT |
+
+**Problem:** Dept_Name is repeated multiple times, causing data redundancy.
+
+### After Decomposition
+
+We divide the original table into two smaller tables.
+
+**Student Table**
+
+| Student_ID | Student_Name | Dept_ID |
+|---|---|---|
+| 101 | Mamun | D01 |
+| 102 | Rahim | D01 |
+| 103 | Karim | D02 |
+| 104 | Hasan | D02 |
+
+**Department Table**
+
+| Dept_ID | Dept_Name |
+|---|---|
+| D01 | CSE |
+| D02 | ICT |
+
+Here:
+- `Student_ID` is the Primary Key of the Student table.
+- `Dept_ID` is the Primary Key of the Department table.
+- `Dept_ID` in the Student table is a Foreign Key.
+
+### Decomposition Process
+
+```text
+           Original Table
+                 |
+                 |
+            Decomposition
+                 |
+          -----------------
+          |               |
+     Student Table   Department Table
+          |               |
+     Student_ID        Dept_ID
+     Student_Name      Dept_Name
+     Dept_ID
+```
+
+## 4. Types / Properties of Decomposition
+
+Two important properties of decomposition are:
+
+### A. Lossless Join Decomposition
+
+**English Definition:**
+
+A decomposition is called Lossless Join Decomposition if we can reconstruct the original relation by joining the decomposed relations without losing any information or generating extra (spurious) tuples.
+
+**বাংলা অর্থ:**
+
+একটি Table-কে একাধিক ছোট Table-এ ভাগ করার পর JOIN করে যদি আগের Original Table-টি সম্পূর্ণভাবে ফিরে পাওয়া যায় এবং কোনো অতিরিক্ত বা ভুল Record তৈরি না হয়, তাহলে তাকে Lossless Join Decomposition বলে।
+
+**Example:**
+
+We can join the Student and Department tables using `Dept_ID` to reconstruct the original table.
+
+```sql
+SELECT
+    S.Student_ID,
+    S.Student_Name,
+    S.Dept_ID,
+    D.Dept_Name
+FROM Student S
+JOIN Department D
+    ON S.Dept_ID = D.Dept_ID;
+```
+
+**Characteristics:**
+- No information is lost.
+- No spurious tuples are generated.
+- Original relation can be reconstructed correctly.
+
+### B. Lossy Join Decomposition
+
+**English Definition:**
+
+A decomposition is called Lossy Join Decomposition if joining the decomposed relations does not produce exactly the original relation. It may generate spurious tuples or lose information.
+
+**বাংলা অর্থ:**
+
+Decomposition করার পর ছোট Table-গুলো JOIN করলে যদি Original Table-এর সঠিক তথ্য পাওয়া না যায় অথবা অতিরিক্ত ভুল Record তৈরি হয়, তাহলে তাকে Lossy Join Decomposition বলে।
+
+**Characteristics:**
+- Original relation cannot be reconstructed exactly.
+- May generate spurious tuples.
+- May result in incorrect information.
+
+## 5. Lossless vs Lossy Decomposition
+
+| Lossless Decomposition | Lossy Decomposition |
+|---|---|
+| No information is lost. | Information may be lost. |
+| No spurious tuples are generated. | May generate spurious tuples. |
+| Original relation can be reconstructed correctly. | Original relation cannot be reconstructed exactly. |
+| It is a desirable property. | It is an undesirable property. |
+
+## 6. Condition for Lossless Join Decomposition
+
+Suppose a relation `R` is decomposed into two relations `R1` and `R2`.
+
+The binary decomposition is lossless if:
+
+**Condition:**
+
+```text
+(R1 ∩ R2) → R1
+
+OR
+
+(R1 ∩ R2) → R2
+```
+
+In other words:
+
+The common attributes between R1 and R2 must functionally determine all attributes of at least one of the decomposed relations.
+
+**Simple English:**
+
+The common attribute must be a Super Key (or contain a Candidate Key) of at least one decomposed relation.
+
+**বাংলা অর্থ:**
+
+দুটি Decomposed Table-এর Common Attribute দিয়ে যদি অন্তত একটি Table-এর সম্পূর্ণ Record uniquely identify করা যায়, তাহলে Decomposition Lossless হবে।
+
+## 7. Dependency Preservation
+
+**English Definition:**
+
+A decomposition is called Dependency Preserving if all functional dependencies of the original relation can be enforced without joining the decomposed relations.
+
+**বাংলা অর্থ:**
+
+Original Table-এর Functional Dependencies যদি ছোট ছোট Table-এর মধ্যেই আলাদাভাবে যাচাই ও বজায় রাখা যায় এবং JOIN করার প্রয়োজন না হয়, তাহলে তাকে Dependency Preservation বলে।
+
+**Important Points:**
+- Functional dependencies should be preserved.
+- No need to join tables to check the dependencies.
+- Helps maintain database consistency.
+
+## 8. Properties of Good Decomposition
+
+A good decomposition should ideally satisfy:
+
+1. **Lossless Join Property:** The original relation can be reconstructed without losing information or generating spurious tuples.
+2. **Dependency Preservation:** All functional dependencies can be maintained without joining tables.
 
 
 
