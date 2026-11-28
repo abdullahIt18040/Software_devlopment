@@ -418,5 +418,274 @@ Therefore:
    - Database Normalization.
 
 ---
+# Attribute Closure in DBMS
+
+## 1. Definition
+
+**English Definition:**
+
+Attribute Closure is the set of all attributes that can be functionally determined by a given attribute or a set of attributes using a given set of Functional Dependencies (FDs).
+
+**Simple English:**
+
+Attribute Closure helps us find all attributes that can be determined from a particular attribute or attribute set.
+
+**বাংলা অর্থ:**
+
+কোনো নির্দিষ্ট Attribute বা Attribute Set থেকে প্রদত্ত Functional Dependencies ব্যবহার করে যেসব Attribute নির্ণয় করা যায়, তাদের সমষ্টিকে Attribute Closure বলে।
+
+**Notation:**
+
+```text
+X⁺
+```
+
+Here, `X⁺` represents the closure of attribute set X.
+
+---
+
+## 2. Why Do We Need Attribute Closure?
+
+Attribute Closure is used to:
+
+1. Identify Candidate Keys.
+2. Identify Super Keys.
+3. Check Functional Dependencies.
+4. Find all attributes determined by a given attribute set.
+5. Analyze Database Normalization.
+
+---
+
+## 3. Steps to Calculate Attribute Closure
+
+Follow these steps:
+
+1. Initialize the closure with the given attribute set.
+2. Check all given Functional Dependencies.
+3. If the Left-Hand Side (LHS) of an FD is available in the closure, add its Right-Hand Side (RHS).
+4. Repeat the process until no new attributes can be added.
+5. The final set is the Attribute Closure.
+
+**বাংলা ব্যাখ্যা:**
+
+1. প্রথমে প্রদত্ত Attribute দিয়ে Closure শুরু করতে হবে।
+2. সব Functional Dependencies পরীক্ষা করতে হবে।
+3. কোনো FD-এর LHS-এর সব Attribute Closure-এ থাকলে RHS-এর Attribute যোগ করতে হবে।
+4. নতুন Attribute যোগ হওয়া বন্ধ না হওয়া পর্যন্ত প্রক্রিয়াটি চালিয়ে যেতে হবে।
+5. শেষে যে Attribute Set পাওয়া যাবে, সেটিই Attribute Closure।
+
+---
+
+<img width="1097" height="727" alt="image" src="https://github.com/user-attachments/assets/73b260f8-1116-4668-a46c-e6acaeab94f8" />
+<img width="1231" height="602" alt="image" src="https://github.com/user-attachments/assets/585e9ae4-91a5-4434-a487-5ed99e297ba4" />
+<img width="1128" height="588" alt="image" src="https://github.com/user-attachments/assets/cb379945-e484-4a5a-a57d-9faf0aaa44f5" />
+
+## 4. Example 1: Calculate A⁺
+
+Given Relation:
+
+```text
+R(A, B, C, D, E)
+```
+
+Functional Dependencies:
+
+```text
+A → B
+B → C
+AC → D
+D → E
+```
+
+**Question:** Find A⁺.
+
+### Step 1: Initialize
+
+```text
+A⁺ = {A}
+```
+
+### Step 2: Apply A → B
+
+Since A is available, add B.
+
+```text
+A⁺ = {A, B}
+```
+
+### Step 3: Apply B → C
+
+Since B is available, add C.
+
+```text
+A⁺ = {A, B, C}
+```
+
+### Step 4: Apply AC → D
+
+Since both A and C are available, add D.
+
+```text
+A⁺ = {A, B, C, D}
+```
+
+### Step 5: Apply D → E
+
+Since D is available, add E.
+
+```text
+A⁺ = {A, B, C, D, E}
+```
+
+**Final Answer:**
+
+```text
+A⁺ = {A, B, C, D, E}
+```
+
+**Conclusion:**
+
+A⁺ contains all attributes of relation R.
+
+Therefore, A is a Super Key.
+
+Since A is a single attribute, it has no proper non-empty subset. Therefore, A is also a Candidate Key.
+
+---
+
+## 5. Example 2: Calculate AB⁺
+
+Given Relation:
+
+```text
+R(A, B, C, D, E)
+```
+
+Functional Dependencies:
+
+```text
+A → C
+B → D
+CD → E
+```
+
+**Question:** Find AB⁺.
+
+### Step 1: Initialize
+
+```text
+AB⁺ = {A, B}
+```
+
+### Step 2: Apply A → C
+
+```text
+AB⁺ = {A, B, C}
+```
+
+### Step 3: Apply B → D
+
+```text
+AB⁺ = {A, B, C, D}
+```
+
+### Step 4: Apply CD → E
+
+Since both C and D are available, add E.
+
+```text
+AB⁺ = {A, B, C, D, E}
+```
+
+**Final Answer:**
+
+```text
+AB⁺ = {A, B, C, D, E}
+```
+
+Therefore, AB is a Super Key.
+
+### Check Candidate Key
+
+Check the proper subsets of AB:
+
+```text
+A⁺ = {A, C}
+
+B⁺ = {B, D}
+```
+
+Neither A nor B alone determines all attributes.
+
+Therefore, AB is a Candidate Key.
+
+---
+
+## 6. Attribute Closure vs Candidate Key vs Super Key
+
+| Concept | Meaning |
+|---|---|
+| Attribute Closure | Finds all attributes determined by an attribute set. |
+| Super Key | An attribute set that determines all attributes of a relation. |
+| Candidate Key | A minimal Super Key. |
+
+**Important Rules:**
+
+- If X⁺ contains all attributes of R, X is a Super Key.
+- If X is a minimal Super Key, X is a Candidate Key.
+- Every Candidate Key is a Super Key.
+- Every Super Key is not necessarily a Candidate Key.
+
+---
+
+## 7. Important Exam Notes
+
+| Topic | Key Point |
+|---|---|
+| Notation | X⁺ |
+| Input | Attribute Set + Functional Dependencies |
+| Output | Set of functionally determined attributes |
+| Main use | Finding Candidate Keys |
+| Super Key condition | X⁺ = All attributes of R |
+| Candidate Key condition | Minimal Super Key |
+
+---
+
+## 8. Practice Questions
+
+Given:
+
+```text
+R(A, B, C, D, E)
+
+A → B
+B → C
+C → D
+D → E
+```
+
+Find:
+
+1. A⁺
+2. B⁺
+3. AB⁺
+4. Candidate Key of R.
+
+### Solution
+
+```text
+A⁺ = {A, B, C, D, E}
+
+B⁺ = {B, C, D, E}
+
+AB⁺ = {A, B, C, D, E}
+```
+
+**Candidate Key = A**
+
+Because A⁺ contains all attributes of R, and A is minimal.
+
+---
+
 
 
