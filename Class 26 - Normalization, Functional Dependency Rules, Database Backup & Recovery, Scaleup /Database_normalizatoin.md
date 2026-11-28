@@ -879,6 +879,508 @@ A good decomposition should ideally satisfy:
 
 1. **Lossless Join Property:** The original relation can be reconstructed without losing information or generating spurious tuples.
 2. **Dependency Preservation:** All functional dependencies can be maintained without joining tables.
+# Normalization in DBMS
 
+## 1. Definition
+
+**English Definition:**
+
+Normalization is the process of organizing data in a database into multiple related tables to reduce data redundancy, eliminate database anomalies, and improve data integrity.
+
+**বাংলা অর্থ:**
+
+Normalization হলো Database-এর Data-কে সুশৃঙ্খলভাবে একাধিক Related Table-এ সাজানোর প্রক্রিয়া, যার মাধ্যমে Data Redundancy কমানো, Database Anomalies দূর করা এবং Data Integrity বজায় রাখা হয়।
+
+**Simple English:**
+
+Normalization means organizing database tables to reduce duplicate data and avoid anomalies.
+
+---
+
+## 2. Why is Normalization Needed?
+
+The main purposes of normalization are:
+
+1. **Reduce Data Redundancy:** Avoid storing the same data repeatedly.
+2. **Avoid Insertion Anomaly:** Prevent problems when inserting new records.
+3. **Avoid Update Anomaly:** Prevent inconsistent data during updates.
+4. **Avoid Deletion Anomaly:** Prevent accidental loss of important information.
+5. **Improve Data Integrity:** Maintain accurate and consistent data.
+6. **Better Database Design:** Organize data into properly structured tables.
+
+---
+
+## 3. Database Anomalies
+
+There are three main types of database anomalies.
+
+### A. Insertion Anomaly
+
+**Definition:**
+
+An insertion anomaly occurs when we cannot insert data into a table without adding some unrelated information.
+
+**বাংলা অর্থ:**
+
+প্রয়োজনীয় তথ্য Insert করতে গেলে যদি অপ্রয়োজনীয় অন্য তথ্য দিতে হয়, তাহলে তাকে Insertion Anomaly বলে।
+
+### B. Update Anomaly
+
+**Definition:**
+
+An update anomaly occurs when the same data is stored in multiple rows and updating one row without updating the others causes inconsistency.
+
+**বাংলা অর্থ:**
+
+একই তথ্য একাধিক Row-তে থাকলে একটি Row Update করার পর অন্যগুলো Update না করলে Data Inconsistency তৈরি হয়। একে Update Anomaly বলে।
+
+### C. Deletion Anomaly
+
+**Definition:**
+
+A deletion anomaly occurs when deleting one record unintentionally removes other important information.
+
+**বাংলা অর্থ:**
+
+একটি Record Delete করার কারণে অন্য গুরুত্বপূর্ণ তথ্যও হারিয়ে গেলে তাকে Deletion Anomaly বলে।
+
+---
+
+## 4. Types of Normalization (Normal Forms)
+
+There are several Normal Forms in DBMS:
+
+1. First Normal Form (1NF)
+2. Second Normal Form (2NF)
+3. Third Normal Form (3NF)
+4. Boyce-Codd Normal Form (BCNF)
+5. Fourth Normal Form (4NF)
+6. Fifth Normal Form (5NF)
+
+---
+
+## 5. First Normal Form (1NF)
+
+**English Definition:**
+
+A relation is in First Normal Form (1NF) if every attribute contains only atomic (indivisible) values and there are no repeating groups or multivalued attributes.
+
+**বাংলা অর্থ:**
+
+একটি Table-এর প্রতিটি Column-এ যদি শুধুমাত্র Atomic বা একক Value থাকে এবং কোনো Repeating Group বা Multiple Value না থাকে, তাহলে Table-টি 1NF-এ আছে।
+
+**Example:**
+
+Before 1NF:
+
+| Student_ID | Student_Name | Phone |
+|---|---|---|
+| 101 | Mamun | 01711, 01822 |
+| 102 | Rahim | 01933 |
+
+Here, the Phone column contains multiple values in one cell. So, it violates 1NF.
+
+After 1NF:
+
+| Student_ID | Student_Name | Phone |
+|---|---|---|
+| 101 | Mamun | 01711 |
+| 101 | Mamun | 01822 |
+| 102 | Rahim | 01933 |
+
+**Remember:**
+
+`1NF = Atomic Values + No Repeating Groups`
+
+---
+
+## 6. Second Normal Form (2NF)
+
+**English Definition:**
+
+A relation is in Second Normal Form (2NF) if it is already in 1NF and every non-prime attribute is fully functionally dependent on every candidate key. In other words, there must be no partial dependency.
+
+**বাংলা অর্থ:**
+
+একটি Table প্রথমে 1NF-এ থাকতে হবে এবং প্রতিটি Non-prime Attribute সম্পূর্ণ Candidate Key-এর উপর নির্ভরশীল হতে হবে। অর্থাৎ, কোনো Partial Dependency থাকা যাবে না।
+
+### What is Partial Dependency?
+
+**Definition:**
+
+When a non-prime attribute depends on only a part of a composite candidate key instead of the whole key, it is called Partial Dependency.
+
+**বাংলা অর্থ:**
+
+Composite Candidate Key-এর সম্পূর্ণ অংশের পরিবর্তে শুধুমাত্র একটি অংশের উপর কোনো Non-prime Attribute নির্ভর করলে তাকে Partial Dependency বলে।
+
+### Example
+
+Consider the following table:
+
+| Student_ID | Course_ID | Student_Name | Course_Name |
+|---|---|---|---|
+| 101 | C01 | Mamun | DBMS |
+| 101 | C02 | Mamun | Java |
+| 102 | C01 | Rahim | DBMS |
+
+**Composite Primary Key:**
+
+`(Student_ID, Course_ID)`
+
+**Functional Dependencies:**
+
+```text
+Student_ID → Student_Name
+
+Course_ID → Course_Name
+
+(Student_ID, Course_ID) → Student_Name, Course_Name
+```
+
+Here:
+
+- Student_Name depends only on Student_ID.
+- Course_Name depends only on Course_ID.
+
+Therefore, partial dependency exists and the table violates 2NF.
+
+### After 2NF Decomposition
+
+**Student Table**
+
+| Student_ID | Student_Name |
+|---|---|
+| 101 | Mamun |
+| 102 | Rahim |
+
+**Course Table**
+
+| Course_ID | Course_Name |
+|---|---|
+| C01 | DBMS |
+| C02 | Java |
+
+**Enrollment Table**
+
+| Student_ID | Course_ID |
+|---|---|
+| 101 | C01 |
+| 101 | C02 |
+| 102 | C01 |
+
+**Remember:**
+
+`2NF = 1NF + No Partial Dependency`
+
+**Important:** Partial dependency can occur only when a candidate key is composite.
+
+---
+
+## 7. Third Normal Form (3NF)
+
+**English Definition:**
+
+A relation is in Third Normal Form (3NF) if it is already in 2NF and has no transitive dependency of non-prime attributes on candidate keys.
+
+**Formal Definition:**
+
+For every non-trivial functional dependency X → A, at least one of the following must hold:
+
+1. X is a Super Key.
+2. A is a Prime Attribute.
+
+**বাংলা অর্থ:**
+
+একটি Table 2NF-এ থাকতে হবে এবং Candidate Key-এর মাধ্যমে Non-prime Attribute-এর উপর অন্য Non-prime Attribute-এর Transitive Dependency থাকা যাবে না।
+
+### What is Transitive Dependency?
+
+**Definition:**
+
+When a non-key attribute depends on another non-key attribute instead of directly depending on the candidate key, it is called Transitive Dependency.
+
+**বাংলা অর্থ:**
+
+যখন একটি Non-key Attribute সরাসরি Candidate Key-এর উপর নির্ভর না করে অন্য একটি Non-key Attribute-এর উপর নির্ভর করে, তখন তাকে Transitive Dependency বলে।
+
+### Example
+
+| Student_ID | Student_Name | Dept_ID | Dept_Name |
+|---|---|---|---|
+| 101 | Mamun | D01 | CSE |
+| 102 | Rahim | D02 | ICT |
+| 103 | Karim | D01 | CSE |
+
+**Functional Dependencies:**
+
+```text
+Student_ID → Student_Name, Dept_ID
+
+Dept_ID → Dept_Name
+```
+
+Therefore:
+
+```text
+Student_ID → Dept_ID → Dept_Name
+```
+
+Here, Dept_Name depends on Student_ID through Dept_ID.
+
+So, transitive dependency exists.
+
+### After 3NF Decomposition
+
+**Student Table**
+
+| Student_ID | Student_Name | Dept_ID |
+|---|---|---|
+| 101 | Mamun | D01 |
+| 102 | Rahim | D02 |
+| 103 | Karim | D01 |
+
+**Department Table**
+
+| Dept_ID | Dept_Name |
+|---|---|
+| D01 | CSE |
+| D02 | ICT |
+
+**Remember:**
+
+`3NF = 2NF + No Transitive Dependency of Non-prime Attributes`
+
+---
+
+## 8. Boyce-Codd Normal Form (BCNF)
+
+**English Definition:**
+
+A relation is in Boyce-Codd Normal Form (BCNF) if for every non-trivial functional dependency X → Y, X must be a Super Key.
+
+**বাংলা অর্থ:**
+
+একটি Table-এর প্রতিটি Non-trivial Functional Dependency-এর ক্ষেত্রে Determinant (X) অবশ্যই Super Key হতে হবে।
+
+**Condition:**
+
+```text
+For every non-trivial FD:
+
+X → Y
+
+X must be a Super Key.
+```
+
+**Important Points:**
+
+- BCNF is stricter than 3NF.
+- Every relation in BCNF is also in 3NF.
+- Every relation in 3NF is not necessarily in BCNF.
+
+**Remember:**
+
+`BCNF = Every Determinant Must Be a Super Key`
+
+---
+
+## 9. Fourth Normal Form (4NF)
+
+**English Definition:**
+
+A relation is in Fourth Normal Form (4NF) if it is in BCNF and has no non-trivial multivalued dependency unless the determinant is a Super Key.
+
+**বাংলা অর্থ:**
+
+একটি Table BCNF-এ থাকতে হবে এবং কোনো Non-trivial Multivalued Dependency থাকলে তার Determinant অবশ্যই Super Key হতে হবে।
+
+**Remember:**
+
+`4NF = BCNF + No Improper Multivalued Dependency`
+
+---
+
+## 10. Fifth Normal Form (5NF)
+
+**English Definition:**
+
+A relation is in Fifth Normal Form (5NF) if every non-trivial join dependency is implied by its candidate keys.
+
+**বাংলা অর্থ:**
+
+একটি Table-এর প্রতিটি Non-trivial Join Dependency যদি Candidate Key দ্বারা নির্ধারিত হয়, তাহলে Table-টি 5NF-এ থাকে।
+
+**Remember:**
+
+`5NF = Join Dependency`
+
+---
+
+## 11. Comparison of Normal Forms
+
+| Normal Form | Main Condition |
+|---|---|
+| 1NF | Atomic Values |
+| 2NF | No Partial Dependency |
+| 3NF | No Transitive Dependency of Non-prime Attributes |
+| BCNF | Every Determinant Must Be a Super Key |
+| 4NF | No Improper Multivalued Dependency |
+| 5NF | No Improper Join Dependency |
+
+---
+
+## 12. Normalization Hierarchy
+
+```text
+       UNNORMALIZED TABLE
+                |
+                v
+               1NF
+         (Atomic Values)
+                |
+                v
+               2NF
+      (No Partial Dependency)
+                |
+                v
+               3NF
+     (No Transitive Dependency
+      of Non-prime Attributes)
+                |
+                v
+              BCNF
+    (Every Determinant is
+         a Super Key)
+                |
+                v
+               4NF
+    (Multivalued Dependency)
+                |
+                v
+               5NF
+       (Join Dependency)
+```
+
+---
+
+## 13. Important Exam Points
+
+1. Normalization reduces data redundancy.
+2. Normalization helps eliminate insertion, update, and deletion anomalies.
+3. 1NF requires atomic values.
+4. 2NF removes partial dependency.
+5. 3NF removes transitive dependency of non-prime attributes.
+6. BCNF is stricter than 3NF.
+7. In BCNF, every determinant must be a Super Key.
+8. 4NF deals with Multivalued Dependency.
+9. 5NF deals with Join Dependency.
+10. Normalization commonly uses decomposition to improve database design.
+
+---
+
+## 14. Quick Revision Table
+
+| Topic | Key Concept |
+|---|---|
+| Normalization | Organizing database tables |
+| 1NF | Atomic Values |
+| 2NF | No Partial Dependency |
+| 3NF | No Transitive Dependency of Non-prime Attributes |
+| BCNF | Determinant = Super Key |
+| 4NF | Multivalued Dependency |
+| 5NF | Join Dependency |
+| Main Goal | Reduce Redundancy |
+| Anomalies | Insert, Update, Delete |
+
+---
+
+## 15. Normalization vs Decomposition
+
+| Normalization | Decomposition |
+|---|---|
+| Process of organizing database tables | Process of splitting a relation into smaller relations |
+| Reduces redundancy | Creates smaller relations |
+| Eliminates anomalies | Helps achieve normal forms |
+| Improves database design | Used during normalization |
+
+**Important Properties of Decomposition:**
+
+1. **Lossless Join:** Reconstructing the original relation correctly without losing information or generating spurious tuples.
+2. **Dependency Preservation:** Preserving functional dependencies after decomposition.
+
+---
+
+## 16. MCQ Practice
+
+**Q1. Which normal form eliminates partial dependency?**
+
+- A. 1NF
+- B. 2NF
+- C. 3NF
+- D. BCNF
+
+**Answer: B. 2NF**
+
+**Q2. Which normal form eliminates transitive dependency of non-prime attributes?**
+
+- A. 1NF
+- B. 2NF
+- C. 3NF
+- D. 4NF
+
+**Answer: C. 3NF**
+
+**Q3. Which normal form deals with multivalued dependency?**
+
+- A. 2NF
+- B. 3NF
+- C. 4NF
+- D. 5NF
+
+**Answer: C. 4NF**
+
+**Q4. In which normal form must every determinant be a Super Key?**
+
+- A. 1NF
+- B. 2NF
+- C. 3NF
+- D. BCNF
+
+**Answer: D. BCNF**
+
+**Q5. Which normal form deals with Join Dependency?**
+
+- A. 2NF
+- B. 3NF
+- C. 4NF
+- D. 5NF
+
+**Answer: D. 5NF**
+
+---
+
+## 17. Final Memory Trick
+
+```text
+1NF  → Atomic Values
+
+2NF  → No Partial Dependency
+
+3NF  → No Transitive Dependency
+        (Non-prime Attributes)
+
+BCNF → Every Determinant is a Super Key
+
+4NF  → Multivalued Dependency
+
+5NF  → Join Dependency
+```
+
+**Exam Tip:** Remember the sequence:
+
+`1NF → 2NF → 3NF → BCNF → 4NF → 5NF`
+
+Each higher normal form introduces additional conditions for better database design.
 
 
