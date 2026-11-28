@@ -703,6 +703,7 @@ Decomposition হলো একটি বড় Database Table-কে একাধ�
 **Simple English:**
 
 Breaking a large table into smaller tables is called Decomposition.
+<img width="697" height="382" alt="image" src="https://github.com/user-attachments/assets/8cbafdd0-c378-4139-a9b5-7fda92e02b61" />
 
 ## 2. Why is Decomposition Needed?
 
