@@ -1311,55 +1311,6 @@ A relation is in Fifth Normal Form (5NF) if every non-trivial join dependency is
 
 ---
 
-## 16. MCQ Practice
-
-**Q1. Which normal form eliminates partial dependency?**
-
-- A. 1NF
-- B. 2NF
-- C. 3NF
-- D. BCNF
-
-**Answer: B. 2NF**
-
-**Q2. Which normal form eliminates transitive dependency of non-prime attributes?**
-
-- A. 1NF
-- B. 2NF
-- C. 3NF
-- D. 4NF
-
-**Answer: C. 3NF**
-
-**Q3. Which normal form deals with multivalued dependency?**
-
-- A. 2NF
-- B. 3NF
-- C. 4NF
-- D. 5NF
-
-**Answer: C. 4NF**
-
-**Q4. In which normal form must every determinant be a Super Key?**
-
-- A. 1NF
-- B. 2NF
-- C. 3NF
-- D. BCNF
-
-**Answer: D. BCNF**
-
-**Q5. Which normal form deals with Join Dependency?**
-
-- A. 2NF
-- B. 3NF
-- C. 4NF
-- D. 5NF
-
-**Answer: D. 5NF**
-
----
-
 ## 17. Final Memory Trick
 
 ```text
