@@ -1172,50 +1172,209 @@ X → Y
 
 X must be a Super Key.
 ```
+# BCNF (Boyce-Codd Normal Form) in DBMS
 
-**Important Points:**
-
-- BCNF is stricter than 3NF.
-- Every relation in BCNF is also in 3NF.
-- Every relation in 3NF is not necessarily in BCNF.
-
-**Remember:**
-
-`BCNF = Every Determinant Must Be a Super Key`
-
----
-
-## 9. Fourth Normal Form (4NF)
+## 1. Definition
 
 **English Definition:**
 
-A relation is in Fourth Normal Form (4NF) if it is in BCNF and has no non-trivial multivalued dependency unless the determinant is a Super Key.
+Boyce-Codd Normal Form (BCNF) is a higher level of database normalization in which, for every non-trivial Functional Dependency, the determinant must be a Super Key.
+
+**Simple English:**
+
+Every determinant must be a Super Key.
 
 **বাংলা অর্থ:**
 
-একটি Table BCNF-এ থাকতে হবে এবং কোনো Non-trivial Multivalued Dependency থাকলে তার Determinant অবশ্যই Super Key হতে হবে।
+একটি Relation-এর প্রতিটি Non-Trivial Functional Dependency-এর ক্ষেত্রে Left-Hand Side (LHS) অবশ্যই একটি Super Key হতে হবে।
 
-**Remember:**
+## 2. BCNF Condition
 
-`4NF = BCNF + No Improper Multivalued Dependency`
+For every Functional Dependency:
 
----
+<img width="644" height="335" alt="image" src="https://github.com/user-attachments/assets/c852f409-b5c5-4f7b-948b-122cb0013be2" />
 
-## 10. Fifth Normal Form (5NF)
 
-**English Definition:**
+Where:
 
-A relation is in Fifth Normal Form (5NF) if every non-trivial join dependency is implied by its candidate keys.
+- **X:** Determinant (নির্ধারক Attribute)
+- **Y:** Dependent Attribute (নির্ভরশীল Attribute)
+- **Super Key:** An attribute or combination of attributes that uniquely identifies each row.
+- **Non-Trivial FD:** A Functional Dependency where RHS is not a subset of LHS.
 
-**বাংলা অর্থ:**
+**Important:** Every determinant of a non-trivial Functional Dependency must be a Super Key.
 
-একটি Table-এর প্রতিটি Non-trivial Join Dependency যদি Candidate Key দ্বারা নির্ধারিত হয়, তাহলে Table-টি 5NF-এ থাকে।
+## 3. Example: Relation NOT in BCNF
 
-**Remember:**
+Consider the following Student_Course_Instructor table:
 
-`5NF = Join Dependency`
+| Student | Course | Instructor |
+|---|---|---|
+| Abdullah | DBMS | Rahim |
+| Karim | DBMS | Rahim |
+| Hasan | DBMS | Rahim |
+| Mamun | Java | Karim |
 
----
+### Given Conditions
+
+1. A student can enroll in multiple courses.
+2. Each course has one instructor.
+3. Each instructor teaches only one course.
+4. One instructor can teach multiple students.
+
+### Step 1: Identify Functional Dependencies
+
+<img width="675" height="230" alt="image" src="https://github.com/user-attachments/assets/95c41866-deb5-4399-8432-2fbf6cb68e7a" />
+
+
+
+### Step 2: Find Candidate Key
+
+The combination of Student and Course uniquely identifies each row.
+<img width="722" height="615" alt="image" src="https://github.com/user-attachments/assets/03c26d2b-6844-443f-9a1c-76dd8f14f3f8" />
+
+
+### Step 3: Check BCNF Condition
+
+Consider:
+
+\[
+Instructor \rightarrow Course
+\]
+
+- LHS = Instructor
+- RHS = Course
+
+Can Instructor uniquely identify every row?
+
+**No!** Because one instructor can teach multiple students.
+
+Therefore:
+
+- Instructor is NOT a Super Key.
+- Instructor → Course violates BCNF.
+
+**Conclusion:** The original relation is NOT in BCNF.
+
+## 4. BCNF Decomposition
+
+**Main Rule:**
+
+If a Functional Dependency violates BCNF:
+
+
+
+**Simple Explanation:**
+
+1. Create the first table using the determinant and dependent attributes.
+2. Create the second table by removing the dependent attributes from the original table while keeping the determinant.
+
+### Step 1: Identify the Violating Dependency
+
+\[
+Instructor \rightarrow Course
+\]
+
+Instructor is not a Super Key.
+
+### Step 2: Create Table 1 (Instructor_Course)
+
+Take Instructor and Course.
+
+| Instructor (PK) | Course |
+|---|---|
+| Rahim | DBMS |
+| Karim | Java |
+
+Functional Dependency:
+
+\[
+Instructor \rightarrow Course
+\]
+
+Here, Instructor uniquely identifies each row.
+
+Therefore, this table satisfies BCNF.
+
+### Step 3: Create Table 2 (Student_Instructor)
+
+Remove Course from the original table and keep Student and Instructor.
+
+| Student (PK) | Instructor (PK) |
+|---|---|
+| Abdullah | Rahim |
+| Karim | Rahim |
+| Hasan | Rahim |
+| Mamun | Karim |
+
+Candidate Key:
+
+\[
+(Student, Instructor)
+\]
+
+Both attributes together uniquely identify each row.
+
+Therefore, this table also satisfies BCNF.
+
+
+Both relations satisfy BCNF.
+
+## 5. Lossless Decomposition
+
+A decomposition is lossless if we can reconstruct the original relation without losing information or generating incorrect extra rows.
+
+In this example, we can reconstruct the original table by joining both tables using Instructor.
+
+```sql
+SELECT
+    SI.Student,
+    IC.Course,
+    SI.Instructor
+FROM Student_Instructor SI
+JOIN Instructor_Course IC
+    ON SI.Instructor = IC.Instructor;
+```
+
+The decomposition is lossless because the common attribute Instructor is a key of Instructor_Course.
+
+## 6. Difference Between 3NF and BCNF
+
+| 3NF | BCNF |
+|---|---|
+| Less strict than BCNF. | Stricter than 3NF. |
+| Allows certain dependencies where RHS is a Prime Attribute. | Every determinant of a non-trivial FD must be a Super Key. |
+| Removes transitive dependency of non-prime attributes on candidate keys. | Eliminates BCNF violations caused by non-super-key determinants. |
+
+**Important:**
+
+Every BCNF relation is in 3NF, but every 3NF relation is not necessarily in BCNF.
+
+\[
+BCNF \Rightarrow 3NF
+\]
+
+\[
+3NF \nRightarrow BCNF
+\]
+
+## 7. Normalization Hierarchy
+
+| Normal Form | Main Condition |
+|---|---|
+| 1NF | Atomic values; no repeating groups. |
+| 2NF | 1NF + No partial dependency of non-prime attributes. |
+| 3NF | 2NF + No transitive dependency of non-prime attributes on candidate keys. |
+| BCNF | Every determinant of a non-trivial FD must be a Super Key. |
+
+## 8. Why is BCNF Important?
+
+1. Reduces data redundancy.
+2. Helps prevent insertion, deletion, and update anomalies.
+3. Removes certain functional dependency-based anomalies that may remain in 3NF.
+4. Improves database design and data consistency.
+
+
 
 ## 11. Comparison of Normal Forms
 
@@ -1264,74 +1423,6 @@ A relation is in Fifth Normal Form (5NF) if every non-trivial join dependency is
 
 ---
 
-## 13. Important Exam Points
 
-1. Normalization reduces data redundancy.
-2. Normalization helps eliminate insertion, update, and deletion anomalies.
-3. 1NF requires atomic values.
-4. 2NF removes partial dependency.
-5. 3NF removes transitive dependency of non-prime attributes.
-6. BCNF is stricter than 3NF.
-7. In BCNF, every determinant must be a Super Key.
-8. 4NF deals with Multivalued Dependency.
-9. 5NF deals with Join Dependency.
-10. Normalization commonly uses decomposition to improve database design.
-
----
-
-## 14. Quick Revision Table
-
-| Topic | Key Concept |
-|---|---|
-| Normalization | Organizing database tables |
-| 1NF | Atomic Values |
-| 2NF | No Partial Dependency |
-| 3NF | No Transitive Dependency of Non-prime Attributes |
-| BCNF | Determinant = Super Key |
-| 4NF | Multivalued Dependency |
-| 5NF | Join Dependency |
-| Main Goal | Reduce Redundancy |
-| Anomalies | Insert, Update, Delete |
-
----
-
-## 15. Normalization vs Decomposition
-
-| Normalization | Decomposition |
-|---|---|
-| Process of organizing database tables | Process of splitting a relation into smaller relations |
-| Reduces redundancy | Creates smaller relations |
-| Eliminates anomalies | Helps achieve normal forms |
-| Improves database design | Used during normalization |
-
-**Important Properties of Decomposition:**
-
-1. **Lossless Join:** Reconstructing the original relation correctly without losing information or generating spurious tuples.
-2. **Dependency Preservation:** Preserving functional dependencies after decomposition.
-
----
-
-## 17. Final Memory Trick
-
-```text
-1NF  → Atomic Values
-
-2NF  → No Partial Dependency
-
-3NF  → No Transitive Dependency
-        (Non-prime Attributes)
-
-BCNF → Every Determinant is a Super Key
-
-4NF  → Multivalued Dependency
-
-5NF  → Join Dependency
-```
-
-**Exam Tip:** Remember the sequence:
-
-`1NF → 2NF → 3NF → BCNF → 4NF → 5NF`
-
-Each higher normal form introduces additional conditions for better database design.
 
 
