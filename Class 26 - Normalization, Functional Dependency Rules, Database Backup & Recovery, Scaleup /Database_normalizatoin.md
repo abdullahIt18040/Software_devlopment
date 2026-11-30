@@ -1750,13 +1750,8 @@ Suppose a database query takes 100 seconds using 1 processor.
 
 After adding 4 processors, the same query takes 25 seconds.
 
-\[
-Speedup = \frac{100}{25}=4
-\]
+<img width="811" height="517" alt="image" src="https://github.com/user-attachments/assets/3f759f1c-a92d-4f74-98d9-36d44cb7207c" />
 
-**Result:** Speedup = 4 times.
-
-**Explanation:** The database performs the same task 4 times faster using 4 processors.
 
 ### বাংলা ব্যাখ্যা
 
@@ -1768,7 +1763,7 @@ Speedup = \frac{100}{25}=4
 
 ### Definition (English)
 
-Scaleup measures the ability of a database system to handle a proportionally larger workload when additional resources are added, while keeping the execution time approximately the same.
+Scaleup is the ability of a database system to handle more workload by adding more resources while keeping the execution time the same.
 
 **বাংলা অর্থ:**
 
