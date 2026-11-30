@@ -1604,14 +1604,6 @@ Explanation:
 - A, 1000, 800 → Account A changed from 1000 to 800.
 - COMMIT → Transaction completed successfully.
 
-### Why is Log Backup Important?
-
-1. Helps recover database after failure.
-2. Helps restore committed transactions.
-3. Supports Point-in-Time Recovery in supported DBMS configurations.
-4. Reduces the risk of losing recent database changes.
-
-**বাংলা:** Database Crash বা Failure হলে Transaction Log ব্যবহার করে Database-এর পরিবর্তনগুলো পুনরুদ্ধার করা যায়।
 
 ---
 
@@ -1697,24 +1689,7 @@ During recovery, the DBMS can use checkpoint information to reduce the amount of
 | Requires more storage | Requires less storage | Storage requirement increases over time |
 | Simple restoration | Restoration needs full + all required incremental backups | Restoration needs full + latest differential backup |
 
-## 7. Difference Between Undo and Redo
 
-| Undo | Redo |
-|---|---|
-| Reverses changes | Reapplies changes |
-| Used for uncommitted transactions | Used for committed transactions when necessary |
-| Restores previous values | Restores updated values |
-
-## 8. Difference Between Database Backup and Log Backup
-
-| Database Backup | Log Backup |
-|---|---|
-| Copies database data | Copies transaction log records |
-| Contains database objects and data | Contains recorded database changes |
-| Used to restore database | Used to recover changes after a backup |
-| Example: Full Backup | Example: Transaction Log Backup |
-
-**Important:** Log backup is not the same as database backup. Log backups depend on the DBMS and its recovery configuration. For example, SQL Server requires the FULL or BULK_LOGGED recovery model for regular transaction log backups.
 
 ---
 
