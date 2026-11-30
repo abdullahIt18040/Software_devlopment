@@ -1422,7 +1422,457 @@ BCNF \Rightarrow 3NF
 ```
 
 ---
+<img width="1010" height="496" alt="image" src="https://github.com/user-attachments/assets/472a3ebb-0304-4428-8ce6-e047902d00bd" />
+# Database Failure in DBMS
 
+## 1. Definition
+
+**Database Failure** occurs when a database system cannot perform its normal operations due to unexpected problems or errors.
+
+**বাংলা অর্থ:** কোনো কারণে Database System স্বাভাবিকভাবে কাজ করতে না পারলে তাকে Database Failure বলে।
+
+## 2. Types of Database Failure
+
+According to the lecture, Database Failure is divided into three main types:
+
+### 1. Transaction Failure
+
+**Definition:** When a transaction cannot complete successfully due to an error or unexpected problem, it is called Transaction Failure.
+
+**Reasons:**
+- Logical error
+- Invalid input
+- Insufficient balance
+- Deadlock
+- Constraint violation
+
+**Example:**
+
+Suppose Account A has Tk. 500. A user tries to withdraw Tk. 1,000. The transaction fails because of insufficient balance.
+
+**বাংলা ব্যাখ্যা:** কোনো Transaction সফলভাবে সম্পন্ন হতে না পারলে তাকে Transaction Failure বলে।
+
+### 2. System Crash
+
+**Definition:** When the entire database system suddenly stops working due to hardware or software problems, it is called System Crash.
+
+**Reasons:**
+- Power failure
+- Operating system crash
+- Hardware malfunction
+- Unexpected server shutdown
+
+**Example:**
+
+While transferring money, suddenly the electricity goes off and the database server shuts down.
+
+**বাংলা ব্যাখ্যা:** বিদ্যুৎ চলে যাওয়া বা System-এর সমস্যার কারণে Database Server হঠাৎ বন্ধ হয়ে যাওয়াকে System Crash বলে।
+
+### 3. Data Transfer Failure
+
+**Definition:** When data cannot be transferred successfully from one system to another due to communication problems, it is called Data Transfer Failure.
+
+**Reasons:**
+- Network failure
+- Connection lost
+- Communication error
+- Network timeout
+
+**Example:**
+
+A customer transfers money from Bank A to Bank B. Due to a network failure, the transaction information does not reach Bank B successfully.
+
+**বাংলা ব্যাখ্যা:** Network বা Communication সমস্যার কারণে এক System থেকে অন্য System-এ Data সঠিকভাবে Transfer না হলে তাকে Data Transfer Failure বলে।
+
+## 3. Difference Between Three Types
+
+| Type | Main Reason | Example |
+|---|---|---|
+| Transaction Failure | Transaction error | Deadlock |
+| System Crash | System stops working | Power failure |
+| Data Transfer Failure | Communication problem | Network failure |
+
+# Database Recovery and Backup in DBMS
+
+## 1. Database Recovery
+
+### Definition (English)
+
+Database Recovery is the process of restoring a database to a correct and consistent state after a failure.
+
+**বাংলা অর্থ:**
+
+Database Failure হওয়ার পর Database-কে আগের সঠিক ও Consistent অবস্থায় ফিরিয়ে আনার প্রক্রিয়াকে Database Recovery বলে।
+
+### Example
+
+Suppose a bank transfers Tk. 1,000 from Account A to Account B.
+
+1. Tk. 1,000 is deducted from Account A.
+2. Before adding Tk. 1,000 to Account B, the server crashes.
+3. Database Recovery ensures that the database returns to a consistent state.
+
+---
+
+## 2. Database Backup
+
+### Definition (English)
+
+Database Backup is the process of creating a copy of database data so that it can be restored if the original database is lost or damaged.
+
+**বাংলা অর্থ:**
+
+Database-এর Data হারিয়ে গেলে বা নষ্ট হয়ে গেলে পুনরুদ্ধার করার জন্য Data-এর অতিরিক্ত Copy তৈরি করে রাখাকে Database Backup বলে।
+
+**Example:**
+
+A bank takes a daily backup of its database to protect customer information.
+
+### Types of Database Backup
+
+### 1. Full Backup
+
+**Definition:** A Full Backup creates a complete copy of the entire database.
+
+**বাংলা:** সম্পূর্ণ Database-এর সব Data-এর Copy তৈরি করাকে Full Backup বলে।
+
+**Example:**
+
+Monday: Backup of the entire database.
+
+### 2. Incremental Backup
+
+**Definition:** Incremental Backup stores only the data changed since the most recent backup (full or incremental).
+
+**বাংলা:** সর্বশেষ Full অথবা Incremental Backup-এর পর যেসব Data পরিবর্তন হয়েছে, শুধু সেগুলোর Backup নেওয়াকে Incremental Backup বলে।
+
+**Example:**
+
+- Sunday: Full Backup
+- Monday: Changes on Monday
+- Tuesday: Only Tuesday's changes since Monday's backup
+
+### 3. Differential Backup
+
+**Definition:** Differential Backup stores all data changes made since the last Full Backup.
+
+**বাংলা:** সর্বশেষ Full Backup-এর পর থেকে যত Data পরিবর্তন হয়েছে, সবগুলোর Backup নেওয়াকে Differential Backup বলে।
+
+**Example:**
+
+- Sunday: Full Backup
+- Monday: Monday's changes
+- Tuesday: Monday's + Tuesday's changes
+- Wednesday: Monday's + Tuesday's + Wednesday's changes
+
+---
+<img width="1239" height="563" alt="image" src="https://github.com/user-attachments/assets/c94a273e-3705-417e-bcc6-054ff06bdced" />
+
+## 3. Log Backup (Transaction Log Backup)
+
+### Definition (English)
+
+Log Backup is the process of creating a backup of transaction log records that contain information about database changes.
+
+**বাংলা অর্থ:**
+
+Database-এ সংঘটিত Transaction এবং Data পরিবর্তনের তথ্য Log File-এ সংরক্ষিত থাকে। সেই Log File-এর Backup তৈরি করাকে Log Backup বলে।
+
+### What is a Transaction Log?
+
+A Transaction Log is a file that records database transactions and changes made by those transactions.
+
+**বাংলা:** Database-এ কোন Transaction কখন শুরু হয়েছে, কী Data পরিবর্তন করেছে এবং Commit হয়েছে কি না, এসব তথ্য Transaction Log-এ সংরক্ষিত থাকে।
+
+### Example
+
+Suppose Account A has Tk. 1,000.
+
+A transaction withdraws Tk. 200.
+
+Transaction Log:
+
+```text
+<T1, START>
+<T1, A, 1000, 800>
+<T1, COMMIT>
+```
+
+Explanation:
+
+- START → Transaction started.
+- A, 1000, 800 → Account A changed from 1000 to 800.
+- COMMIT → Transaction completed successfully.
+
+### Why is Log Backup Important?
+
+1. Helps recover database after failure.
+2. Helps restore committed transactions.
+3. Supports Point-in-Time Recovery in supported DBMS configurations.
+4. Reduces the risk of losing recent database changes.
+
+**বাংলা:** Database Crash বা Failure হলে Transaction Log ব্যবহার করে Database-এর পরিবর্তনগুলো পুনরুদ্ধার করা যায়।
+
+---
+
+## 4. Database Recovery Techniques
+
+### 1. Log-Based Recovery
+
+**Definition:** Log-Based Recovery uses transaction log records to recover a database after a failure.
+
+**বাংলা:** Transaction Log-এর তথ্য ব্যবহার করে Database-কে আগের সঠিক অবস্থায় ফিরিয়ে আনার পদ্ধতিকে Log-Based Recovery বলে।
+
+Example:
+
+```text
+<T1, START>
+<T1, A, 500, 400>
+<T1, COMMIT>
+```
+
+If the transaction was committed but its changes were not completely written to the database files, the system can use REDO during recovery.
+
+### 2. Undo
+
+**Definition:** Undo reverses the changes made by an incomplete or uncommitted transaction.
+
+**বাংলা:** কোনো Transaction Commit হওয়ার আগে Failure হলে তার পরিবর্তনগুলো বাতিল করে আগের অবস্থায় ফিরিয়ে আনাকে Undo বলে।
+
+Example:
+
+```text
+Before: A = 500
+Transaction: A = 400
+Undo: A = 500
+```
+
+### 3. Redo
+
+**Definition:** Redo reapplies the changes of a committed transaction when necessary.
+
+**বাংলা:** কোনো Transaction Commit হওয়ার পর তার পরিবর্তনগুলো Database-এ সঠিকভাবে সংরক্ষিত না হলে সেই পরিবর্তনগুলো আবার প্রয়োগ করাকে Redo বলে।
+
+Example:
+
+```text
+Before: A = 500
+Transaction: A = 400
+Redo: A = 400
+```
+
+### 4. Checkpoint
+
+**Definition:** A Checkpoint is a point where the DBMS records recovery information and helps reduce database recovery time.
+
+**বাংলা:** নির্দিষ্ট সময়ে Database-এর Recovery Information সংরক্ষণ করাকে Checkpoint বলে। এটি Database Recovery-এর সময় কমাতে সাহায্য করে।
+
+**Example:**
+
+```text
+10:00 AM → Checkpoint
+10:10 AM → Transaction T1
+10:15 AM → Transaction T2
+10:20 AM → System Crash
+```
+
+During recovery, the DBMS can use checkpoint information to reduce the amount of log that needs to be processed.
+
+---
+
+## 5. Difference Between Backup and Recovery
+
+| Database Backup | Database Recovery |
+|---|---|
+| Creates a copy of data | Restores database data |
+| Protects against data loss | Handles database failure |
+| Usually performed before failure | Performed after failure |
+| Example: Daily backup | Example: Restore from backup |
+
+## 6. Difference Between Full, Incremental and Differential Backup
+
+| Full Backup | Incremental Backup | Differential Backup |
+|---|---|---|
+| Copies entire database | Copies changes since the latest backup | Copies changes since last full backup |
+| Requires more storage | Requires less storage | Storage requirement increases over time |
+| Simple restoration | Restoration needs full + all required incremental backups | Restoration needs full + latest differential backup |
+
+## 7. Difference Between Undo and Redo
+
+| Undo | Redo |
+|---|---|
+| Reverses changes | Reapplies changes |
+| Used for uncommitted transactions | Used for committed transactions when necessary |
+| Restores previous values | Restores updated values |
+
+## 8. Difference Between Database Backup and Log Backup
+
+| Database Backup | Log Backup |
+|---|---|
+| Copies database data | Copies transaction log records |
+| Contains database objects and data | Contains recorded database changes |
+| Used to restore database | Used to recover changes after a backup |
+| Example: Full Backup | Example: Transaction Log Backup |
+
+**Important:** Log backup is not the same as database backup. Log backups depend on the DBMS and its recovery configuration. For example, SQL Server requires the FULL or BULK_LOGGED recovery model for regular transaction log backups.
+
+---
+
+
+<img width="1250" height="595" alt="image" src="https://github.com/user-attachments/assets/7a9c8495-8129-4c76-8f8a-dabec692d166" />
+
+# Speedup and Scaleup in DBMS
+
+## 1. Speedup
+
+### Definition (English)
+
+Speedup measures how much faster a database system performs the same task when additional resources (such as CPUs or processors) are added.
+
+**বাংলা অর্থ:**
+
+একই পরিমাণ কাজ সম্পন্ন করার জন্য Processor বা Computing Resources বাড়ালে Database কত দ্রুত কাজ সম্পন্ন করতে পারে, সেটিকে Speedup বলে।
+
+### Formula
+
+\[
+Speedup = \frac{T_1}{T_N}
+\]
+
+Where:
+
+- \(T_1\) = Execution time using 1 processor.
+- \(T_N\) = Execution time using N processors.
+
+### Example
+
+Suppose a database query takes 100 seconds using 1 processor.
+
+After adding 4 processors, the same query takes 25 seconds.
+
+\[
+Speedup = \frac{100}{25}=4
+\]
+
+**Result:** Speedup = 4 times.
+
+**Explanation:** The database performs the same task 4 times faster using 4 processors.
+
+### বাংলা ব্যাখ্যা
+
+এখানে কাজের পরিমাণ একই রয়েছে, কিন্তু Processor বাড়ানোর কারণে কাজটি সম্পন্ন করতে কম সময় লাগছে।
+
+---
+
+## 2. Scaleup
+
+### Definition (English)
+
+Scaleup measures the ability of a database system to handle a proportionally larger workload when additional resources are added, while keeping the execution time approximately the same.
+
+**বাংলা অর্থ:**
+
+Database-এর Resources বাড়ানোর পাশাপাশি Workload বা কাজের পরিমাণও সমানুপাতিকভাবে বাড়ালে যদি প্রায় একই সময়ে কাজ সম্পন্ন করা যায়, তাকে Scaleup বলে।
+
+### Example
+
+Suppose:
+
+- 1 processor handles 1 GB of data in 10 seconds.
+- 4 processors handle 4 GB of data in 10 seconds.
+
+Here, both the resources and workload increase proportionally, but execution time remains the same.
+
+**Result:** 4 times more workload is handled in approximately the same time.
+
+### বাংলা ব্যাখ্যা
+
+এখানে Processor-এর সংখ্যা বাড়ানোর পাশাপাশি Data-এর পরিমাণও বাড়ানো হয়েছে। কিন্তু কাজ সম্পন্ন করতে প্রায় একই সময় লাগছে।
+
+---
+
+## 3. Difference Between Speedup and Scaleup
+
+| Speedup | Scaleup |
+|---|---|
+| Same workload | Increased workload |
+| More resources | More resources |
+| Execution time decreases | Execution time remains approximately the same |
+| Measures performance improvement | Measures workload handling capacity |
+| Example: 100 sec → 25 sec | Example: 1 GB → 4 GB in 10 sec |
+
+---
+
+## 4. Types of Speedup and Scaleup
+
+### A. Linear Speedup
+
+**Definition:** When the number of processors increases N times, execution time decreases N times.
+
+**Example:**
+
+| Processors | Execution Time |
+|---|---|
+| 1 | 100 seconds |
+| 2 | 50 seconds |
+| 4 | 25 seconds |
+
+**বাংলা:** Processor N গুণ বাড়ালে Execution Time N গুণ কমে গেলে তাকে Linear Speedup বলে।
+
+### B. Linear Scaleup
+
+**Definition:** When resources and workload increase N times, execution time remains approximately the same.
+
+**Example:**
+
+| Processors | Data Size | Execution Time |
+|---|---|---|
+| 1 | 1 GB | 10 seconds |
+| 2 | 2 GB | 10 seconds |
+| 4 | 4 GB | 10 seconds |
+
+**বাংলা:** Resources এবং Workload N গুণ বাড়ানোর পরেও Execution Time একই থাকলে তাকে Linear Scaleup বলে।
+
+---
+
+## 5. Practical Examples
+
+### Speedup Example
+
+A database query takes 100 seconds with 1 processor.
+
+After adding 4 processors, the same query takes 25 seconds.
+
+- Workload = Same
+- Resources = Increased
+- Execution time = Decreased
+
+**Result: Speedup**
+
+### Scaleup Example
+
+A database processes 1 GB of data using 1 processor in 10 seconds.
+
+After increasing to 4 processors, it processes 4 GB of data in 10 seconds.
+
+- Workload = Increased
+- Resources = Increased
+- Execution time = Same
+
+**Result: Scaleup**
+
+---
+
+## 6. Important Note
+
+In real-world systems, perfect linear speedup and scaleup may not be achieved because of:
+
+- Communication overhead
+- Synchronization overhead
+- Resource limitations
+- Data distribution problems
+
+---
 
 
 
