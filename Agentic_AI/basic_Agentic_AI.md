@@ -293,4 +293,255 @@ Generative AI and Agentic AI are not competitors. They can work together.
 ---
 <img width="895" height="249" alt="image" src="https://github.com/user-attachments/assets/846a39b5-c2e2-48c8-95be-08dc169f258e" />
 
+# LLM (Large Language Model)
+
+## 1. What is LLM?
+
+**Full Form:** Large Language Model
+
+**English Definition:**
+
+A Large Language Model (LLM) is a type of Artificial Intelligence model trained on a large amount of text data to understand, process, and generate human-like text.
+
+**বাংলা ব্যাখ্যা:**
+
+LLM (Large Language Model) হলো এক ধরনের Artificial Intelligence Model, যা বিপুল পরিমাণ Text Data দিয়ে প্রশিক্ষিত হয় এবং মানুষের ভাষা বুঝতে, বিশ্লেষণ করতে ও মানুষের মতো Text তৈরি করতে পারে।
+
+**Simply:** LLM হলো এমন একটি AI Model, যা মানুষের ভাষা বুঝতে এবং মানুষের মতো উত্তর তৈরি করতে পারে।
+
+### Examples of LLM
+
+1. GPT (OpenAI)
+2. Gemini (Google)
+3. Claude (Anthropic)
+4. Llama (Meta)
+5. DeepSeek
+
+---
+
+## 2. Why is it Called a Large Language Model?
+
+- **Large:** It is trained using a large amount of data and often has billions of parameters.
+- **Language:** It works with human language, such as English and Bangla.
+- **Model:** It is a trained mathematical AI model that learns patterns from data.
+
+**বাংলা ব্যাখ্যা:**
+
+- Large = বিপুল পরিমাণ Data ও অনেক Parameters।
+- Language = মানুষের ভাষা।
+- Model = প্রশিক্ষিত AI মডেল।
+
+---
+
+## 3. Major Components / Concepts of LLM
+
+### 1. Training Data
+
+**Definition:** Training data is the large collection of text and other data used to train an LLM.
+
+**বাংলা:** LLM-কে প্রশিক্ষণ দেওয়ার জন্য ব্যবহৃত বিপুল পরিমাণ তথ্য।
+
+Example: Books, Articles, Websites, and Documents.
+
+### 2. Tokenization
+
+**Definition:** Tokenization is the process of breaking text into smaller units called tokens.
+
+**বাংলা:** Text-কে ছোট ছোট অংশে বা Token-এ বিভক্ত করার প্রক্রিয়াকে Tokenization বলে।
+
+Example:
+
+```text
+Input: I love programming.
+
+Tokens: ["I", "love", "programming", "."]
+```
+
+*Note: Actual tokenization depends on the tokenizer; a token can be a word, part of a word, or a character.*
+
+### 3. Embedding
+
+**Definition:** Embedding converts tokens into numerical vectors that represent their meaning and relationships.
+
+**বাংলা:** Token-কে Numerical Vector-এ রূপান্তর করার প্রক্রিয়াকে Embedding বলে, যা শব্দের অর্থ ও সম্পর্ক প্রকাশ করতে সাহায্য করে।
+
+### 4. Transformer Architecture
+
+**Definition:** Transformer is a neural network architecture that uses attention mechanisms to process relationships between tokens.
+
+**বাংলা:** Transformer হলো একটি Neural Network Architecture, যা Attention Mechanism ব্যবহার করে Text-এর বিভিন্ন শব্দ বা Token-এর মধ্যে সম্পর্ক বুঝতে পারে।
+
+### 5. Attention Mechanism
+
+**Definition:** Attention Mechanism helps the model focus on the most relevant parts of the input when processing information.
+
+**বাংলা:** Attention Mechanism ইনপুটের গুরুত্বপূর্ণ অংশগুলোর ওপর বেশি গুরুত্ব দিতে সাহায্য করে।
+
+### 6. Parameters
+
+**Definition:** Parameters are the internal numerical values learned by an AI model during training.
+
+**বাংলা:** Training-এর সময় AI Model যে অভ্যন্তরীণ Numerical Values শিখে, সেগুলোকে Parameters বলে।
+
+### 7. Fine-Tuning
+
+**Definition:** Fine-tuning is the process of further training a pre-trained model on a specific dataset or task.
+
+**বাংলা:** আগে থেকে প্রশিক্ষিত AI Model-কে নির্দিষ্ট কাজের জন্য অতিরিক্ত Data দিয়ে আবার প্রশিক্ষণ দেওয়াকে Fine-Tuning বলে।
+
+---
+
+## 4. How Does an LLM Work?
+
+LLM generally follows these steps to generate a response.
+
+```text
+       User Input / Prompt
+                |
+                v
+           Tokenization
+                |
+                v
+            Embedding
+                |
+                v
+       Transformer Architecture
+                |
+                v
+         Attention Mechanism
+                |
+                v
+        Next Token Prediction
+                |
+                v
+          Text Generation
+                |
+                v
+          Final Response
+```
+
+### Step-by-Step Explanation
+
+1. **User Input:** Receives a question or prompt from the user.
+2. **Tokenization:** Converts the input text into smaller units called tokens.
+3. **Embedding:** Converts tokens into numerical vectors.
+4. **Transformer:** Processes the tokens and their relationships.
+5. **Attention:** Focuses on relevant information.
+6. **Next Token Prediction:** Predicts the next token based on the context.
+7. **Text Generation:** Generates the final response token by token.
+
+**বাংলা ব্যাখ্যা:**
+
+LLM প্রথমে ব্যবহারকারীর প্রশ্ন গ্রহণ করে। এরপর Text-কে Token-এ ভাগ করে Numerical Vector-এ রূপান্তর করে। Transformer ও Attention Mechanism ব্যবহার করে Context বিশ্লেষণ করে এবং পরবর্তী Token অনুমান করে ধাপে ধাপে উত্তর তৈরি করে।
+
+---
+
+## 5. What is Transformer Architecture?
+
+**Definition:**
+
+Transformer is a Deep Learning architecture that uses self-attention mechanisms to understand relationships between different tokens in a sequence.
+
+**বাংলা ব্যাখ্যা:**
+
+Transformer হলো একটি Deep Learning Architecture, যা Self-Attention ব্যবহার করে একটি বাক্যের বিভিন্ন শব্দ বা Token-এর মধ্যে সম্পর্ক বুঝতে পারে।
+
+### Main Components of Transformer
+
+1. **Encoder:** Processes and represents input information.
+2. **Decoder:** Generates output based on input information.
+
+**Important:** Some Transformer models use both Encoder and Decoder, while others use only one.
+
+Examples:
+
+| Model | Architecture |
+|---|---|
+| BERT | Encoder-only |
+| GPT | Decoder-only |
+| T5 | Encoder-Decoder |
+
+---
+
+## 6. Applications of LLM
+
+| Application | Example |
+|---|---|
+| Text Generation | Writing articles and emails |
+| Code Generation | Generating Java and Python code |
+| Translation | English to Bangla translation |
+| Summarization | Summarizing long documents |
+| Question Answering | Answering user questions |
+| Chatbots | ChatGPT and other AI assistants |
+| Text Classification | Categorizing documents |
+
+---
+
+## 7. Advantages of LLM
+
+1. Understands human language.
+2. Generates human-like text.
+3. Supports multiple languages.
+4. Helps in code generation.
+5. Summarizes large documents.
+6. Supports question answering.
+7. Automates language-related tasks.
+
+## 8. Limitations of LLM
+
+1. Can generate incorrect information.
+2. May produce hallucinations.
+3. Requires large computational resources.
+4. May generate biased responses.
+5. Knowledge may be outdated.
+6. Does not always understand information like a human.
+
+---
+
+## 9. Difference Between AI, ML, DL, and LLM
+
+| Technology | Meaning |
+|---|---|
+| AI | Artificial Intelligence |
+| ML | Machine Learning |
+| DL | Deep Learning |
+| LLM | Large Language Model |
+
+### Relationship
+
+```text
+Artificial Intelligence (AI)
+          |
+          v
+    Machine Learning (ML)
+          |
+          v
+     Deep Learning (DL)
+          |
+          v
+       LLM (Some DL Models)
+```
+
+**Note:** LLMs are generally based on Deep Learning, but not every Deep Learning model is an LLM.
+
+---
+
+## 10. LLM vs Generative AI vs Agentic AI
+
+| Feature | LLM | Generative AI | Agentic AI |
+|---|---|---|---|
+| Meaning | Large Language Model | AI that generates content | AI that achieves goals autonomously |
+| Main Purpose | Understand and generate language | Create new content | Plan and execute tasks |
+| Output | Mainly text and tokens | Text, images, audio, video, code | Completed tasks or actions |
+| Example | GPT, Llama | ChatGPT, DALL-E | Autonomous task-execution agent |
+
+**Important Relationship:**
+
+- LLM is a type of AI model.
+- Generative AI is a category of AI systems that generate new content.
+- Agentic AI focuses on autonomous goal-oriented behavior.
+- LLMs can be used as the reasoning engine of Agentic AI.
+
+---
+
 
