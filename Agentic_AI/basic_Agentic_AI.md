@@ -544,4 +544,170 @@ Artificial Intelligence (AI)
 
 ---
 
+# Tool Calling in AI (Function Calling)
+
+## 1. What is Tool Calling?
+
+**Definition:**
+
+Tool Calling is a capability of an AI model that allows it to request external tools, functions, or APIs to perform tasks and retrieve information.
+
+**বাংলা ব্যাখ্যা:**
+
+Tool Calling হলো AI-এর এমন একটি ক্ষমতা, যার মাধ্যমে AI প্রয়োজন অনুযায়ী বাইরের Tool, Function অথবা API ব্যবহার করার অনুরোধ করে কোনো কাজ সম্পন্ন করতে বা তথ্য সংগ্রহ করতে পারে।
+
+**Examples:**
+- Google Search API
+- Calculator
+- Weather API
+- Database API
+- Gmail API
+- Python Code Execution
+
+## 2. Why is Tool Calling Needed?
+
+An LLM has some limitations:
+- It may not have real-time information.
+- It cannot directly access a database by itself.
+- It cannot independently execute external operations.
+- It may need external tools for complex calculations.
+
+**Solution:** Tool Calling allows an AI application to connect with external tools and services.
+
+## 3. How Does Tool Calling Work?
+
+Example: User asks, "What is the weather in Dhaka?"
+
+```text
+1. User Input
+      |
+      v
+2. AI Model Understands the Request
+      |
+      v
+3. AI Selects the Weather Tool
+      |
+      v
+4. AI Generates a Tool Call Request
+      |
+      v
+5. Application Executes the Weather API
+      |
+      v
+6. API Returns Weather Information
+      |
+      v
+7. AI Model Processes the Result
+      |
+      v
+8. Final Answer to the User
+```
+
+**Important:** The AI model requests the tool call. The application or runtime executes the actual tool and returns its result to the model.
+
+## 4. Real-Life Examples
+
+| User Request | Tool Used |
+|---|---|
+| What is 25 × 20? | Calculator |
+| What is the weather in Dhaka? | Weather API |
+| Find information about AI | Google Search API |
+| Show student information | Database API |
+| Send an email | Gmail API |
+
+## 5. Tool Calling Example in Java Spring Boot
+
+Suppose an AI application needs to find a student from a database.
+
+**Step 1: Tool/Function Definition**
+
+```java
+public Student getStudentById(Long id) {
+    return studentRepository.findById(id)
+        .orElseThrow(() ->
+            new RuntimeException("Student not found"));
+}
+```
+
+**Step 2: AI Requests the Tool**
+
+```text
+Tool Name: getStudentById
+Arguments:
+{
+    "id": 101
+}
+```
+
+**Step 3: Application Executes the Function**
+
+The Spring Boot application calls the function and retrieves student information from the database.
+
+**Step 4: Tool Returns the Result**
+
+```json
+{
+    "id": 101,
+    "name": "Abdullah",
+    "department": "ICT"
+}
+```
+
+**Step 5: AI Generates the Final Answer**
+
+```text
+Student ID: 101
+Name: Abdullah
+Department: ICT
+```
+
+## 6. Tool Calling vs Function Calling
+
+| Tool Calling | Function Calling |
+|---|---|
+| Broader concept | A common form of tool calling |
+| Can involve APIs, search, databases, and other tools | Usually involves calling a defined function |
+| Used to interact with external capabilities | Used to execute a specific function |
+
+**Note:** In many AI frameworks, these terms are used interchangeably.
+
+## 7. Normal AI Response vs Tool Calling
+
+| Normal AI Response | Tool Calling |
+|---|---|
+| Generates an answer from its available context | Requests an external tool |
+| May not access live information | Can retrieve live information through tools |
+| Does not require external execution | Requires application/runtime execution |
+| Example: Explain Java | Example: Search the latest Java version |
+
+## 8. Benefits of Tool Calling
+
+1. Access to real-time information.
+2. Database integration.
+3. Automation of tasks.
+4. Complex calculations.
+5. Integration with external APIs.
+6. More useful AI applications.
+
+## 9. Limitations of Tool Calling
+
+1. Depends on external tools and APIs.
+2. API failures can interrupt tasks.
+3. Requires proper security and authorization.
+4. Incorrect tool selection can produce incorrect results.
+5. Tool execution may increase response time.
+
+## 10. Relationship Between LLM, Tool Calling, AI Agent and Agentic AI
+
+| Concept | Meaning |
+|---|---|
+| LLM | Understands and generates human-like language |
+| Tool Calling | Allows an AI application to request external tools |
+| AI Agent | An intelligent system that perceives, reasons, and takes actions toward a goal |
+| Agentic AI | An AI approach that emphasizes autonomous planning and multi-step task execution |
+
+**Example:**
+
+An AI agent can use an LLM to understand a request, Tool Calling to access a database, and external APIs to complete a task.
+
 
