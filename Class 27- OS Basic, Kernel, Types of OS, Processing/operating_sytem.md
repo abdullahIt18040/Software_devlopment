@@ -46,6 +46,8 @@ Main Goal: Maximize CPU Utilization (CPU-এর ব্যবহার বৃদ�
 
 ### 3. Multitasking Operating System
 - Allows multiple tasks to run apparently at the same time.
+- একাধিক Task-কে এমনভাবে চালানোর সুযোগ দেয়, যেন সেগুলো একই সময়ে চলছে।
+- Multitasking = Multiple Tasks + Time Sharing + Context Switching.
 - Example: Listening to music while browsing.
 
 ### 4. Multiprocessing Operating System
