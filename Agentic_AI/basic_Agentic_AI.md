@@ -177,4 +177,7 @@ Agentic AI:
 | Customer Service | Automated customer support |
 
 ---
+- AI Agent = The intelligent entity that performs tasks.
+- Agentic AI = The autonomous, goal-oriented approach to performing tasks.
+সহজভাবে: AI Agent হলো কর্মী, আর Agentic AI হলো সেই কর্মীকে স্বায়ত্তশাসিতভাবে লক্ষ্য অর্জনের জন্য কাজ করানোর পদ্ধতি।
 
