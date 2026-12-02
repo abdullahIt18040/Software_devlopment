@@ -22,12 +22,7 @@
 
 ## How It Works / কীভাবে কাজ করে
 
-```
-Index: Documents (PDFs, wikis, support tickets, code, etc.) are split into chunks and converted into embeddings, numeric vectors that capture meaning. These are stored in a vector database.
-Retrieve: When a question comes in, it's embedded the same way, and the most similar chunks are fetched.
-Augment: Those chunks are added to the prompt alongside the question.
-Generate: The model answers using the retrieved text as grounding, often with citations.
-```
+
 
 | Step | English | বাংলা |
 |------|---------|-------|
