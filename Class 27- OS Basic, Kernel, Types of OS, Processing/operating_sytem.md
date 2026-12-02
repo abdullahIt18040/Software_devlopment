@@ -549,5 +549,6 @@ Fault Isolation prevents a failure in one component from directly affecting othe
 
 ---
 
+<img width="1135" height="676" alt="image" src="https://github.com/user-attachments/assets/097237cd-4e93-4a83-90d5-c8d7189835f4" />
 
 
