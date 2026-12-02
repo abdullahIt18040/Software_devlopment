@@ -181,3 +181,116 @@ Agentic AI:
 - Agentic AI = The autonomous, goal-oriented approach to performing tasks.
 সহজভাবে: AI Agent হলো কর্মী, আর Agentic AI হলো সেই কর্মীকে স্বায়ত্তশাসিতভাবে লক্ষ্য অর্জনের জন্য কাজ করানোর পদ্ধতি।
 
+# Agentic AI vs Generative AI
+
+## 1. What is Generative AI?
+
+**English Definition:**
+
+Generative AI is a type of Artificial Intelligence that can generate new content such as text, images, audio, video, and computer code based on user input.
+
+**বাংলা ব্যাখ্যা:**
+
+Generative AI হলো এক ধরনের কৃত্রিম বুদ্ধিমত্তা, যা ব্যবহারকারীর দেওয়া ইনপুট বা নির্দেশনার ভিত্তিতে নতুন Text, Image, Audio, Video এবং Code তৈরি করতে পারে।
+
+### Examples
+
+1. ChatGPT – Generates text and code.
+2. Google Gemini – Generates text and images.
+3. DALL-E – Generates images.
+4. GitHub Copilot – Generates code.
+
+---
+
+## 2. What is Agentic AI?
+
+**English Definition:**
+
+Agentic AI is an AI approach that enables systems to autonomously reason, plan, make decisions, use tools, and execute multiple steps to achieve specific goals with minimal human intervention.
+
+**বাংলা ব্যাখ্যা:**
+
+Agentic AI হলো এমন একটি AI পদ্ধতি, যার মাধ্যমে AI নিজে যুক্তি প্রয়োগ করতে পারে, পরিকল্পনা করতে পারে, সিদ্ধান্ত নিতে পারে, বিভিন্ন Tool ব্যবহার করতে পারে এবং একাধিক ধাপে কাজ সম্পন্ন করে নির্দিষ্ট লক্ষ্য অর্জন করতে পারে।
+
+### Example
+
+**User:** Develop a Student Management System using Spring Boot.
+
+Agentic AI can:
+
+1. Understand the requirements.
+2. Plan the project structure.
+3. Generate Java code.
+4. Create database entities.
+5. Develop REST APIs.
+6. Run tests.
+7. Identify and fix errors.
+
+---
+
+## 3. Difference Between Generative AI and Agentic AI
+
+| Feature | Generative AI | Agentic AI |
+|---|---|---|
+| Main Purpose | Generate new content | Achieve specific goals |
+| Focus | Content generation | Task execution |
+| Working | Generates responses based on prompts | Plans and executes multiple steps |
+| Decision Making | Primarily generates content | Can make decisions autonomously |
+| Planning | Not necessarily required | Often uses multi-step planning |
+| Tool Usage | May use external tools | Often uses multiple tools |
+| Autonomy | Usually prompt-driven | Goal-oriented and autonomous |
+| Output | Text, images, audio, video, code | Completed tasks or actions |
+| Example | ChatGPT generating Java code | AI agent creating and testing a Java project |
+
+---
+
+## 4. How Do They Work Together?
+
+Generative AI and Agentic AI are not competitors. They can work together.
+
+- **Generative AI:** Generates content.
+- **Agentic AI:** Plans and executes tasks.
+- **LLM:** Can act as the reasoning engine of an AI Agent.
+
+### Example: Software Development
+
+**User Goal:** Create a Student Management System using Spring Boot.
+
+```text
+             User Goal
+                 |
+                 v
+             Agentic AI
+                 |
+          Planning & Reasoning
+                 |
+                 v
+            Generative AI
+                 |
+          Generate Java Code
+                 |
+                 v
+          Tools & Execution
+                 |
+       +---------+---------+
+       |         |         |
+      IDE     Database   Testing
+       |         |         |
+       +---------+---------+
+                 |
+                 v
+        Completed Application
+```
+
+**বাংলা ব্যাখ্যা:**
+
+1. Agentic AI প্রথমে ব্যবহারকারীর লক্ষ্য বুঝবে।
+2. কাজের পরিকল্পনা তৈরি করবে।
+3. Generative AI ব্যবহার করে Java Code তৈরি করবে।
+4. IDE, Database এবং Testing Tools ব্যবহার করবে।
+5. Code পরীক্ষা করবে এবং প্রয়োজন হলে Error Fix করবে।
+
+---
+<img width="895" height="249" alt="image" src="https://github.com/user-attachments/assets/846a39b5-c2e2-48c8-95be-08dc169f258e" />
+
+
