@@ -724,4 +724,48 @@ Examples:
 
 ---
 
+# Organization of Operating System (OS)
+
+## 1. Definition
+
+**English:**
+
+Operating System Organization refers to the internal structure of an operating system and how its components are arranged and communicate with each other.
+
+**বাংলা:**
+
+Operating System Organization হলো Operating System-এর অভ্যন্তরীণ গঠন, যেখানে বিভিন্ন অংশ (যেমন Kernel, Memory Management, Process Management) কীভাবে সাজানো থাকে এবং একে অপরের সাথে কাজ করে তা বোঝানো হয়।
+
+## 2. Basic Organization of an Operating System
+
+An operating system works as an interface between users/applications and computer hardware.
+
+```text
+       User
+         |
+         v
+ Application Programs
+         |
+         v
+ System Call Interface
+         |
+         v
+       Kernel
+         |
+         v
+      Hardware
+```
+
+### Main Components
+
+| Component | Function |
+|---|---|
+| Process Management | Manages running processes |
+| Memory Management | Allocates and deallocates memory |
+| File System Management | Manages files and directories |
+| Device Management | Controls I/O devices |
+| CPU Scheduling | Allocates CPU time |
+| Security Management | Protects system resources |
+| System Call Interface | Provides access to OS services |
+
 
