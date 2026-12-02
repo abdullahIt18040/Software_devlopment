@@ -33,6 +33,17 @@
 - Multiple users share CPU time.
 - বাংলা: একাধিক User CPU-এর সময় ভাগ করে ব্যবহার করে।
 
+### Multiprogramming Operating System
+- 1. Definition
+- A Multiprogramming Operating System is an operating system that keeps multiple programs in main memory (RAM) at the same - time and switches the CPU between them to maximize CPU utilization.
+
+- বাংলা ব্যাখ্যা:
+
+- Multiprogramming Operating System হলো এমন একটি Operating System, যেখানে একাধিক Program একই সময়ে RAM-এ রাখা হয়। যখন -
+- একটি Program I/O operation-এর জন্য অপেক্ষা করে, তখন CPU অন্য একটি Program execute করে।
+
+Main Goal: Maximize CPU Utilization (CPU-এর ব্যবহার বৃদ্ধি করা)।
+
 ### 3. Multitasking Operating System
 - Allows multiple tasks to run apparently at the same time.
 - Example: Listening to music while browsing.
