@@ -128,7 +128,7 @@ Agentic AI generally follows a continuous feedback loop.
 **বাংলা:** Agentic AI প্রথমে লক্ষ্য বুঝে, তারপর পরিকল্পনা তৈরি করে, Tool ব্যবহার করে কাজ সম্পন্ন করে এবং ফলাফল যাচাই করে। লক্ষ্য অর্জিত না হলে আবার পরিকল্পনা ও কাজের ধাপ শুরু করে।
 
 ---
-Standard Chatbot = সাধারণ চ্যাটবট।
+### Standard Chatbot = সাধারণ চ্যাটবট।
 
 Definition: A Standard Chatbot is an AI-based program that interacts with users ..User input or asked  Question it provides answer  according to their questions based on predefined rules or trained language models.
 
