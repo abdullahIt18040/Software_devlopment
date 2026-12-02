@@ -551,4 +551,177 @@ Fault Isolation prevents a failure in one component from directly affecting othe
 
 <img width="1135" height="676" alt="image" src="https://github.com/user-attachments/assets/097237cd-4e93-4a83-90d5-c8d7189835f4" />
 
+# Control Program and Service Program in Operating System (OS)
+
+## 1. Control Program
+
+### Definition
+
+**English:**
+
+A Control Program is a part of an operating system that controls the execution of programs and manages the overall operation of a computer system.
+
+**বাংলা:**
+
+Control Program হলো Operating System-এর এমন একটি অংশ, যা Computer System-এর কার্যক্রম নিয়ন্ত্রণ করে এবং বিভিন্ন Program-এর Execution পরিচালনা করে।
+
+**Remember:** Control Program = Controls the Computer System.
+
+### Functions of Control Program
+
+1. **Process Management:** Controls process execution.
+2. **Memory Management:** Manages memory allocation and deallocation.
+3. **I/O Management:** Controls input and output operations.
+4. **Resource Management:** Manages CPU, memory and other resources.
+5. **Interrupt Handling:** Handles system interrupts.
+6. **Program Execution:** Controls program execution.
+
+### Types / Components of Control Program
+
+#### A. Supervisory Program
+
+**Definition:** A Supervisory Program supervises and controls the overall operation of a computer system.
+
+**বাংলা:** Supervisory Program পুরো Computer System-এর কার্যক্রম পর্যবেক্ষণ ও নিয়ন্ত্রণ করে।
+
+**Functions:**
+- System supervision.
+- Resource management.
+- Process control.
+- Interrupt handling.
+- I/O control.
+
+#### B. Job Control Program
+
+**Definition:** A Job Control Program manages and controls the execution of jobs in a computer system.
+
+**বাংলা:** Job Control Program Computer System-এ বিভিন্ন Job-এর Execution পরিচালনা ও নিয়ন্ত্রণ করে।
+What is a Job in Operating System (OS)?
+1. Definition
+English:
+
+A Job is a unit of work submitted to a computer system for execution.
+
+বাংলা ব্যাখ্যা:
+
+Job হলো Computer System-এ সম্পন্ন করার জন্য জমা দেওয়া একটি নির্দিষ্ট কাজ বা কাজের সমষ্টি।
+
+সহজভাবে:
+
+Job = A Task Submitted to the Computer for Execution.
+
+**Functions:**
+- Job Scheduling.
+- Job Sequencing.
+- Job Selection.
+- Job Submission.
+- Job Monitoring.
+
+### Supervisory Program vs Job Control Program
+
+| Supervisory Program | Job Control Program |
+|---|---|
+| Supervises overall system operations | Controls job execution |
+| Broader scope | Job-focused scope |
+| Manages system resources | Manages job execution |
+| System supervision | Job scheduling and sequencing |
+
+---
+
+## 2. Service Program
+
+### Definition
+
+**English:**
+
+A Service Program is a utility program that helps users perform common tasks such as file management, program development and system maintenance.
+
+**বাংলা:**
+
+Service Program হলো Operating System-এর Utility Program, যা User-কে বিভিন্ন কাজ যেমন File Management, Program Development এবং System Maintenance করতে সাহায্য করে।
+
+**Remember:** Service Program = Helps Users Perform Tasks.
+
+### Functions of Service Program
+
+1. File Management.
+2. File Editing.
+3. Program Development.
+4. Disk Management.
+5. File Compression.
+6. Data Backup.
+7. System Maintenance.
+
+### Types of Service Programs
+
+#### A. File Management Programs
+
+**কাজ:** File ও Folder তৈরি, Delete, Copy, Move এবং Rename করা।
+
+Examples:
+- File Manager
+- Windows Explorer
+- Linux File Utilities
+
+#### B. File Editing Programs
+
+**কাজ:** Text File তৈরি ও Edit করা।
+
+Examples:
+- Notepad
+- Vim
+- Nano
+
+#### C. Language Translators
+
+**কাজ:** Programming Language-কে Machine Code বা Target Code-এ Convert করা।
+
+| Program | Function |
+|---|---|
+| Compiler | Translates High-Level Language into Target Code |
+| Interpreter | Executes source code, usually statement by statement |
+| Assembler | Converts Assembly Language into Machine Code |
+
+#### D. Program Development Tools
+
+**কাজ:** Software Development ও Program Execution-এ সাহায্য করা।
+
+| Program | Function |
+|---|---|
+| Linker | Combines object files and libraries |
+| Loader | Loads executable programs into memory |
+| Debugger | Finds and helps fix programming errors |
+
+#### E. Disk Management Programs
+
+**কাজ:** Disk ও Storage পরিচালনা করা।
+
+Examples:
+- Disk Cleanup
+- Disk Defragmenter
+- Disk Formatting Utility
+
+#### F. Backup and Compression Programs
+
+**কাজ:** Data Backup এবং File Size কমানো।
+
+Examples:
+- Backup Utility
+- 7-Zip
+- WinRAR
+
+---
+
+## 3. Control Program vs Service Program
+
+| Feature | Control Program | Service Program |
+|---|---|---|
+| Main Purpose | Controls system operations | Helps users perform tasks |
+| Main Focus | System management | Utility services |
+| Process | Controls program execution | Supports program development |
+| Resource Management | Manages system resources | Provides supporting utilities |
+| Examples | Supervisory Program, Job Control Program | Compiler, Editor, Debugger, File Manager |
+
+---
+
 
