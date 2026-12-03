@@ -327,3 +327,158 @@ User Interaction
 | Limited duration | Longer duration |
 | Example: Current conversation | Example: User preferences |
 
+# Multi-Agent System (MAS) in AI
+
+## 1. What is a Multi-Agent System?
+
+**Definition:**
+
+A Multi-Agent System (MAS) is a system where multiple AI agents work together or independently to achieve individual or common goals.
+
+**বাংলা অর্থ:** বহু-এজেন্ট ব্যবস্থা।
+
+**বাংলা ব্যাখ্যা:**
+
+Multi-Agent System হলো এমন একটি সিস্টেম যেখানে একাধিক AI Agent একসঙ্গে অথবা স্বাধীনভাবে কাজ করে নির্দিষ্ট লক্ষ্য অর্জন করে।
+
+**Example:**
+
+Suppose you want to develop an e-commerce website using AI agents.
+
+Different agents perform different tasks:
+
+- **Frontend Agent:** Develops the React.js frontend.
+- **Backend Agent:** Develops Spring Boot APIs.
+- **Database Agent:** Designs the PostgreSQL database.
+- **Testing Agent:** Tests the application.
+- **Coordinator Agent:** Coordinates all agents.
+
+## 2. How Does a Multi-Agent System Work?
+
+```text
+             User Goal
+                 |
+                 v
+          Coordinator Agent
+                 |
+       +---------+---------+
+       |         |         |
+       v         v         v
+   Frontend   Backend   Database
+    Agent      Agent     Agent
+       |         |         |
+       v         v         v
+   React.js  Spring Boot PostgreSQL
+       |         |         |
+       +---------+---------+
+                 |
+                 v
+           Testing Agent
+                 |
+                 v
+          Final Application
+```
+
+**Working Steps:**
+
+1. User provides a goal.
+2. Coordinator Agent analyzes the task.
+3. Task is divided into smaller subtasks.
+4. Different agents perform assigned tasks.
+5. Agents share information or results when needed.
+6. Coordinator combines the results.
+7. Final output is delivered.
+
+## 3. Main Components of a Multi-Agent System
+
+| Component | Definition |
+|---|---|
+| Agents | Independent entities that perform tasks |
+| Environment | The surroundings in which agents operate |
+| Communication | Sharing information between agents |
+| Coordination | Organizing the activities of agents |
+| Cooperation | Working together to achieve a common goal |
+| Task Allocation | Assigning tasks to different agents |
+
+## 4. Types of Multi-Agent Systems
+
+### 1. Cooperative Multi-Agent System
+
+**Definition:**
+
+Multiple agents work together to achieve a common goal.
+
+**বাংলা:** একাধিক Agent একটি সাধারণ লক্ষ্য অর্জনের জন্য একসঙ্গে কাজ করে।
+
+**Example:** Multiple AI agents collaborate to develop a software application.
+
+### 2. Competitive Multi-Agent System
+
+**Definition:**
+
+Multiple agents compete with each other to achieve their individual goals.
+
+**বাংলা:** একাধিক Agent নিজেদের লক্ষ্য অর্জনের জন্য একে অপরের সঙ্গে প্রতিযোগিতা করে।
+
+**Example:** AI agents competing in a chess game.
+
+### 3. Hybrid Multi-Agent System
+
+**Definition:**
+
+A system where agents cooperate in some situations and compete in others.
+
+**বাংলা:** যেখানে Agent-রা কিছু ক্ষেত্রে সহযোগিতা করে এবং কিছু ক্ষেত্রে প্রতিযোগিতা করে।
+
+**Example:** Multiple companies' AI agents negotiating prices while competing for business.
+
+## 5. Single-Agent vs Multi-Agent System
+
+| Single-Agent System | Multi-Agent System |
+|---|---|
+| Uses one agent | Uses multiple agents |
+| One agent performs the tasks | Different agents perform different tasks |
+| Simpler coordination | Requires coordination among agents |
+| Suitable for smaller tasks | Suitable for complex tasks |
+| Example: One AI chatbot | Example: AI software development team |
+
+## 6. Advantages of Multi-Agent Systems
+
+1. Task distribution.
+2. Parallel task execution.
+3. Faster completion of complex tasks in suitable situations.
+4. Specialization of agents.
+5. Scalability.
+6. Collaboration and problem-solving.
+
+## 7. Limitations of Multi-Agent Systems
+
+1. Complex coordination.
+2. Communication overhead.
+3. Higher computational cost.
+4. Conflicts between agents.
+5. Difficulties in monitoring and debugging.
+6. Security and reliability challenges.
+
+## 8. Real-Life Applications
+
+- Autonomous vehicles.
+- Robotics.
+- Smart traffic management.
+- E-commerce systems.
+- Healthcare systems.
+- Financial trading simulations.
+- AI-powered software development.
+
+## 9. Multi-Agent System vs Agentic AI
+
+| Multi-Agent System | Agentic AI |
+|---|---|
+| Multiple agents work together or independently | AI systems perform goal-oriented tasks with varying levels of autonomy |
+| Focuses on interaction among agents | Focuses on autonomous planning and execution |
+| Can be cooperative or competitive | Can use one or multiple agents |
+| Example: Multiple AI agents developing software | Example: An AI system independently planning and executing a task |
+
+**Important:** A Multi-Agent System can use Agentic AI, but the two terms are not the same.
+
+
