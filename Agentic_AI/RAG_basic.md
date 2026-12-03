@@ -211,3 +211,119 @@ Planning and Reasoning work together in an AI Agent.
 ```
 
 
+# Memory in AI Agents
+
+## 1. What is Memory?
+
+**Definition:**
+
+Memory is the ability of an AI Agent to store and retrieve information from previous interactions or experiences.
+
+**বাংলা অর্থ:** স্মৃতি / তথ্য মনে রাখার ক্ষমতা।
+
+**বাংলা ব্যাখ্যা:**
+
+Memory হলো AI Agent-এর এমন একটি ক্ষমতা, যার মাধ্যমে এটি পূর্বের তথ্য, অভিজ্ঞতা বা কথোপকথন সংরক্ষণ করতে পারে এবং প্রয়োজন অনুযায়ী সেগুলো ব্যবহার করতে পারে।
+
+**Example:**
+
+A user tells an AI Agent:
+
+```text
+My favorite programming language is Java.
+```
+
+Later, the user asks:
+
+```text
+Which programming language do I like?
+```
+
+The AI Agent can use its stored memory to answer:
+
+```text
+You like Java.
+```
+
+## 2. Types of Memory in AI
+
+### 1. Short-Term Memory
+
+**Definition:**
+
+Short-Term Memory stores information temporarily during the current conversation or task.
+
+**বাংলা:** অল্প সময়ের জন্য তথ্য মনে রাখা।
+
+**Example:** Remembering the user's current question during a conversation.
+
+### 2. Long-Term Memory
+
+**Definition:**
+
+Long-Term Memory stores information for future use across multiple conversations or tasks.
+
+**বাংলা:** দীর্ঘ সময়ের জন্য তথ্য সংরক্ষণ করা।
+
+**Example:** Remembering a user's programming language preference for future conversations.
+
+### 3. Episodic Memory
+
+**Definition:**
+
+Episodic Memory stores information about past events and experiences.
+
+**বাংলা:** অতীতের ঘটনা ও অভিজ্ঞতা মনে রাখা।
+
+**Example:** Remembering what happened in a previous conversation.
+
+### 4. Semantic Memory
+
+**Definition:**
+
+Semantic Memory stores general facts, knowledge, and concepts.
+
+**বাংলা:** সাধারণ তথ্য, জ্ঞান ও ধারণা সংরক্ষণ করা।
+
+**Example:** Knowing that Java is an object-oriented programming language.
+
+### 5. Procedural Memory
+
+**Definition:**
+
+Procedural Memory stores knowledge about how to perform tasks or procedures.
+
+**বাংলা:** কোনো কাজ কীভাবে করতে হয়, সেই পদ্ধতি মনে রাখা।
+
+**Example:** Remembering the steps required to deploy a Spring Boot application.
+
+## 3. How Does Memory Work?
+
+```text
+User Interaction
+       |
+       v
+  Information
+       |
+       v
+  Store Memory
+       |
+       v
+ Retrieve Memory
+       |
+       v
+ Use Previous Information
+       |
+       v
+  Generate Response
+```
+
+## 4. Short-Term Memory vs Long-Term Memory
+
+| Short-Term Memory | Long-Term Memory |
+|---|---|
+| Stores temporary information | Stores information for future use |
+| Used during current tasks | Used across multiple tasks |
+| Limited duration | Longer duration |
+| Example: Current conversation | Example: User preferences |
+
