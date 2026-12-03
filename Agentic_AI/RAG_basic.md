@@ -134,3 +134,80 @@ answer = llm(prompt)
 | Reranker | Model that re-orders results by relevance | প্রাসঙ্গিকতা অনুযায়ী ফলাফল নতুন করে সাজানো মডেল |
 | Hallucination | Confident but incorrect model output | মডেলের আত্মবিশ্বাসী কিন্তু ভুল উত্তর |
 | Hybrid search | Vector search combined with keyword search | ভেক্টর ও কীওয়ার্ড সার্চের সমন্বয় |
+# Planning and Reasoning in AI
+
+## 1. Planning
+
+**Definition:**
+
+Planning is the process of deciding what steps are needed to achieve a specific goal.
+
+**বাংলা অর্থ:** পরিকল্পনা করা।
+
+**বাংলা ব্যাখ্যা:**
+
+কোনো নির্দিষ্ট লক্ষ্য অর্জনের জন্য কী কী কাজ করতে হবে এবং কোন কাজটি আগে বা পরে করতে হবে, তা নির্ধারণ করাকে Planning বলে।
+
+**Example:**
+
+An AI Agent wants to book a flight.
+
+1. Search available flights.
+2. Compare ticket prices.
+3. Select a suitable flight.
+4. Book the ticket.
+
+## 2. Reasoning
+
+**Definition:**
+
+Reasoning is the process of analyzing information and using logic to make decisions or solve problems.
+
+**বাংলা অর্থ:** যুক্তি প্রয়োগ / বিচার-বিশ্লেষণ।
+
+**বাংলা ব্যাখ্যা:**
+
+কোনো তথ্য বিশ্লেষণ করে যুক্তির মাধ্যমে সিদ্ধান্ত নেওয়া বা সমস্যা সমাধান করার প্রক্রিয়াকে Reasoning বলে।
+
+**Example:**
+
+An AI Agent finds two flights:
+
+- Flight A: $500
+- Flight B: $400
+
+The agent analyzes the prices and selects Flight B if both flights meet the user's requirements.
+
+## 3. Planning vs Reasoning
+
+| Planning | Reasoning |
+|---|---|
+| Decides what steps to follow. | Analyzes information and makes logical decisions. |
+| Focuses on how to achieve a goal. | Focuses on why or which decision is appropriate. |
+| Example: Creating a flight booking plan. | Example: Choosing the cheaper suitable flight. |
+
+## 4. Relationship Between Planning and Reasoning
+
+Planning and Reasoning work together in an AI Agent.
+
+```text
+       User Goal
+           |
+           v
+        Reasoning
+  (Analyze information)
+           |
+           v
+         Planning
+   (Decide the steps)
+           |
+           v
+         Action
+    (Execute the steps)
+           |
+           v
+        Evaluation
+   (Check the result)
+```
+
+
