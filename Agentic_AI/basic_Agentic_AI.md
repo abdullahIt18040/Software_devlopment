@@ -710,4 +710,125 @@ Department: ICT
 
 An AI agent can use an LLM to understand a request, Tool Calling to access a database, and external APIs to complete a task.
 
+# Autonomous System in AI
+
+## 1. What is an Autonomous System?
+
+**Definition:**
+
+An Autonomous System is a system that can operate, make decisions, and perform tasks independently with minimal human intervention.
+
+**বাংলা অর্থ:** স্বায়ত্তশাসিত ব্যবস্থা / স্বাধীনভাবে পরিচালিত সিস্টেম।
+
+**বাংলা ব্যাখ্যা:**
+
+Autonomous System হলো এমন একটি সিস্টেম, যা মানুষের খুব কম হস্তক্ষেপে নিজে নিজে কাজ করতে, সিদ্ধান্ত নিতে এবং নির্দিষ্ট লক্ষ্য অর্জন করতে পারে।
+
+**Example:**
+
+A self-driving car can:
+- Detect roads and obstacles.
+- Identify traffic signals.
+- Make driving decisions.
+- Control speed and direction.
+- Reach a destination with limited human intervention.
+
+## 2. Characteristics of an Autonomous System
+
+| Characteristic | Explanation |
+|---|---|
+| Autonomy | Operates independently |
+| Perception | Understands its environment |
+| Decision-Making | Makes decisions based on available information |
+| Planning | Plans steps to achieve goals |
+| Action | Performs tasks |
+| Adaptability | Adjusts to changing conditions |
+| Learning | Improves performance through experience (in learning-based systems) |
+
+## 3. How Does an Autonomous System Work?
+
+```text
+       Environment
+            |
+            v
+        Perception
+            |
+            v
+        Reasoning
+            |
+            v
+         Planning
+            |
+            v
+          Action
+            |
+            v
+        Evaluation
+            |
+            v
+    Environment Feedback
+            |
+            +------> Repeat
+```
+
+**Working Steps:**
+
+1. **Perception:** Collects information from the environment.
+2. **Reasoning:** Analyzes the collected information.
+3. **Planning:** Decides what steps to take.
+4. **Action:** Performs the required task.
+5. **Evaluation:** Checks the result and adjusts if necessary.
+
+## 4. Examples of Autonomous Systems
+
+1. Self-driving cars.
+2. Autonomous robots.
+3. Drones.
+4. Smart home systems.
+5. Autonomous industrial machines.
+6. AI-powered virtual agents.
+
+## 5. Autonomous System vs Automated System
+
+| Autonomous System | Automated System |
+|---|---|
+| Can make decisions independently | Follows predefined rules or instructions |
+| Can adapt to changing situations | Usually performs predefined tasks |
+| Requires minimal human intervention | Often requires predefined configuration or supervision |
+| Example: Self-driving car | Example: Automatic washing machine |
+
+**Remember:**
+
+- Automated = Follows predefined instructions.
+- Autonomous = Makes decisions and operates independently.
+
+## 6. Autonomous System vs AI Agent
+
+| Autonomous System | AI Agent |
+|---|---|
+| A system that operates independently | An intelligent entity that perceives, reasons, and takes actions |
+| Focuses on independent operation | Focuses on goal-oriented intelligent behavior |
+| May use AI or non-AI technology | Usually uses AI techniques |
+| Example: Autonomous robot | Example: AI assistant that plans and performs tasks |
+
+**Important:** An AI Agent can be autonomous, but not every AI Agent is fully autonomous.
+
+## 7. Advantages of Autonomous Systems
+
+1. Reduces human effort.
+2. Performs repetitive tasks efficiently.
+3. Can operate continuously.
+4. Makes decisions quickly.
+5. Improves productivity.
+6. Can work in dangerous environments.
+
+## 8. Limitations of Autonomous Systems
+
+1. High development cost.
+2. Security risks.
+3. Technical failures.
+4. Difficulties in unexpected situations.
+5. Requires monitoring and maintenance.
+6. May make incorrect decisions.
+
 
