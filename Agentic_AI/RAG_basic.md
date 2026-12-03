@@ -62,6 +62,7 @@ flowchart LR
 | Cheaper and easier to update than fine-tuning | fine-tuning-এর চেয়ে সস্তা এবং হালনাগাদ রাখা সহজ |
 
 ---
+<img width="734" height="288" alt="image" src="https://github.com/user-attachments/assets/a3e84c9d-39f7-4e02-b1f4-895effa37a48" />
 
 ## Common Pitfalls / সাধারণ সমস্যা
 
