@@ -28,8 +28,8 @@
 |------|---------|-------|
 | 1. **Index** | Split documents (PDFs, wikis, tickets, code) into chunks and convert each into an embedding (a numeric vector that captures meaning). Store them in a vector database. | ডকুমেন্ট (PDF, উইকি, টিকেট, কোড) ছোট ছোট chunk-এ ভাগ করে প্রতিটিকে embedding-এ (অর্থ ধারণকারী সংখ্যার ভেক্টর) রূপান্তর করা হয় এবং ভেক্টর ডাটাবেসে রাখা হয়। |
 | 2. **Retrieve** | Embed the user's question the same way and fetch the most similar chunks. | প্রশ্নকেও একইভাবে embedding করে সবচেয়ে মিল আছে এমন chunk-গুলো বের করা হয়। |
-| 3. **Augment** | Add the retrieved chunks to the prompt along with the question. | খুঁজে পাওয়া chunk-গুলো প্রশ্নের সঙ্গে প্রম্পটে যুক্ত করা হয়। |
-| 4. **Generate** | The model answers grounded in the retrieved text, often with citations. | মডেল ওই তথ্যের ভিত্তিতে উত্তর দেয়, প্রায়ই সূত্রসহ। |
+| 3. **Augment** | Add the retrieved information to the user's question | খুঁজে পাওয়া chunk-গুলো প্রশ্নের সঙ্গে প্রম্পটে যুক্ত করা হয়। |
+| 4. **Generate** |The model generates an answer using the retrieved information, often mentioning its source | মডেল ওই তথ্যের ভিত্তিতে উত্তর দেয়, প্রায়ই সূত্রসহ। |
 
 ---
 
