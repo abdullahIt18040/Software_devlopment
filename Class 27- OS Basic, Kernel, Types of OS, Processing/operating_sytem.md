@@ -66,6 +66,134 @@ Main Goal: Maximize CPU Utilization (CPU-এর ব্যবহার বৃদ�
 <img width="769" height="400" alt="image" src="https://github.com/user-attachments/assets/7225c629-decc-45b0-91bf-6ac0a68becaa" />
 <img width="804" height="507" alt="image" src="https://github.com/user-attachments/assets/1eac377e-edfb-4ef5-88a2-4c51f2927e71" />
 
+# Network Operating System (NOS)
+
+## 1. Definition
+
+A **Network Operating System (NOS)** is an operating system that manages network resources and allows multiple computers to communicate and share resources over a network.
+
+**বাংলা ব্যাখ্যা:**
+
+Network Operating System হলো এমন একটি Operating System, যা Network-এর মাধ্যমে একাধিক Computer-কে Connect করে এবং তাদের মধ্যে File, Printer, Data ও অন্যান্য Resources Share করতে সাহায্য করে।
+
+**Main Goal:** Network Communication and Resource Sharing.
+
+---
+
+## 2. How Network OS Works
+
+Suppose an office has four computers connected through a network.
+
+- Computer 1 → File Sharing
+- Computer 2 → Printer Sharing
+- Computer 3 → Database Access
+- Computer 4 → File Access
+
+All computers can communicate and share resources through the network.
+
+---
+
+## 3. Key Features of Network OS
+
+### 1. File Sharing
+
+Allows users to share files over a network.
+
+**বাংলা:** Network-এর মাধ্যমে File আদান-প্রদান করা যায়।
+
+### 2. Printer Sharing
+
+Multiple computers can use a shared printer.
+
+**বাংলা:** একাধিক Computer একই Printer ব্যবহার করতে পারে।
+
+### 3. User Management
+
+Manages user accounts and access permissions.
+
+**বাংলা:** User Account এবং Access Permission নিয়ন্ত্রণ করে।
+
+### 4. Network Security
+
+Provides authentication and access control.
+
+**বাংলা:** Network-এর নিরাপত্তা নিশ্চিত করতে সাহায্য করে।
+
+### 5. Remote Access
+
+Allows users to access resources from remote computers.
+
+**বাংলা:** দূরবর্তী Computer থেকেও Network Resource ব্যবহার করা যায়।
+
+---
+
+## 4. Types / Architectures of Network OS
+
+There are two common network architectures:
+
+### A. Peer-to-Peer Network
+
+**Definition:**
+
+A network architecture where computers share resources directly with each other without requiring a dedicated central server.
+
+**বাংলা ব্যাখ্যা:**
+
+প্রতিটি Computer সরাসরি অন্য Computer-এর সঙ্গে File ও Resource Share করতে পারে। এখানে Dedicated Central Server বাধ্যতামূলক নয়।
+
+**Key Features:**
+- No dedicated central server is required.
+- Computers share resources directly.
+- Each computer can act as both client and server.
+- Suitable for small networks.
+
+**Example:** Windows Workgroup.
+
+### B. Client-Server Network
+
+**Definition:**
+
+A network architecture where a central server manages network resources and provides services to client computers.
+
+**বাংলা ব্যাখ্যা:**
+
+একটি Central Server Network-এর Resource নিয়ন্ত্রণ করে এবং Client Computer-গুলোকে বিভিন্ন Service প্রদান করে।
+
+**Key Features:**
+- Uses a dedicated central server.
+- Centralized user management.
+- Provides centralized security.
+- Supports file and printer sharing.
+- Suitable for large networks.
+
+**Examples:**
+- Windows Server
+- Linux Server
+
+---
+
+## 5. Advantages of Network OS
+
+1. **Resource Sharing:** Multiple computers can share files, printers and other resources.
+2. **Centralized Management:** Administrators can manage users and resources.
+3. **Security:** Provides authentication and access control.
+4. **Remote Access:** Users can access network resources remotely.
+5. **Data Backup:** Centralized backup can be maintained.
+
+---
+
+## 6. Disadvantages of Network OS
+
+1. Requires network administration.
+2. Server failure may affect many clients in client-server networks.
+3. Security risks.
+4. Network maintenance cost.
+5. Network failure can interrupt services.
+
+---
+
+
+
 ## 4. Components of Operating System
 
 | Component | Definition |
