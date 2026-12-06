@@ -501,6 +501,7 @@ Using the FCFS scheduling algorithm:
 <img width="839" height="365" alt="image" src="https://github.com/user-attachments/assets/a1f602b0-8495-4165-acd6-0b94747f0353" />
 <img width="659" height="264" alt="image" src="https://github.com/user-attachments/assets/eaca7d20-9df8-4183-af07-0a3aeafe6829" />
 <img width="882" height="437" alt="image" src="https://github.com/user-attachments/assets/f4b7e384-d11d-405f-92a4-dcb6fc6e8f85" />
+<img width="1382" height="631" alt="image" src="https://github.com/user-attachments/assets/8fa5fe6a-db4c-445e-bbac-441f0adbb3e2" />
 
 
 ### 2. Shortest Job First (SJF)
@@ -510,6 +511,9 @@ Using the FCFS scheduling algorithm:
 - Type: Non-Preemptive (Basic SJF).
 - Based on: Shortest Burst Time.
 - Advantage: Minimum average waiting time under ideal conditions.
+<img width="1304" height="598" alt="image" src="https://github.com/user-attachments/assets/6ca9b069-e68c-4c1e-8fa9-56c62b03d8f7" />
+<img width="1296" height="598" alt="image" src="https://github.com/user-attachments/assets/f8b22de3-df32-4e8f-9695-2616d5077ccb" />
+
 
 ### 3. Shortest Remaining Time First (SRTF)
 
