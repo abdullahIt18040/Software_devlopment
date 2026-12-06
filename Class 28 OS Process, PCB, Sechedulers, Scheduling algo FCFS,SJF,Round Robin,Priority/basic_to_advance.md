@@ -138,6 +138,7 @@ A **Process Scheduler** is a component of the Operating System that selects proc
 <img width="861" height="441" alt="image" src="https://github.com/user-attachments/assets/08108270-7054-4c24-93be-b9084f0966ee" />
 
 ### 1. Long-Term Scheduler (Job Scheduler)
+<img width="901" height="473" alt="image" src="https://github.com/user-attachments/assets/e1633e18-a7d2-4372-8794-57dbe503a7c6" />
 
 **Definition:** Selects processes from the job pool and loads them into main memory (Ready Queue).
 
@@ -148,6 +149,7 @@ A **Process Scheduler** is a component of the Operating System that selects proc
 - Also called Job Scheduler.
 
 ### 2. Short-Term Scheduler (CPU Scheduler)
+<img width="772" height="416" alt="image" src="https://github.com/user-attachments/assets/e571dd38-58b8-448c-9e27-f567ac19a7cf" />
 
 **Definition:** Selects a process from the Ready Queue and allocates the CPU to it.
 
@@ -158,6 +160,8 @@ A **Process Scheduler** is a component of the Operating System that selects proc
 - Also called CPU Scheduler.
 
 ### 3. Medium-Term Scheduler (Swapper)
+
+<img width="787" height="419" alt="image" src="https://github.com/user-attachments/assets/c65b083d-8e48-4334-88ae-925ab67e64b4" />
 
 **Definition:** Temporarily removes processes from main memory and later brings them back into memory.
 
@@ -235,4 +239,163 @@ A **Process Scheduler** is a component of the Operating System that selects proc
 **I/O-Bound:** File reading requires data to be retrieved from storage, so the process may spend more time waiting for I/O.
 
 
+<img width="719" height="378" alt="image" src="https://github.com/user-attachments/assets/925511a4-a839-4608-8314-c0b79c270229" />
+# CPU Scheduling Algorithms in Operating System (OS)
 
+## 1. Definition
+
+**CPU Scheduling** is the process of selecting a process from the Ready Queue and allocating the CPU to it for execution.
+
+**বাংলা:** Ready Queue থেকে একটি Process নির্বাচন করে CPU বরাদ্দ করার প্রক্রিয়াকে CPU Scheduling বলে।
+<img width="698" height="362" alt="image" src="https://github.com/user-attachments/assets/1e027c73-3645-4558-ad6f-749f324a62b5" />
+
+## 2. CPU Scheduling Algorithms
+
+CPU Scheduling Algorithms are mainly divided into two categories:
+
+### A. Preemptive Scheduling
+
+**Definition:** In Preemptive Scheduling, the Operating System can take the CPU away from a running process and allocate it to another process.
+
+**বাংলা:** চলমান Process-এর কাছ থেকে CPU নিয়ে অন্য Process-কে দেওয়া যায়।
+
+**Examples:**
+- Round Robin (RR)
+- Shortest Remaining Time First (SRTF)
+- Preemptive Priority Scheduling
+
+### B. Non-Preemptive Scheduling
+
+**Definition:** In Non-Preemptive Scheduling, once a process gets the CPU, it continues execution until it finishes or enters the waiting state.
+
+**বাংলা:** Process CPU পাওয়ার পর কাজ শেষ না হওয়া বা Waiting State-এ যাওয়া পর্যন্ত CPU ছেড়ে দেয় না।
+
+**Examples:**
+- First Come First Serve (FCFS)
+- Shortest Job First (SJF)
+- Non-Preemptive Priority Scheduling
+
+## 3. Types of CPU Scheduling Algorithms
+
+### 1. First Come First Serve (FCFS)
+
+**Definition:** Processes are executed in the order they arrive in the Ready Queue.
+
+- Type: Non-Preemptive
+- Based on: Arrival Time
+- Disadvantage: Convoy Effect.
+
+### 2. Shortest Job First (SJF)
+
+**Definition:** The process with the shortest CPU Burst Time is selected first.
+
+- Type: Non-Preemptive (Basic SJF).
+- Based on: Shortest Burst Time.
+- Advantage: Minimum average waiting time under ideal conditions.
+
+### 3. Shortest Remaining Time First (SRTF)
+
+**Definition:** The process with the shortest remaining execution time is selected first.
+
+- Type: Preemptive.
+- Preemptive version of SJF.
+
+### 4. Priority Scheduling
+
+**Definition:** The process with the highest priority is selected first.
+
+- Type: Preemptive or Non-Preemptive.
+- Disadvantage: Starvation.
+- Solution: Aging.
+
+### 5. Round Robin (RR)
+
+**Definition:** Each process gets a fixed amount of CPU time called Time Quantum in a circular order.
+
+- Type: Preemptive.
+- Uses Time Quantum.
+- Commonly used in Time-Sharing Systems.
+
+### 6. Multilevel Queue Scheduling
+
+**Definition:** The Ready Queue is divided into multiple separate queues based on process types.
+
+- Each queue may use a different scheduling algorithm.
+- Processes are permanently assigned to a queue in the basic model.
+
+### 7. Multilevel Feedback Queue Scheduling
+
+**Definition:** Processes can move between different priority queues based on their execution behavior.
+
+- Processes can move between queues.
+- Uses multiple priority levels.
+- Helps reduce starvation through appropriate feedback and aging policies.
+
+## 4. Comparison of CPU Scheduling Algorithms
+
+| Algorithm | Scheduling Type | Main Concept |
+|---|---|---|
+| FCFS | Non-Preemptive | Arrival Time |
+| SJF | Non-Preemptive | Shortest Burst Time |
+| SRTF | Preemptive | Shortest Remaining Time |
+| Priority | Both | Highest Priority |
+| Round Robin | Preemptive | Time Quantum |
+| Multilevel Queue | Both possible | Multiple Queues |
+| Multilevel Feedback Queue | Both possible | Queue Movement |
+
+## 5. Important Scheduling Terms
+
+| Term | Meaning |
+|---|---|
+| Arrival Time (AT) | Time when a process arrives in the Ready Queue. |
+| Burst Time (BT) | CPU time required by a process. |
+| Completion Time (CT) | Time when a process completes execution. |
+| Turnaround Time (TAT) | Total time from arrival to completion. |
+| Waiting Time (WT) | Total time spent waiting in the Ready Queue. |
+| Response Time (RT) | Time from arrival until the process first gets CPU. |
+| Time Quantum | Fixed CPU time allocated in Round Robin. |
+
+## 6. Important Formulas
+
+**Turnaround Time:**
+
+TAT = CT - AT
+
+**Waiting Time:**
+
+WT = TAT - BT
+
+**Response Time:**
+
+RT = First CPU Start Time - AT
+
+## 7. Important Exam Points
+
+1. FCFS → First Come, First Served.
+2. SJF → Shortest Burst Time.
+3. SRTF → Shortest Remaining Time.
+4. Priority Scheduling → Highest Priority.
+5. Round Robin → Time Quantum.
+6. FCFS → Convoy Effect.
+7. Priority Scheduling → Starvation.
+8. Aging → Helps prevent starvation.
+9. Round Robin → Time-Sharing System.
+10. SRTF → Preemptive version of SJF.
+11. SJF → Minimum average waiting time under ideal conditions.
+
+## 8. Most Important Topics for IT Job Exams
+
+- FCFS – Gantt Chart and Waiting Time.
+- SJF vs SRTF.
+- Preemptive vs Non-Preemptive.
+- Round Robin – Time Quantum.
+- Priority Scheduling – Starvation and Aging.
+- Turnaround Time and Waiting Time calculations.
+
+**Remember:**
+
+- FCFS → Arrival Time.
+- SJF → Shortest Burst Time.
+- SRTF → Shortest Remaining Time.
+- Priority → Highest Priority.
+- Round Robin → Time Quantum.
