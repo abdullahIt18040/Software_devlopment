@@ -74,3 +74,46 @@ This process is called **Context Switching**.
 PCB plays an important role in context switching because it stores the process information needed to save and restore execution.
 
 
+# Process Table in Operating System (OS)
+
+## 1. Definition
+
+A **Process Table** is a data structure maintained by the Operating System (OS) to keep track of all processes in the system.
+
+**বাংলা ব্যাখ্যা:**
+
+Process Table হলো Operating System-এর একটি Table, যেখানে System-এর বিভিন্ন Process-এর তথ্য সংরক্ষণ করা হয়।
+
+## 2. Functions of Process Table
+
+- Keeps track of all processes.
+- Identifies processes using Process ID (PID).
+- Tracks the current state of each process.
+- Helps in CPU scheduling.
+- Maintains references to Process Control Blocks (PCB).
+- Helps the OS manage processes.
+
+## 3. Structure of Process Table
+
+A Process Table contains multiple entries. Each entry generally references the PCB of a process.
+
+### Example
+
+| PID | Process Name | Process State | PCB |
+|---|---|---|---|
+| 101 | Chrome | Running | PCB1 |
+| 102 | MS Word | Ready | PCB2 |
+| 103 | VLC | Waiting | PCB3 |
+| 104 | Notepad | Ready | PCB4 |
+
+*This is a simplified example.*
+
+## 4. Relationship Between Process Table and PCB
+
+- **Process Table:** Maintains entries for multiple processes.
+- **PCB:** Stores detailed information about an individual process.
+
+**বাংলা:**
+- Process Table = সব Process-এর তালিকা।
+- PCB = একটি নির্দিষ্ট Process-এর বিস্তারিত তথ্য।
+
