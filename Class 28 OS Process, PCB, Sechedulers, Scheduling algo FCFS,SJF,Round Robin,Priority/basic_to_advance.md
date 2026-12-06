@@ -239,17 +239,17 @@ A **Process Scheduler** is a component of the Operating System that selects proc
 **I/O-Bound:** File reading requires data to be retrieved from storage, so the process may spend more time waiting for I/O.
 
 
-<img width="719" height="378" alt="image" src="https://github.com/user-attachments/assets/925511a4-a839-4608-8314-c0b79c270229" />
 # CPU Scheduling Algorithms in Operating System (OS)
+<img width="872" height="398" alt="image" src="https://github.com/user-attachments/assets/ed1c107f-439d-4f25-9811-46d97572a7d2" />
 
 ## 1. Definition
 
 **CPU Scheduling** is the process of selecting a process from the Ready Queue and allocating the CPU to it for execution.
 
 **বাংলা:** Ready Queue থেকে একটি Process নির্বাচন করে CPU বরাদ্দ করার প্রক্রিয়াকে CPU Scheduling বলে।
-<img width="698" height="362" alt="image" src="https://github.com/user-attachments/assets/1e027c73-3645-4558-ad6f-749f324a62b5" />
 
 ## 2. CPU Scheduling Algorithms
+<img width="872" height="398" alt="image" src="https://github.com/user-attachments/assets/fc5094d6-e016-4329-b667-449d82363f70" />
 
 CPU Scheduling Algorithms are mainly divided into two categories:
 
@@ -276,6 +276,215 @@ CPU Scheduling Algorithms are mainly divided into two categories:
 - Non-Preemptive Priority Scheduling
 
 ## 3. Types of CPU Scheduling Algorithms
+<img width="643" height="425" alt="image" src="https://github.com/user-attachments/assets/35424ce5-efb0-4d31-ae02-8ac95f59b5a0" />
+
+# Important CPU Scheduling Terms
+
+## 1. Introduction
+
+CPU Scheduling uses different terms to calculate how efficiently the CPU executes processes.
+
+The most important scheduling terms are:
+
+1. Arrival Time (AT)
+2. Burst Time (BT)
+3. Completion Time (CT)
+4. Turnaround Time (TAT)
+5. Waiting Time (WT)
+6. Response Time (RT)
+7. Time Quantum
+
+---
+
+## 2. Example: Three Processes
+
+Suppose three processes arrive in the Ready Queue.
+
+| Process | Arrival Time (AT) | Burst Time (BT) |
+| ------- | ----------------: | --------------: |
+| P1      | 0 ms              | 5 ms            |
+| P2      | 1 ms              | 3 ms            |
+| P3      | 2 ms              | 2 ms            |
+
+**Scheduling Algorithm:** FCFS (First Come, First Served)
+
+## 3. Gantt Chart
+
+```text
+|    P1    |   P2   |  P3  |
+0          5        8      10
+```
+
+**Execution order:**
+
+- P1 executes from 0 to 5 ms.
+- P2 executes from 5 to 8 ms.
+- P3 executes from 8 to 10 ms.
+
+---
+
+## 4. Important Scheduling Terms
+
+### 1. Arrival Time (AT)
+
+**Definition:** The time when a process arrives in the Ready Queue.
+
+**Example:**
+
+- P1 arrives at 0 ms.
+- P2 arrives at 1 ms.
+- P3 arrives at 2 ms.
+
+**বাংলা:** একটি Process কখন CPU পাওয়ার জন্য Ready Queue-তে আসে, সেটিই Arrival Time।
+
+### 2. Burst Time (BT)
+
+**Definition:** The total CPU time required by a process to complete its execution.
+
+**Example:**
+
+- P1 requires 5 ms.
+- P2 requires 3 ms.
+- P3 requires 2 ms.
+
+**বাংলা:** একটি Process-এর কাজ সম্পন্ন করতে CPU যতটুকু সময় প্রয়োজন, সেটিই Burst Time।
+
+### 3. Completion Time (CT)
+
+**Definition:** The time when a process completes its execution.
+
+**Example:**
+
+- P1 completes at 5 ms → CT = 5
+- P2 completes at 8 ms → CT = 8
+- P3 completes at 10 ms → CT = 10
+
+**বাংলা:** একটি Process-এর execution সম্পূর্ণ হওয়ার সময়কে Completion Time বলে।
+
+### 4. Turnaround Time (TAT)
+
+**Definition:** The total time between a process's arrival and completion.
+
+**Formula:**
+
+```text
+TAT = CT - AT
+```
+
+**Example for P2:**
+
+```text
+CT = 8
+AT = 1
+
+TAT = 8 - 1
+    = 7 ms
+```
+
+**বাংলা:** একটি Process Ready Queue-তে আসা থেকে execution সম্পন্ন হওয়া পর্যন্ত মোট সময়কে Turnaround Time বলে।
+
+### 5. Waiting Time (WT)
+
+**Definition:** The total time a process spends waiting in the Ready Queue.
+
+**Formula:**
+
+```text
+WT = TAT - BT
+```
+
+**Example for P2:**
+
+```text
+TAT = 7
+BT  = 3
+
+WT = 7 - 3
+   = 4 ms
+```
+
+**বাংলা:** একটি Process CPU পাওয়ার জন্য Ready Queue-তে যত সময় অপেক্ষা করে, সেটিই Waiting Time।
+
+### 6. Response Time (RT)
+
+**Definition:** The time between a process's arrival and the first time it gets the CPU.
+
+**Formula:**
+
+```text
+RT = First CPU Start Time - AT
+```
+
+**Example for P2:**
+
+```text
+First CPU Start Time = 5
+AT = 1
+
+RT = 5 - 1
+   = 4 ms
+```
+
+**বাংলা:** একটি Process Ready Queue-তে আসার পর প্রথমবার CPU পেতে যত সময় অপেক্ষা করে, সেটিই Response Time।
+
+### 7. Time Quantum
+
+**Definition:** A fixed amount of CPU time allocated to a process in Round Robin Scheduling.
+
+**Example:**
+
+Suppose Time Quantum = 2 ms.
+
+- P1 gets CPU for 2 ms.
+- P2 gets CPU for 2 ms.
+- P3 gets CPU for 2 ms (if it still needs CPU time).
+
+**বাংলা:** Round Robin Scheduling-এ প্রতিটি Process-কে CPU ব্যবহারের জন্য নির্দিষ্ট যে সময় দেওয়া হয়, সেটিই Time Quantum।
+
+---
+
+## 5. Final Calculation Table
+
+Using the FCFS scheduling algorithm:
+
+| Process | AT | BT | CT | TAT = CT − AT | WT = TAT − BT | RT |
+| ------- | -: | -: | -: | ------------: | ------------: | -: |
+| P1      | 0  | 5  | 5  | 5             | 0             | 0  |
+| P2      | 1  | 3  | 8  | 7             | 4             | 4  |
+| P3      | 2  | 2  | 10 | 8             | 6             | 6  |
+
+---
+
+## 6. Important Formulas for Exams
+
+| Term | Formula |
+| ---- | ------- |
+| Turnaround Time (TAT) | CT - AT |
+| Waiting Time (WT) | TAT - BT |
+| Response Time (RT) | First CPU Start Time - AT |
+
+### 7. Important Differences
+
+| Term | Meaning |
+| ---- | ------- |
+| AT | When a process enters the Ready Queue. |
+| BT | Total CPU time required by a process. |
+| CT | When a process finishes execution. |
+| TAT | Total time from arrival to completion. |
+| WT | Total time spent waiting in the Ready Queue. |
+| RT | Time from arrival until the first CPU allocation. |
+| Time Quantum | Fixed CPU time allocated in Round Robin. |
+
+### 8. Exam Tips
+
+- **TAT** measures the total time spent in the system after arrival.
+- **WT** measures the time spent waiting in the Ready Queue.
+- **RT** measures the time until the first CPU allocation.
+- In non-preemptive FCFS scheduling, WT and RT are equal.
+- In preemptive scheduling, WT and RT may be different.
+- Time Quantum is mainly used in Round Robin Scheduling.
+
+**Remember:** All scheduling time values are generally measured in milliseconds (ms).
 
 ### 1. First Come First Serve (FCFS)
 
