@@ -424,6 +424,10 @@ AT = 1
 RT = 5 - 1
    = 4 ms
 ```
+<img width="960" height="596" alt="image" src="https://github.com/user-attachments/assets/815feada-d89f-4363-b503-e4a636b0f3a8" />
+<img width="741" height="568" alt="image" src="https://github.com/user-attachments/assets/664d3864-6098-45f5-bdb8-9b17f6349bc4" />
+<img width="1081" height="272" alt="image" src="https://github.com/user-attachments/assets/311b3b7d-e563-4021-929c-6dd98a39cc72" />
+
 
 **বাংলা:** একটি Process Ready Queue-তে আসার পর প্রথমবার CPU পেতে যত সময় অপেক্ষা করে, সেটিই Response Time।
 
