@@ -125,4 +125,114 @@ A Process Table contains multiple entries. Each entry generally references the P
 
 suspened  wait : suppose when wait state can maximum 100 pc input but come 102 process for input then some input come main memory (RAM) to secoundary memory like hard disk(). it call suspened  wait state.
 REeady suspened :suppose when wait ready state can maximum 100 process   but come 102 process  come then some process  come main memory (RAM) to secoundary memory like hard disk(). it call Reay suspeined state..
+<img width="639" height="286" alt="image" src="https://github.com/user-attachments/assets/660b83d7-7041-42c3-b0ed-c5005c3848f2" />
+# Process Scheduler in Operating System (OS)
+
+## 1. Definition
+
+A **Process Scheduler** is a component of the Operating System that selects processes from scheduling queues and decides which process should be executed next.
+
+**বাংলা:** Process Scheduler হলো OS-এর একটি অংশ, যা নির্ধারণ করে কোন Process কখন CPU পাবে।
+
+## 2. Types of Process Schedulers
+<img width="861" height="441" alt="image" src="https://github.com/user-attachments/assets/08108270-7054-4c24-93be-b9084f0966ee" />
+
+### 1. Long-Term Scheduler (Job Scheduler)
+
+**Definition:** Selects processes from the job pool and loads them into main memory (Ready Queue).
+
+**বাংলা:** Job Pool থেকে Process নির্বাচন করে RAM-এ Load করে Ready Queue-তে পাঠায়।
+
+- Controls the degree of multiprogramming.
+- Executes less frequently.
+- Also called Job Scheduler.
+
+### 2. Short-Term Scheduler (CPU Scheduler)
+
+**Definition:** Selects a process from the Ready Queue and allocates the CPU to it.
+
+**বাংলা:** Ready Queue থেকে Process নির্বাচন করে CPU বরাদ্দ করে।
+
+- Executes very frequently.
+- Must be very fast.
+- Also called CPU Scheduler.
+
+### 3. Medium-Term Scheduler (Swapper)
+
+**Definition:** Temporarily removes processes from main memory and later brings them back into memory.
+
+**বাংলা:** Process-কে সাময়িকভাবে RAM থেকে Secondary Storage-এ সরিয়ে রাখে এবং পরে আবার RAM-এ ফিরিয়ে আনে।
+
+- Performs swapping.
+- Helps manage memory.
+- Reduces the degree of multiprogramming temporarily.
+
+## 3. Comparison of Process Schedulers
+
+| Feature | Long-Term | Short-Term | Medium-Term |
+|---|---|---|---|
+| Also called | Job Scheduler | CPU Scheduler | Swapper |
+| Main function | Selects jobs | Allocates CPU | Swaps processes |
+| From | Job Pool | Ready Queue | Main Memory |
+| To | Ready Queue | CPU | Secondary Storage |
+| Frequency | Less frequent | Very frequent | Occasionally |
+# type of process 
+
+# CPU-Bound and I/O-Bound Process in Operating System (OS)
+
+## 1. CPU-Bound Process
+
+**Definition:** A CPU-Bound Process is a process that spends most of its time performing calculations and processing data using the CPU.
+
+**বাংলা ব্যাখ্যা:** যে Process অধিকাংশ সময় CPU ব্যবহার করে Calculation বা Processing করে, তাকে CPU-Bound Process বলে।
+
+**Examples:**
+- Mathematical calculations
+- Video rendering
+- Scientific simulations
+- Image processing
+- Data encryption
+
+**Key Point:**
+- Requires more CPU processing time.
+- Performs more calculations.
+- Spends less time waiting for I/O.
+- CPU is the main bottleneck.
+
+## 2. I/O-Bound Process
+
+**Definition:** An I/O-Bound Process is a process that spends most of its time performing or waiting for Input/Output (I/O) operations.
+
+**বাংলা ব্যাখ্যা:** যে Process অধিকাংশ সময় Input/Output Operation সম্পন্ন করার জন্য অপেক্ষা করে, তাকে I/O-Bound Process বলে।
+
+**Examples:**
+- Reading files
+- Writing files
+- Database queries
+- Network communication
+- Downloading files
+
+**Key Point:**
+- Requires more I/O operations.
+- Spends more time waiting for I/O.
+- Performs less CPU computation.
+- I/O is the main bottleneck.
+
+## 3. Difference Between CPU-Bound and I/O-Bound Process
+
+| CPU-Bound Process | I/O-Bound Process |
+|---|---|
+| Requires more CPU time. | Requires more I/O time. |
+| Performs more calculations. | Performs more I/O operations. |
+| Less time waiting for I/O. | More time waiting for I/O. |
+| CPU is the main bottleneck. | I/O is the main bottleneck. |
+| Example: Video rendering. | Example: File reading. |
+
+## 4. Real-Life Examples
+
+**CPU-Bound:** Video rendering requires continuous CPU calculations to process video frames.
+
+**I/O-Bound:** File reading requires data to be retrieved from storage, so the process may spend more time waiting for I/O.
+
+
 
