@@ -122,3 +122,7 @@ A Process Table contains multiple entries. Each entry generally references the P
 
 <img width="733" height="351" alt="image" src="https://github.com/user-attachments/assets/9208a5b8-502b-4b39-97cd-cd3e2954ba88" />
 <img width="1061" height="488" alt="image" src="https://github.com/user-attachments/assets/4068ad38-0721-452e-a076-979b5d15fb4c" />
+
+suspened  wait : suppose when wait state can maximum 100 pc input but come 102 process for input then some input come main memory (RAM) to secoundary memory like hard disk(). it call suspened  wait state.
+REeady suspened :suppose when wait ready state can maximum 100 process   but come 102 process  come then some process  come main memory (RAM) to secoundary memory like hard disk(). it call Reay suspeined state..
+
