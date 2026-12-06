@@ -1115,3 +1115,136 @@ The system can continue working even if some components fail, provided suitable 
 - **Banking Systems:** Multiple servers handle transactions and services.
 - **Big Data Processing:** Large datasets are processed across multiple computers.
 
+<img width="919" height="584" alt="image" src="https://github.com/user-attachments/assets/23239166-10c6-4219-b0d6-67dde3cca658" />
+# Pipeline Processing
+
+## 1. Definition
+
+**Pipeline Processing** is a technique in which a task is divided into multiple stages, and different stages process different instructions simultaneously.
+
+**বাংলা ব্যাখ্যা:**
+
+Pipeline Processing হলো এমন একটি Processing Technique, যেখানে একটি বড় কাজকে কয়েকটি ছোট ধাপে ভাগ করা হয় এবং প্রতিটি ধাপে আলাদা কাজ একই সময়ে সম্পন্ন হয়।
+
+- **Main Goal:** Increase CPU performance and instruction throughput.
+- **Example:** CPU Instruction Pipeline.
+
+## 2. How Pipeline Processing Works
+
+A typical CPU instruction pipeline has five stages:
+
+| Stage | Full Form | Function |
+|---|---|---|
+| IF | Instruction Fetch | Fetches instruction from memory |
+| ID | Instruction Decode | Decodes the instruction |
+| EX | Execute | Performs the operation |
+| MEM | Memory Access | Reads or writes memory |
+| WB | Write Back | Stores the result in a register |
+
+**বাংলা ব্যাখ্যা:**
+
+1. **IF:** Memory থেকে Instruction নিয়ে আসে।
+2. **ID:** Instruction বুঝে Decode করে।
+3. **EX:** Instruction অনুযায়ী কাজ সম্পন্ন করে।
+4. **MEM:** প্রয়োজন হলে Memory Access করে।
+5. **WB:** Result Register-এ সংরক্ষণ করে।
+
+## 3. Pipeline Diagram
+
+```text
+Instruction 1: IF → ID → EX → MEM → WB
+Instruction 2:      IF → ID → EX → MEM → WB
+Instruction 3:           IF → ID → EX → MEM → WB
+Instruction 4:                IF → ID → EX → MEM → WB
+```
+
+Different instructions are processed in different stages at the same time.
+
+
+
+## 5. Advantages
+
+1. Increases instruction throughput.
+2. Improves CPU performance.
+3. Allows overlapping execution of instructions.
+4. Uses CPU resources more efficiently.
+5. Reduces average time per instruction in an ideal pipeline.
+
+## 6. Disadvantages
+
+1. Pipeline design is complex.
+2. Data dependency may cause delays.
+3. Branch instructions may interrupt the pipeline.
+4. Hardware conflicts can occur.
+5. Pipeline stalls may reduce performance.
+
+## 7. Pipeline Hazards
+
+**Definition:** A Pipeline Hazard is a condition that prevents the next instruction from executing in its scheduled clock cycle.
+
+There are three main types:
+
+| Type | Meaning |
+|---|---|
+| Structural Hazard | Hardware resource conflict |
+| Data Hazard | Dependency between instructions |
+| Control Hazard | Change in program flow due to branch instructions |
+
+**বাংলা ব্যাখ্যা:**
+
+- **Structural Hazard:** একই Hardware Resource একাধিক Instruction-এর প্রয়োজন হলে।
+- **Data Hazard:** একটি Instruction-এর Result অন্য Instruction-এর প্রয়োজন হলে।
+- **Control Hazard:** Branch বা Jump Instruction-এর কারণে পরবর্তী Instruction নির্বাচন করতে সমস্যা হলে।
+
+
+<img width="877" height="669" alt="image" src="https://github.com/user-attachments/assets/ed370bd6-3070-4a4b-8f5c-0f00200edadd" />
+# Parallel Processing
+
+## 1. Definition
+
+**Parallel Processing** is a computing technique in which multiple processors or CPU cores execute multiple tasks or parts of a task simultaneously.
+
+**বাংলা ব্যাখ্যা:**
+
+Parallel Processing হলো এমন একটি Processing Technique, যেখানে একাধিক Processor বা CPU Core একই সময়ে একাধিক কাজ অথবা একটি বড় কাজের বিভিন্ন অংশ সম্পন্ন করে।
+
+- **Main Goal:** Increase processing speed and performance.
+- **Example:** A multi-core CPU processing multiple tasks simultaneously.
+
+## 2. How Parallel Processing Works
+
+1. A large task is divided into smaller subtasks.
+2. Subtasks are assigned to multiple processors or CPU cores.
+3. Processors execute the subtasks simultaneously.
+4. Results are combined to produce the final output.
+
+**Diagram:**
+
+```text
+           Main Task
+               |
+       Divide into Subtasks
+               |
+       +-------+-------+
+       |       |       |
+    Task 1  Task 2  Task 3
+       |       |       |
+     CPU 1   CPU 2   CPU 3
+       |       |       |
+       +-------+-------+
+               |
+       Combine Results
+               |
+          Final Result
+```
+
+
+
+## 8. Real-Life Examples
+
+- **Weather Forecasting:** Multiple processors perform complex calculations.
+- **Artificial Intelligence:** GPUs process large amounts of data in parallel.
+- **Scientific Research:** Complex mathematical computations are divided among processors.
+- **Image Processing:** Multiple pixels are processed simultaneously.
+- **Video Rendering:** Multiple cores process different parts of a video.
+
