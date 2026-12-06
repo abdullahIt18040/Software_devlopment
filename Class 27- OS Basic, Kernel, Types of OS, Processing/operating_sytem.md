@@ -192,6 +192,93 @@ A network architecture where a central server manages network resources and prov
 
 ---
 
+# Disk Operating System (DOS)
+
+## 1. Definition
+
+A **Disk Operating System (DOS)** is an operating system that manages disk storage, files, directories, and provides a command-line interface (CLI) for users to interact with a computer.
+
+**বাংলা ব্যাখ্যা:**
+
+Disk Operating System হলো এমন একটি Operating System, যা Disk-এর Data, File ও Directory পরিচালনা করে এবং Command-এর মাধ্যমে Computer নিয়ন্ত্রণ করার সুযোগ দেয়।
+
+- **Main Goal:** Disk Management and File Management.
+- **Example:** MS-DOS (Microsoft Disk Operating System).
+
+## 2. Key Features of Disk Operating System
+
+### 1. File Management
+
+Creates, deletes, copies, and manages files.
+
+**বাংলা:** File তৈরি, Delete, Copy এবং পরিচালনা করে।
+
+### 2. Directory Management
+
+Creates and manages directories (folders).
+
+**বাংলা:** Directory বা Folder তৈরি ও পরিচালনা করে।
+
+### 3. Disk Management
+
+Manages disk storage and file organization.
+
+**বাংলা:** Disk-এর Storage এবং Data সংগঠিত করে।
+
+### 4. Command-Line Interface (CLI)
+
+Users interact with the operating system by typing commands.
+
+**বাংলা:** Command লিখে Computer পরিচালনা করা হয়।
+
+### 5. Memory Management
+
+Manages available memory for programs.
+
+**বাংলা:** Program চালানোর জন্য Memory পরিচালনা করে।
+
+## 3. Common MS-DOS Commands
+
+| Command | Function |
+|---|---|
+| `DIR` | Displays files and directories |
+| `CD` | Changes directory |
+| `MD` / `MKDIR` | Creates a new directory |
+| `RD` / `RMDIR` | Removes a directory |
+| `COPY` | Copies files |
+| `DEL` | Deletes files |
+| `REN` | Renames files |
+| `CLS` | Clears the screen |
+| `TYPE` | Displays file contents |
+| `DATE` | Displays or changes date |
+| `TIME` | Displays or changes time |
+| `FORMAT` | Formats a disk |
+
+## 4. Advantages of DOS
+
+1. Simple command-based interface.
+2. Requires relatively low system resources.
+3. Fast for basic file operations.
+4. Useful for simple administrative tasks.
+5. Helps users learn basic operating system commands.
+
+## 5. Disadvantages of DOS
+
+1. No native graphical user interface (GUI) in classic MS-DOS.
+2. Limited multitasking support.
+3. Limited memory management.
+4. Limited security features.
+5. Users need to remember commands.
+
+## 6. Types of DOS
+
+Common DOS operating systems include:
+
+1. **MS-DOS:** Microsoft Disk Operating System.
+2. **PC DOS:** IBM Personal Computer DOS.
+3. **DR-DOS:** Digital Research DOS.
+4. **FreeDOS:** Free and open-source DOS-compatible operating system.
+
 
 
 ## 4. Components of Operating System
