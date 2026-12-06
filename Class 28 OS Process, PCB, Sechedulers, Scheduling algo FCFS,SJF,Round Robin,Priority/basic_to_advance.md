@@ -513,6 +513,8 @@ Using the FCFS scheduling algorithm:
 - Advantage: Minimum average waiting time under ideal conditions.
 <img width="1304" height="598" alt="image" src="https://github.com/user-attachments/assets/6ca9b069-e68c-4c1e-8fa9-56c62b03d8f7" />
 <img width="1296" height="598" alt="image" src="https://github.com/user-attachments/assets/f8b22de3-df32-4e8f-9695-2616d5077ccb" />
+<img width="1308" height="530" alt="image" src="https://github.com/user-attachments/assets/2921b324-e287-4f80-8995-9e4c51a91c69" />
+<img width="939" height="654" alt="image" src="https://github.com/user-attachments/assets/51c0e643-7c72-4012-92d7-07caf5860a22" />
 
 
 ### 3. Shortest Remaining Time First (SRTF)
