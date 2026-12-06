@@ -119,7 +119,6 @@ A Process Table contains multiple entries. Each entry generally references the P
 - Process Table = সব Process-এর তালিকা।
 - PCB = একটি নির্দিষ্ট Process-এর বিস্তারিত তথ্য।
 <img width="674" height="427" alt="image" src="https://github.com/user-attachments/assets/40fc765a-bcd2-4d8e-b0d9-b51b79a3c300" />
-<img width="866" height="423" alt="image" src="https://github.com/user-attachments/assets/c7fd8eef-3ee8-4f8e-a721-9524e2722c86" />
 
 <img width="733" height="351" alt="image" src="https://github.com/user-attachments/assets/9208a5b8-502b-4b39-97cd-cd3e2954ba88" />
 <img width="1061" height="488" alt="image" src="https://github.com/user-attachments/assets/4068ad38-0721-452e-a076-979b5d15fb4c" />
