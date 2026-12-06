@@ -494,9 +494,14 @@ Using the FCFS scheduling algorithm:
 
 **Definition:** Processes are executed in the order they arrive in the Ready Queue.
 
+
 - Type: Non-Preemptive
 - Based on: Arrival Time
 - Disadvantage: Convoy Effect.
+<img width="839" height="365" alt="image" src="https://github.com/user-attachments/assets/a1f602b0-8495-4165-acd6-0b94747f0353" />
+<img width="659" height="264" alt="image" src="https://github.com/user-attachments/assets/eaca7d20-9df8-4183-af07-0a3aeafe6829" />
+<img width="882" height="437" alt="image" src="https://github.com/user-attachments/assets/f4b7e384-d11d-405f-92a4-dcb6fc6e8f85" />
+
 
 ### 2. Shortest Job First (SJF)
 
