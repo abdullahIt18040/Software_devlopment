@@ -1248,3 +1248,4 @@ Parallel Processing হলো এমন একটি Processing Technique, য�
 - **Image Processing:** Multiple pixels are processed simultaneously.
 - **Video Rendering:** Multiple cores process different parts of a video.
 
+<img width="1227" height="466" alt="image" src="https://github.com/user-attachments/assets/c598b9aa-ae11-4e8e-a179-bd2a2497ec46" />
