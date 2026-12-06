@@ -73,26 +73,4 @@ This process is called **Context Switching**.
 
 PCB plays an important role in context switching because it stores the process information needed to save and restore execution.
 
-## 6. Important Exam Points
 
-| Question | Answer |
-|---|---|
-| PCB stands for? | Process Control Block |
-| Who maintains PCB? | Operating System |
-| Is PCB a data structure? | Yes |
-| Does every process have a PCB? | Yes |
-| What does PID identify? | A process |
-| Which component stores the next instruction address? | Program Counter |
-| Which component stores CPU register values? | CPU Registers |
-| PCB is used in which operation? | Context Switching |
-
-## 7. Key Points to Remember
-
-- PCB = Information about a Process.
-- PCB is maintained by the Operating System.
-- Every process has its own PCB.
-- PCB helps in process management.
-- PCB is essential for context switching.
-- Program Counter stores the address of the next instruction.
-
-**Exam Tip:** PCB is a data structure used by the Operating System to manage and control processes.
