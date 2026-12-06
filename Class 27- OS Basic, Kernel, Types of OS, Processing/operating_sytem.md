@@ -1001,4 +1001,117 @@ An operating system works as an interface between users/applications and compute
 | Security Management | Protects system resources |
 | System Call Interface | Provides access to OS services |
 
+<img width="974" height="625" alt="image" src="https://github.com/user-attachments/assets/355c7478-6d56-4663-b84b-df9cfea9bba8" />
+
+# Distributed Processing
+
+## 1. Definition
+
+**Distributed Processing** is a computing method in which multiple interconnected computers or processors work together to execute tasks and solve a problem.
+
+**বাংলা ব্যাখ্যা:**
+
+Distributed Processing হলো এমন একটি পদ্ধতি, যেখানে একাধিক Computer বা Processor-এর মধ্যে কাজ ভাগ করে দেওয়া হয় এবং তারা একসঙ্গে কাজ সম্পন্ন করে।
+
+- **Main Goal:** Improve performance, speed, and resource utilization.
+- **Example:** A large data-processing task is divided among multiple computers.
+
+## 2. How Distributed Processing Works
+
+1. A large task is divided into smaller tasks.
+2. Tasks are distributed among multiple computers.
+3. Each computer processes its assigned task.
+4. Results are collected and combined.
+5. The final result is produced.
+
+**Diagram:**
+
+```text
+             Main Task
+                 |
+         Task Distribution
+                 |
+       +---------+---------+
+       |         |         |
+     Task 1    Task 2    Task 3
+       |         |         |
+      PC 1      PC 2      PC 3
+       |         |         |
+       +---------+---------+
+                 |
+          Combine Results
+                 |
+             Final Result
+```
+
+## 3. Key Features
+
+### 1. Resource Sharing
+Multiple computers share resources such as storage, data, and processing power.
+
+**বাংলা:** একাধিক Computer Storage, Data এবং Processing Power ভাগাভাগি করে ব্যবহার করে।
+
+### 2. Parallel Processing
+Multiple tasks can be processed simultaneously.
+
+**বাংলা:** একাধিক কাজ একই সময়ে সম্পন্ন করা যায়।
+
+### 3. Load Distribution
+Workload is distributed among multiple computers.
+
+**বাংলা:** কাজের চাপ একাধিক Computer-এর মধ্যে ভাগ করে দেওয়া হয়।
+
+### 4. Scalability
+More computers can be added to increase processing capacity.
+
+**বাংলা:** Processing Capacity বাড়ানোর জন্য নতুন Computer যুক্ত করা যায়।
+
+### 5. Fault Tolerance
+The system can continue working even if some components fail, provided suitable redundancy and recovery mechanisms exist.
+
+**বাংলা:** কিছু Component নষ্ট হলেও উপযুক্ত ব্যবস্থা থাকলে System কাজ চালিয়ে যেতে পারে।
+
+## 4. Advantages
+
+1. Faster processing of large tasks.
+2. Better resource utilization.
+3. Improved scalability.
+4. Workload is shared among computers.
+5. Can provide higher reliability.
+
+## 5. Disadvantages
+
+1. Complex system design and management.
+2. Network communication overhead.
+3. Data synchronization challenges.
+4. Security risks.
+5. Network failure may affect processing.
+
+## 6. Distributed Processing vs Centralized Processing
+
+| Distributed Processing | Centralized Processing |
+|---|---|
+| Multiple computers process tasks | One central computer processes tasks |
+| Workload is distributed | Workload is centralized |
+| More scalable | Depends on central system capacity |
+| Network communication is required | Processing is handled centrally |
+| Example: Computing cluster | Example: Centralized mainframe system |
+
+## 7. Distributed Processing vs Parallel Processing
+
+| Distributed Processing | Parallel Processing |
+|---|---|
+| Work is distributed across multiple computing nodes | Multiple processing units execute tasks simultaneously |
+| Nodes may be physically separated | Processors may be within one computer |
+| Often communicates through a network | Often communicates through shared memory or interconnects |
+| Focuses on distributing workloads | Focuses on simultaneous execution |
+
+**Note:** Distributed Processing can use Parallel Processing, but they are not exactly the same.
+
+## 8. Real-Life Examples
+
+- **Google Search:** Uses distributed computers to process search requests.
+- **Cloud Computing:** Multiple servers provide computing services.
+- **Banking Systems:** Multiple servers handle transactions and services.
+- **Big Data Processing:** Large datasets are processed across multiple computers.
 
