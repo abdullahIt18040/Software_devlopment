@@ -60,6 +60,8 @@ Main Goal: Maximize CPU Utilization (CPU-এর ব্যবহার বৃদ�
 
 ### 6. Distributed Operating System
 - Manages multiple interconnected computers as a coordinated system.
+  <img width="318" height="300" alt="image" src="https://github.com/user-attachments/assets/6d5aef52-91cb-47c7-9515-aabf43dd286d" />
+
   ## frquently come in job exam
 <img width="769" height="400" alt="image" src="https://github.com/user-attachments/assets/7225c629-decc-45b0-91bf-6ac0a68becaa" />
 <img width="804" height="507" alt="image" src="https://github.com/user-attachments/assets/1eac377e-edfb-4ef5-88a2-4c51f2927e71" />
