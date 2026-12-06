@@ -1007,7 +1007,7 @@ An operating system works as an interface between users/applications and compute
 
 ## 1. Definition
 
-**Distributed Processing** is a computing method in which multiple interconnected computers or processors work together to execute tasks and solve a problem.
+**Distributed Processing** is a  method in where multiple interconnected computers or processors work together to execute tasks and solve a problem.
 
 **বাংলা ব্যাখ্যা:**
 
@@ -1198,6 +1198,7 @@ There are three main types:
 
 
 <img width="877" height="669" alt="image" src="https://github.com/user-attachments/assets/ed370bd6-3070-4a4b-8f5c-0f00200edadd" />
+
 # Parallel Processing
 
 ## 1. Definition
