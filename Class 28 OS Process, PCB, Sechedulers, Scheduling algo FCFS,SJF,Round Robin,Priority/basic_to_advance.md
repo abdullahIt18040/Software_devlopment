@@ -97,6 +97,8 @@ Process Table হলো Operating System-এর একটি Table, যেখা
 
 A Process Table contains multiple entries. Each entry generally references the PCB of a process.
 
+<img width="990" height="606" alt="image" src="https://github.com/user-attachments/assets/37507d88-dc29-49d0-b0b5-4efbb27a29c7" />
+
 ### Example
 
 | PID | Process Name | Process State | PCB |
@@ -116,4 +118,6 @@ A Process Table contains multiple entries. Each entry generally references the P
 **বাংলা:**
 - Process Table = সব Process-এর তালিকা।
 - PCB = একটি নির্দিষ্ট Process-এর বিস্তারিত তথ্য।
+<img width="674" height="427" alt="image" src="https://github.com/user-attachments/assets/40fc765a-bcd2-4d8e-b0d9-b51b79a3c300" />
 
+<img width="733" height="351" alt="image" src="https://github.com/user-attachments/assets/9208a5b8-502b-4b39-97cd-cd3e2954ba88" />
