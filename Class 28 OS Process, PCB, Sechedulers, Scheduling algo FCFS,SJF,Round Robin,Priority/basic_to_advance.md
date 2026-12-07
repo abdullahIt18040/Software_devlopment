@@ -550,6 +550,8 @@ Using the FCFS scheduling algorithm:
 ###  Shortest Remaining First 
 <img width="840" height="400" alt="image" src="https://github.com/user-attachments/assets/c9f59214-b651-4df7-8df7-85287943a6a7" />
 
+### Longest remaining time first 
+<img width="850" height="436" alt="image" src="https://github.com/user-attachments/assets/aa100897-fdf5-4fcb-9478-714af9636189" />
 
 ### 6. Multilevel Queue Scheduling
 
