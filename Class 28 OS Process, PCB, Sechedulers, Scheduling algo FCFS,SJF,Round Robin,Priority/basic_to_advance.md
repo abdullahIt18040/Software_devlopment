@@ -536,6 +536,7 @@ Using the FCFS scheduling algorithm:
 - Solution: Aging.
 <img width="837" height="388" alt="image" src="https://github.com/user-attachments/assets/9809163c-bfdf-4b71-ad18-f7dcf48b873b" />
 <img width="832" height="412" alt="image" src="https://github.com/user-attachments/assets/44180c81-bc9c-4596-bac5-588db096e825" />
+<img width="919" height="741" alt="image" src="https://github.com/user-attachments/assets/787982c7-e9a3-4a66-967f-e413662812f6" />
 
 ### 5. Round Robin (RR)
 
