@@ -545,6 +545,11 @@ Using the FCFS scheduling algorithm:
 - Uses Time Quantum.
 - Commonly used in Time-Sharing Systems.
 <img width="800" height="332" alt="image" src="https://github.com/user-attachments/assets/9389f36d-6820-42ca-96a6-a8ed6363360f" />
+<img width="825" height="368" alt="image" src="https://github.com/user-attachments/assets/82158344-a300-4a6c-b64f-62cf59befcb6" />
+<img width="871" height="417" alt="image" src="https://github.com/user-attachments/assets/1f4407be-670c-46da-a84c-7ad909e3ba74" />
+###  Shortest Remaining First 
+<img width="840" height="400" alt="image" src="https://github.com/user-attachments/assets/c9f59214-b651-4df7-8df7-85287943a6a7" />
+
 
 ### 6. Multilevel Queue Scheduling
 
