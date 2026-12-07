@@ -557,21 +557,9 @@ Using the FCFS scheduling algorithm:
 
 ### Longest remaining time first 
 <img width="850" height="436" alt="image" src="https://github.com/user-attachments/assets/aa100897-fdf5-4fcb-9478-714af9636189" />
+<img width="529" height="661" alt="image" src="https://github.com/user-attachments/assets/859ed8d8-3054-4d9a-86d3-94d8b583284b" />
 
-### 6. Multilevel Queue Scheduling
 
-**Definition:** The Ready Queue is divided into multiple separate queues based on process types.
-
-- Each queue may use a different scheduling algorithm.
-- Processes are permanently assigned to a queue in the basic model.
-
-### 7. Multilevel Feedback Queue Scheduling
-
-**Definition:** Processes can move between different priority queues based on their execution behavior.
-
-- Processes can move between queues.
-- Uses multiple priority levels.
-- Helps reduce starvation through appropriate feedback and aging policies.
 
 ## 4. Comparison of CPU Scheduling Algorithms
 
