@@ -544,6 +544,7 @@ Using the FCFS scheduling algorithm:
 - Type: Preemptive.
 - Uses Time Quantum.
 - Commonly used in Time-Sharing Systems.
+<img width="800" height="332" alt="image" src="https://github.com/user-attachments/assets/9389f36d-6820-42ca-96a6-a8ed6363360f" />
 
 ### 6. Multilevel Queue Scheduling
 
