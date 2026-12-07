@@ -557,7 +557,7 @@ Using the FCFS scheduling algorithm:
 
 ### Longest remaining time first 
 <img width="850" height="436" alt="image" src="https://github.com/user-attachments/assets/aa100897-fdf5-4fcb-9478-714af9636189" />
-<img width="529" height="661" alt="image" src="https://github.com/user-attachments/assets/859ed8d8-3054-4d9a-86d3-94d8b583284b" />
+<img width="702" height="452" alt="image" src="https://github.com/user-attachments/assets/1f917eb3-f306-45c2-915b-24442446c0c1" />
 
 
 
