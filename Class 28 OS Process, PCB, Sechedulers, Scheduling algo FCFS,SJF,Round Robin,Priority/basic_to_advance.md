@@ -516,21 +516,26 @@ Using the FCFS scheduling algorithm:
 <img width="1308" height="530" alt="image" src="https://github.com/user-attachments/assets/2921b324-e287-4f80-8995-9e4c51a91c69" />
 <img width="939" height="654" alt="image" src="https://github.com/user-attachments/assets/51c0e643-7c72-4012-92d7-07caf5860a22" />
 
+### 4. Priority Scheduling
 
-### 3. Shortest Remaining Time First (SRTF)
+**Definition:** The process with the highest priority is selected first.
 
-**Definition:** The process with the shortest remaining execution time is selected first.
+- Type: Non-Preemptive.
+- Disadvantage: Starvation.
+  
+<img width="791" height="372" alt="image" src="https://github.com/user-attachments/assets/c44935ae-b9d4-445c-a3d5-f13d6d70d04e" />
+<img width="836" height="745" alt="image" src="https://github.com/user-attachments/assets/ae87adc7-4bbb-4ee5-a433-a944a769e32e" />
 
-- Type: Preemptive.
-- Preemptive version of SJF.
 
 ### 4. Priority Scheduling
 
 **Definition:** The process with the highest priority is selected first.
 
-- Type: Preemptive or Non-Preemptive.
+- Type: Preemptive
 - Disadvantage: Starvation.
 - Solution: Aging.
+<img width="837" height="388" alt="image" src="https://github.com/user-attachments/assets/9809163c-bfdf-4b71-ad18-f7dcf48b873b" />
+<img width="832" height="412" alt="image" src="https://github.com/user-attachments/assets/44180c81-bc9c-4596-bac5-588db096e825" />
 
 ### 5. Round Robin (RR)
 
