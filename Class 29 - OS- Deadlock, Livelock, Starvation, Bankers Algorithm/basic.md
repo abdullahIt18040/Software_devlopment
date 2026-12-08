@@ -157,8 +157,14 @@ This means all processes can complete their execution in this order.
 
 ---
 
+<img width="984" height="607" alt="image" src="https://github.com/user-attachments/assets/28c54783-611c-4651-9468-3a50e62be332" />
 
-
+<img width="698" height="542" alt="image" src="https://github.com/user-attachments/assets/95794d7a-00cd-4c35-bc02-633f88ed464f" />
+<img width="594" height="198" alt="image" src="https://github.com/user-attachments/assets/7812e002-2169-4c16-bb82-75ac55b741ef" />
+<img width="866" height="531" alt="image" src="https://github.com/user-attachments/assets/ac4c8a92-8309-4a90-8e42-faed3c64566c" />
+## Resources can be forcibly taken away from a process.
+<img width="740" height="536" alt="image" src="https://github.com/user-attachments/assets/f32b7d12-5c79-41a8-a896-2f5515ec6592" />
+<img width="630" height="305" alt="image" src="https://github.com/user-attachments/assets/0be9b7d3-e54b-421d-aa0e-8c19fb923dbf" />
 
 
 ## 7. Banker's Algorithm
