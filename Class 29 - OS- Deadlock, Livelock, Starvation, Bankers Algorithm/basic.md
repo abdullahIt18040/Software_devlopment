@@ -25,31 +25,8 @@ This situation is called **Deadlock**.
 
 Deadlock occurs only when all four conditions hold simultaneously.
 
-### 1. Mutual Exclusion
+<img width="795" height="496" alt="image" src="https://github.com/user-attachments/assets/d048fdb7-e0c1-4ce5-8c29-28c43f842112" />
 
-A resource can be used by only one process at a time.
-
-**বাংলা:** একটি Resource একই সময়ে শুধুমাত্র একটি Process ব্যবহার করতে পারে।
-
-### 2. Hold and Wait
-
-A process holds one or more resources while waiting for additional resources held by other processes.
-
-**বাংলা:** একটি Process নিজের দখলে Resource রেখে অন্য Resource পাওয়ার জন্য অপেক্ষা করে।
-
-### 3. No Preemption
-
-Resources cannot be forcibly taken away from a process. They must be released voluntarily.
-
-**বাংলা:** কোনো Process-এর কাছ থেকে জোর করে Resource কেড়ে নেওয়া যায় না। Process নিজে Resource ছেড়ে দিতে হয়।
-
-### 4. Circular Wait
-
-A circular chain of processes exists where each process waits for a resource held by the next process.
-
-**বাংলা:** একাধিক Process চক্রাকারে একে অপরের দখলে থাকা Resource-এর জন্য অপেক্ষা করে।
-
-**Remember:** Mutual Exclusion + Hold and Wait + No Preemption + Circular Wait = Necessary Conditions of Deadlock.
 
 ## 4. Resource Allocation Graph (RAG)
 
@@ -61,6 +38,7 @@ A **Resource Allocation Graph (RAG)** is a directed graph used to represent the 
 - **Assignment Edge (R → P):** A resource is allocated to a process.
 
 ### Example
+<img width="840" height="490" alt="image" src="https://github.com/user-attachments/assets/0199cf62-2146-4a82-86d7-17ec71d1ccbd" />
 
 Suppose:
 
@@ -79,6 +57,7 @@ This creates a circular wait:
 ## 5. Methods for Handling Deadlock
 
 There are four major methods of handling deadlock.
+<img width="850" height="214" alt="image" src="https://github.com/user-attachments/assets/3db0c532-3042-439c-9592-ba27b49e05cb" />
 
 ### 1. Deadlock Prevention
 
@@ -116,6 +95,71 @@ Methods:
 | Restricts resource allocation. | Checks resource allocation before granting it. |
 | Does not require maximum resource demand in every approach. | Usually requires advance knowledge of maximum resource requirements. |
 | Example: Resource ordering. | Example: Banker's Algorithm. |
+
+# Safe State and Unsafe State in Operating System (OS)
+
+## 1. Safe State
+
+**Definition:** A system is in a Safe State if there exists at least one sequence in which all processes can complete their execution without causing deadlock.
+
+**বাংলা ব্যাখ্যা:** কোনো System-এ যদি এমন একটি Process Execution Sequence থাকে, যার মাধ্যমে সব Process নিরাপদে তাদের কাজ শেষ করতে পারে, তাহলে তাকে Safe State বলে।
+
+### Example
+
+Suppose there are three processes: P1, P2 and P3.
+
+A possible safe sequence is:
+
+`P2 → P1 → P3`
+
+This means all processes can complete their execution in this order.
+
+**Key Point:** At least one Safe Sequence must exist for a system to be in a Safe State.
+
+<img width="956" height="338" alt="image" src="https://github.com/user-attachments/assets/39cbabf3-cb1c-4ded-8fd3-e1c9f8c79789" />
+---
+
+## 2. Unsafe State
+
+**Definition:** A system is in an Unsafe State if no safe sequence exists for completing all processes.
+
+**বাংলা ব্যাখ্যা:** কোনো System-এ যদি সব Process নিরাপদে Execution শেষ করতে পারবে এমন কোনো Sequence না থাকে, তাহলে তাকে Unsafe State বলে।
+
+**Important:** Unsafe State does not necessarily mean that deadlock has already occurred. It means the system cannot guarantee that all processes will complete without deadlock.
+<img width="1024" height="395" alt="image" src="https://github.com/user-attachments/assets/d086c90e-6680-44ab-a3c1-3800b70e9a47" />
+---
+
+## 3. Difference Between Safe State and Unsafe State
+
+| Safe State | Unsafe State |
+|---|---|
+| At least one safe sequence exists. | No safe sequence exists. |
+| All processes can complete in a safe sequence. | Completion of all processes cannot be guaranteed. |
+| Deadlock can be avoided. | Deadlock may occur. |
+| It is a desirable state. | It is a risky state. |
+| Banker's Algorithm identifies safe states. | Banker's Algorithm identifies unsafe states. |
+
+---
+
+## 4. Relationship Between Safe, Unsafe and Deadlock
+
+- Every Deadlock State is an Unsafe State.
+- Every Unsafe State is not necessarily a Deadlock State.
+- A Safe State is never a Deadlock State.
+
+**Remember:**
+
+`Safe State → No Deadlock`
+
+`Unsafe State → Possible Deadlock`
+
+`Deadlock State → Always Unsafe`
+
+---
+
+
+
+
 
 ## 7. Banker's Algorithm
 
