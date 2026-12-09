@@ -218,7 +218,12 @@ A system is in an **Unsafe State** if no safe sequence can currently be guarante
 <img width="852" height="623" alt="image" src="https://github.com/user-attachments/assets/ceb17328-527e-493d-a4ff-aede9e252e13" />
 <img width="689" height="149" alt="image" src="https://github.com/user-attachments/assets/a59e734d-2c00-411e-994f-c432e02da5c6" />
 <img width="640" height="486" alt="image" src="https://github.com/user-attachments/assets/607edddb-5846-4d1e-83c9-aee7eee3a61d" />
+<img width="668" height="734" alt="image" src="https://github.com/user-attachments/assets/a66bd46f-d4b9-4f1e-ac91-24e374f07190" />
+<img width="591" height="439" alt="image" src="https://github.com/user-attachments/assets/c816bbe9-538d-45e4-b9b5-e6188081f2e9" />
 
+## Wait for Graph
+if cycle create then deadlock occure if not create cycle then it not deadlock;
+<img width="1069" height="432" alt="image" src="https://github.com/user-attachments/assets/6a3b15a4-e1c0-4b95-aea3-fb9762f2d65a" />
 
 ## 8. Deadlock vs Starvation
 
@@ -237,39 +242,8 @@ A system is in an **Unsafe State** if no safe sequence can currently be guarante
 | Processes wait for resources. | Processes continuously respond to each other. |
 | No useful progress occurs. | No useful progress occurs despite activity. |
 
-## 10. Important Job Exam Questions
+<img width="1285" height="647" alt="image" src="https://github.com/user-attachments/assets/90864e93-2c6f-4f5d-9b67-35244a8cd7cd" />
+<img width="1228" height="527" alt="image" src="https://github.com/user-attachments/assets/f32415f0-9ee6-4c9a-9eb4-ecc900e0db57" />
+<img width="1244" height="584" alt="image" src="https://github.com/user-attachments/assets/e23b6797-be55-48b7-8b86-9c4aa1f6c364" />
+<img width="1234" height="492" alt="image" src="https://github.com/user-attachments/assets/9f51321b-7bbd-4a82-94de-05a880ac7b09" />
 
-1. What is Deadlock?
-2. What are the four necessary conditions of Deadlock?
-3. Explain Mutual Exclusion.
-4. What is Hold and Wait?
-5. What is No Preemption?
-6. What is Circular Wait?
-7. What is a Resource Allocation Graph?
-8. What is Banker's Algorithm?
-9. What is a Safe State and Unsafe State?
-10. Differentiate between Deadlock Prevention and Avoidance.
-11. Explain Deadlock Detection and Recovery.
-12. Differentiate between Deadlock and Starvation.
-13. Differentiate between Deadlock and Livelock.
-14. What is a Safe Sequence?
-
-## 11. Quick Revision
-
-| Topic | Key Point |
-|---|---|
-| Deadlock | Processes wait indefinitely for each other's resources. |
-| Necessary Conditions | 4 conditions |
-| Mutual Exclusion | One process uses a resource at a time. |
-| Hold and Wait | Holds one resource and waits for another. |
-| No Preemption | Resource cannot be forcibly taken. |
-| Circular Wait | Circular chain of waiting processes. |
-| RAG | Represents process-resource relationships. |
-| Prevention | Break at least one necessary condition. |
-| Avoidance | Avoid unsafe states. |
-| Detection | Detect existing deadlocks. |
-| Recovery | Remove existing deadlocks. |
-| Banker's Algorithm | Deadlock Avoidance |
-| Safe State | At least one safe sequence exists. |
-
-**Most Important for Job Exams:** Four Necessary Conditions, Banker's Algorithm, Resource Allocation Graph, Safe State, Prevention vs Avoidance, and Deadlock vs Starvation.
