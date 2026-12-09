@@ -166,12 +166,16 @@ This means all processes can complete their execution in this order.
 <img width="740" height="536" alt="image" src="https://github.com/user-attachments/assets/f32b7d12-5c79-41a8-a896-2f5515ec6592" />
 <img width="630" height="305" alt="image" src="https://github.com/user-attachments/assets/0be9b7d3-e54b-421d-aa0e-8c19fb923dbf" />
 
+<img width="948" height="625" alt="image" src="https://github.com/user-attachments/assets/98238487-5f4f-48b6-a29d-ebe7b306de79" />
 
 ## 7. Banker's Algorithm
 
 **Definition:** Banker's Algorithm is a deadlock avoidance algorithm that checks whether allocating resources will keep the system in a safe state.
 
 **বাংলা:** কোনো Process-কে Resource দেওয়ার পর System নিরাপদ অবস্থায় থাকবে কি না, তা পরীক্ষা করে।
+<img width="1044" height="617" alt="image" src="https://github.com/user-attachments/assets/04787c50-eeab-44ce-8059-067f08794b8e" />
+
+<img width="1114" height="720" alt="image" src="https://github.com/user-attachments/assets/d95ee682-543a-4750-b779-c9c2c1930832" />
 
 ### Important Terms
 
@@ -208,6 +212,11 @@ A system is in a **Safe State** if there exists at least one sequence in which a
 A system is in an **Unsafe State** if no safe sequence can currently be guaranteed.
 
 **Note:** An unsafe state does not necessarily mean that deadlock has already occurred.
+<img width="865" height="646" alt="image" src="https://github.com/user-attachments/assets/18200174-264b-4d26-8f9a-264611a2efbe" />
+<img width="614" height="133" alt="image" src="https://github.com/user-attachments/assets/0c0885f3-26ef-4342-9c46-0b9c627cd22f" />
+<img width="496" height="160" alt="image" src="https://github.com/user-attachments/assets/779ec99c-6bc0-4853-a0c6-d76e72270091" />
+<img width="852" height="623" alt="image" src="https://github.com/user-attachments/assets/ceb17328-527e-493d-a4ff-aede9e252e13" />
+
 
 ## 8. Deadlock vs Starvation
 
