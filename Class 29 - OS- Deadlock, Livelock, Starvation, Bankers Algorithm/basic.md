@@ -243,6 +243,10 @@ if cycle create then deadlock occure if not create cycle then it not deadlock;
 | No useful progress occurs. | No useful progress occurs despite activity. |
 
 <img width="1285" height="647" alt="image" src="https://github.com/user-attachments/assets/90864e93-2c6f-4f5d-9b67-35244a8cd7cd" />
+<img width="457" height="55" alt="image" src="https://github.com/user-attachments/assets/ce79b4f1-2051-4bf7-a11e-2870d74b2947" />
+<img width="569" height="111" alt="image" src="https://github.com/user-attachments/assets/c5bdffcb-e68b-422a-bab1-c057847d58d0" />
+<img width="585" height="558" alt="image" src="https://github.com/user-attachments/assets/8f0438a1-aa49-4d78-a839-bc21d2f11b77" />
+
 <img width="1228" height="527" alt="image" src="https://github.com/user-attachments/assets/f32415f0-9ee6-4c9a-9eb4-ecc900e0db57" />
 <img width="1244" height="584" alt="image" src="https://github.com/user-attachments/assets/e23b6797-be55-48b7-8b86-9c4aa1f6c364" />
 <img width="1234" height="492" alt="image" src="https://github.com/user-attachments/assets/9f51321b-7bbd-4a82-94de-05a880ac7b09" />
