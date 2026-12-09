@@ -244,6 +244,8 @@ if cycle create then deadlock occure if not create cycle then it not deadlock;
 
 <img width="1285" height="647" alt="image" src="https://github.com/user-attachments/assets/90864e93-2c6f-4f5d-9b67-35244a8cd7cd" />
 <img width="457" height="55" alt="image" src="https://github.com/user-attachments/assets/ce79b4f1-2051-4bf7-a11e-2870d74b2947" />
+<img width="544" height="191" alt="image" src="https://github.com/user-attachments/assets/c2a2033a-fa4c-41e1-976c-0fd65e550558" />
+
 <img width="569" height="111" alt="image" src="https://github.com/user-attachments/assets/c5bdffcb-e68b-422a-bab1-c057847d58d0" />
 <img width="585" height="558" alt="image" src="https://github.com/user-attachments/assets/8f0438a1-aa49-4d78-a839-bc21d2f11b77" />
 
