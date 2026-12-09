@@ -622,6 +622,7 @@ Example: Alice wants to send 1 Bitcoin to Bob.
 ```
 
 ---
+<img width="1027" height="216" alt="image" src="https://github.com/user-attachments/assets/1570404a-6710-4bde-9bcd-d812b730fed6" />
 
 # 7. Real-Life Example of Blockchain
 
