@@ -216,6 +216,8 @@ A system is in an **Unsafe State** if no safe sequence can currently be guarante
 <img width="614" height="133" alt="image" src="https://github.com/user-attachments/assets/0c0885f3-26ef-4342-9c46-0b9c627cd22f" />
 <img width="496" height="160" alt="image" src="https://github.com/user-attachments/assets/779ec99c-6bc0-4853-a0c6-d76e72270091" />
 <img width="852" height="623" alt="image" src="https://github.com/user-attachments/assets/ceb17328-527e-493d-a4ff-aede9e252e13" />
+<img width="689" height="149" alt="image" src="https://github.com/user-attachments/assets/a59e734d-2c00-411e-994f-c432e02da5c6" />
+<img width="640" height="486" alt="image" src="https://github.com/user-attachments/assets/607edddb-5846-4d1e-83c9-aee7eee3a61d" />
 
 
 ## 8. Deadlock vs Starvation
