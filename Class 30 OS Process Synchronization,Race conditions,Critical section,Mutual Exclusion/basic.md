@@ -382,16 +382,267 @@ If the Critical Section is empty, the next waiting process must be allowed to en
 A process should not wait forever to enter the Critical Section.
 
 **বাংলা:** কোনো Process যেন Critical Section-এ প্রবেশ করার জন্য অনির্দিষ্টকাল অপেক্ষা না করে।
+<img width="1351" height="713" alt="image" src="https://github.com/user-attachments/assets/25ae5f17-f2ad-4b53-b8db-b2f74a1b7416" />
+# Solutions to Process Synchronization Problems (OS)
 
-## 5. Process Synchronization Techniques
+## 1. Introduction
 
-| Technique | Description |
+Process Synchronization is used to control access to shared resources when multiple processes execute concurrently.
+
+একাধিক Process যখন একই Shared Resource ব্যবহার করতে চায়, তখন Race Condition এড়ানোর জন্য Operating System কী কী পদ্ধতি ব্যবহার করে।
+
+**Solutions to Process Synchronization Problems** are techniques used to prevent Race Conditions and maintain data consistency.
+
+There are three main approaches:
+
+1. Disabling Interrupts
+2. Lock
+3. OS-Based Solutions
+
+---
+
+## 2. Disabling Interrupts
+
+**Definition:** Disabling Interrupts means temporarily stopping interrupts so that the current process can execute a critical operation without interruption.
+
+**বাংলা:** Critical Section-এর কাজ সম্পন্ন করার জন্য সাময়িকভাবে Interrupt বন্ধ রাখাকে Disabling Interrupts বলে।
+
+### Working Process
+
+1. Disable interrupts.
+2. Execute the Critical Section.
+3. Enable interrupts again.
+
+**Limitations:**
+- Mainly used in kernel-level operations.
+-  suitable for only single processor  0r  single core .
+- Not sufficient for synchronization in multiprocessor systems.
+
+---
+
+## 3. Lock
+
+A **Lock** is a synchronization mechanism that controls access to shared resources.
+
+Lock is divided into two types:
+
+- Software-Based Locks
+- Hardware-Based Locks
+
+### 3.1 Software-Based Locks
+
+Software-Based Locks use algorithms and shared variables to control access to the Critical Section.
+
+There are four important techniques:
+
+#### A. Lock Variable
+
+A shared variable is used to indicate whether a resource is available or locked.
+
+```java
+int lock = 0;
+```
+
+- `lock = 0` → Resource is available.
+- `lock = 1` → Resource is locked.
+
+**বাংলা:** একটি Shared Variable ব্যবহার করে Resource ব্যবহার করা যাবে কি না তা নিয়ন্ত্রণ করা হয়।
+
+**Limitation:** A simple lock variable does not guarantee mutual exclusion because checking and updating the variable are not atomic.
+
+#### B. Turn Variable / Strict Alternation
+
+Strict Alternation uses a shared `turn` variable to decide which process can enter the Critical Section.
+
+**Example:**
+
+```text
+turn = 0
+
+P0 → Enter Critical Section
+P1 → Wait
+
+turn = 1
+
+P1 → Enter Critical Section
+P0 → Wait
+```
+
+**বাংলা:** Turn Variable নির্ধারণ করে কোন Process Critical Section-এ প্রবেশ করবে।
+
+**Limitation:** It violates the Progress requirement because a process may have to wait for its turn even when the other process does not want to enter.
+
+#### C. Peterson's Algorithm
+
+Peterson's Algorithm is a software-based solution for achieving mutual exclusion between two processes.
+
+It uses two shared variables:
+
+1. `flag[]` → Indicates whether a process wants to enter the Critical Section.
+2. `turn` → Indicates whose turn it is to enter.
+
+**Example:**
+
+```text
+P0 wants to enter
+P1 wants to enter
+
+flag[0] = true
+flag[1] = true
+
+turn decides who enters first.
+```
+
+**বাংলা:** দুটি Process একই সময়ে Critical Section-এ প্রবেশ করতে চাইলে Peterson's Algorithm তাদের মধ্যে সমন্বয় করে।
+
+**Important:** It satisfies Mutual Exclusion, Progress, and Bounded Waiting under its assumptions.
+
+#### D. Dekker's Algorithm
+
+Dekker's Algorithm is a software-based mutual exclusion solution for two processes.
+
+It uses:
+- Two Boolean flags.
+- One turn variable.
+
+**বাংলা:** দুটি Process-এর মধ্যে Critical Section Access নিয়ন্ত্রণ করার একটি Software-Based Algorithm।
+
+---
+
+### 3.2 Hardware-Based Locks
+
+Hardware-Based Locks use special atomic CPU instructions to implement synchronization.
+
+
+
+## 4. OS-Based Solutions in Process Synchronization
+
+Operating Systems provide synchronization mechanisms to control access to shared resources.
+
+Three important techniques are:
+
+### A. Semaphore
+
+A Semaphore is a synchronization tool used to control access to shared resources.
+
+**Types of Semaphore:**
+
+1. Binary Semaphore
+2. Counting Semaphore
+
+**Important Operations:**
+
+- `wait()` → Requests or acquires a resource.
+- `signal()` → Releases a resource.
+
+**Example:**
+
+Suppose a system has three printers.
+
+```text
+Semaphore = 3
+
+P1 → Uses Printer 1
+P2 → Uses Printer 2
+P3 → Uses Printer 3
+
+Semaphore = 0
+
+P4 → Must wait
+```
+
+**বাংলা:** Semaphore একটি Counter ব্যবহার করে Shared Resource-এর Access নিয়ন্ত্রণ করে।
+
+### B. Sleep and Wakeup
+
+Sleep and Wakeup is a process synchronization mechanism.
+
+- `sleep()` → Blocks a process when the required resource is unavailable.
+- `wakeup()` → Wakes up a waiting process when the resource becomes available.
+
+**Example:**
+
+```text
+P1 is using a resource.
+
+P2 requests the same resource.
+P2 goes to sleep.
+
+P1 releases the resource.
+P2 wakes up.
+```
+
+**বাংলা:**
+- Sleep → Process-কে অপেক্ষায় পাঠানো।
+- Wakeup → অপেক্ষারত Process-কে জাগিয়ে তোলা।
+
+### C. Monitor
+
+A Monitor is a high-level synchronization mechanism that controls access to shared data.
+
+It combines:
+- Shared Data
+- Methods
+- Synchronization Control
+
+**Java Example:**
+
+```java
+class BankAccount {
+
+    private int balance = 10000;
+
+    public synchronized void withdraw(int amount) {
+        balance = balance - amount;
+    }
+}
+```
+
+**বাংলা:** Monitor Shared Data এবং সেই Data Access করার Methods একসাথে নিয়ন্ত্রণ করে।
+
+---
+
+## 5. Complete Classification
+
+```text
+Solutions to Process Synchronization Problems
+|
+|-- 1. Disabling Interrupts
+|
+|-- 2. Lock
+|     |
+|     |-- A. Software-Based Locks
+|     |     |
+|     |     |-- Lock Variable
+|     |     |-- Turn Variable / Strict Alternation
+|     |     |-- Peterson's Algorithm
+|     |     |-- Dekker's Algorithm
+|     |
+|     |-- B. Hardware-Based Locks
+|           |
+|           |-- Test-and-Set
+|           |-- Swap
+|           |-- CAS (Compare-and-Swap)
+|
+|-- 3. OS-Based Solutions
+      |
+      |-- Semaphore
+      |-- Sleep and Wakeup
+      |-- Monitor
+```
+
+---
+
+## 6. Difference Between Software-Based and Hardware-Based Locks
+
+| Software-Based Locks | Hardware-Based Locks |
 |---|---|
-| Mutex Lock | Allows only one process or thread to access a shared resource at a time. |
-| Semaphore | Controls access to shared resources using a counter. |
-| Monitor | A high-level synchronization mechanism. |
-| Spinlock | Repeatedly checks a lock until it becomes available. |
-| Peterson's Algorithm | A software solution for mutual exclusion between two processes. |
+| Use software algorithms. | Use CPU instructions. |
+| Use shared variables and flags. | Use atomic hardware operations. |
+| Example: Peterson's Algorithm. | Example: Test-and-Set. |
+| Example: Dekker's Algorithm. | Example: Compare-and-Swap. |
+
+
 
 ## 6. Types of Semaphore
 
