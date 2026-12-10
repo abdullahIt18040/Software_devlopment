@@ -112,7 +112,257 @@ A process generally consists of four sections:
 | Exit Section | Releases the shared resource. |
 | Remainder Section | Performs other operations. |
 
+# Critical Section and Synchronization in Java
+
+## 1. What is Critical Section?
+
+A **Critical Section** is a part of a program where a thread accesses or modifies shared resources.
+
+**বাংলা:** Program-এর যে অংশে একাধিক Thread Shared Resource ব্যবহার বা পরিবর্তন করে, সেই অংশকে Critical Section বলে।
+
+**Example:** Multiple threads updating the same bank account balance.
+
+## 2. Practical Example: Bank Account
+
+Suppose:
+
+```java
+int balance = 10000;
+```
+
+Two threads access the same account:
+
+- Thread 1: Withdraw ৳2,000.
+- Thread 2: Deposit ৳3,000.
+
+**Expected Balance:**
+
+```text
+Initial Balance = 10000
+Withdraw        =  2000
+Deposit         =  3000
+-----------------------
+Final Balance   = 11000
+```
+
+## 3. Without Synchronization (Race Condition)
+
+```java
+class BankAccount {
+    int balance = 10000;
+
+    public void withdraw(int amount) {
+
+        int currentBalance = balance;
+
+        try {
+            Thread.sleep(100);
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
+            return;
+        }
+
+        balance = currentBalance - amount;
+    }
+
+    public void deposit(int amount) {
+
+        int currentBalance = balance;
+
+        try {
+            Thread.sleep(100);
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
+            return;
+        }
+
+        balance = currentBalance + amount;
+    }
+}
+
+public class Main {
+    public static void main(String[] args)
+            throws InterruptedException {
+
+        BankAccount account = new BankAccount();
+
+        Thread t1 = new Thread(() -> account.withdraw(2000));
+        Thread t2 = new Thread(() -> account.deposit(3000));
+
+        t1.start();
+        t2.start();
+
+        t1.join();
+        t2.join();
+
+        System.out.println("Final Balance: " + account.balance);
+    }
+}
+```
+
+**Possible Output:**
+
+```text
+Final Balance: 8000
+```
+
+Or
+
+```text
+Final Balance: 13000
+```
+
+**Expected Output:**
+
+```text
+Final Balance: 11000
+```
+
+### Why does this happen?
+
+Both threads can read the same initial balance before either thread updates it.
+
+This causes a **Race Condition**.
+
+## 4. With Synchronization (Solution)
+
+We can use the Java `synchronized` keyword to prevent Race Conditions.
+
+```java
+class BankAccount {
+
+    int balance = 10000;
+
+    // Critical Section
+    public void withdraw(int amount) {
+
+        synchronized (this) {
+
+            int currentBalance = balance;
+
+            try {
+                Thread.sleep(100);
+            } catch (InterruptedException e) {
+                Thread.currentThread().interrupt();
+                return;
+            }
+
+            balance = currentBalance - amount;
+        }
+    }
+
+    // Critical Section
+    public void deposit(int amount) {
+
+        synchronized (this) {
+
+            int currentBalance = balance;
+
+            balance = currentBalance + amount;
+        }
+    }
+}
+
+public class Main {
+
+    public static void main(String[] args)
+            throws InterruptedException {
+
+        BankAccount account = new BankAccount();
+
+        Thread t1 = new Thread(() -> account.withdraw(2000));
+        Thread t2 = new Thread(() -> account.deposit(3000));
+
+        t1.start();
+        t2.start();
+
+        t1.join();
+        t2.join();
+
+        System.out.println("Final Balance: " + account.balance);
+    }
+}
+```
+
+**Output:**
+
+```text
+Final Balance: 11000
+```
+
+## 5. How Does synchronized Work?
+
+```java
+synchronized (this) {
+
+    // Critical Section
+
+    int currentBalance = balance;
+
+    balance = currentBalance - amount;
+}
+```
+
+- `synchronized`: Provides mutual exclusion.
+- `this`: Uses the current object as a lock.
+- Critical Section: Contains shared resource operations.
+- Only one thread at a time can execute a synchronized block using the same lock object.
+
+**বাংলা:** একটি Thread synchronized block-এর ভিতরে থাকলে একই Lock ব্যবহারকারী অন্য Thread-কে অপেক্ষা করতে হয়।
+
+## 6. Important Concept: Read → Modify → Write
+
+The complete operation must be inside the synchronized block.
+
+```java
+synchronized (this) {
+
+    // 1. Read
+    int currentBalance = balance;
+
+    // 2. Modify
+    currentBalance = currentBalance - amount;
+
+    // 3. Write
+    balance = currentBalance;
+}
+```
+
+**Important:** If reading happens outside the synchronized block, a Race Condition can still occur.
+
+## 7. synchronized Method vs synchronized Block
+
+### Synchronized Method
+
+```java
+public synchronized void withdraw(int amount) {
+    balance = balance - amount;
+}
+```
+
+### Synchronized Block
+
+```java
+public void withdraw(int amount) {
+
+    synchronized (this) {
+        balance = balance - amount;
+    }
+}
+```
+
+| Synchronized Method | Synchronized Block |
+|---|---|
+| Locks the entire method. | Locks only the specified block. |
+| Simple to implement. | Provides more control. |
+| Uses the current object's monitor for an instance method. | Can use a specified lock object. |
+
+
+
+
+
 ## 4. Requirements of Critical Section Problem
+<img width="1049" height="218" alt="image" src="https://github.com/user-attachments/assets/86afc5e9-c42f-4725-8e40-adc70b5c9063" />
 
 There are three important requirements:
 
@@ -124,8 +374,7 @@ Only one process can execute inside the Critical Section at a time.
 
 ### 4.2 Progress
 
-If no process is executing in the Critical Section, selecting the next process should not be postponed indefinitely.
-
+If the Critical Section is empty, the next waiting process must be allowed to enter without unnecessary delay.
 **বাংলা:** Critical Section খালি থাকলে পরবর্তী কোন Process প্রবেশ করবে, সেই সিদ্ধান্ত অযথা দেরি করা যাবে না।
 
 ### 4.3 Bounded Waiting
