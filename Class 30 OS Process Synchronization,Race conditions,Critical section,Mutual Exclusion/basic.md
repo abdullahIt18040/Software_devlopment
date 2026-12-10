@@ -56,3 +56,184 @@ A **Cooperating Process**  can share data or communicate with other processes.
 ---
 <img width="855" height="287" alt="image" src="https://github.com/user-attachments/assets/af4968d1-dd8d-4a52-98a1-158f99e78140" />
 
+# Process Synchronization in Operating System (OS)
+
+## 1. Definition of Process Synchronization
+
+**Process Synchronization** is a technique used by an operating system to coordinate multiple processes so they can safely access shared resources without causing data inconsistency.
+
+**বাংলা অর্থ:** একাধিক Process যখন একই Shared Resource ব্যবহার করে, তখন সঠিকভাবে কাজ সম্পন্ন করার জন্য তাদের Execution নিয়ন্ত্রণ করার পদ্ধতিকে Process Synchronization বলে।
+
+**Example:** Two processes trying to update the same bank account balance.
+
+## 2. Why is Process Synchronization Needed?
+
+1. To prevent Race Conditions.
+2. To maintain data consistency.
+3. To control access to shared resources.
+4. To avoid incorrect results.
+5. To ensure proper execution of processes.
+
+## 3. Critical Section
+
+A **Critical Section** is a part of a program where a process accesses or modifies shared resources.
+
+**বাংলা অর্থ:** Program-এর যে অংশে কোনো Process Shared Resource ব্যবহার বা পরিবর্তন করে, তাকে Critical Section বলে।
+
+### Structure of a Process
+
+A process generally consists of four sections:
+
+```text
++----------------------+
+|     Entry Section    |
++----------------------+
+           |
+           v
++----------------------+
+|   Critical Section   |
++----------------------+
+           |
+           v
++----------------------+
+|      Exit Section    |
++----------------------+
+           |
+           v
++----------------------+
+|   Remainder Section  |
++----------------------+
+```
+
+| Section | Description |
+|---|---|
+| Entry Section | Requests permission to enter the Critical Section. |
+| Critical Section | Accesses or modifies shared resources. |
+| Exit Section | Releases the shared resource. |
+| Remainder Section | Performs other operations. |
+
+## 4. Requirements of Critical Section Problem
+
+There are three important requirements:
+
+### 4.1 Mutual Exclusion
+
+Only one process can execute inside the Critical Section at a time.
+
+**বাংলা:** একই সময়ে শুধুমাত্র একটি Process Critical Section-এ প্রবেশ করতে পারবে।
+
+### 4.2 Progress
+
+If no process is executing in the Critical Section, selecting the next process should not be postponed indefinitely.
+
+**বাংলা:** Critical Section খালি থাকলে পরবর্তী কোন Process প্রবেশ করবে, সেই সিদ্ধান্ত অযথা দেরি করা যাবে না।
+
+### 4.3 Bounded Waiting
+
+A process should not wait forever to enter the Critical Section.
+
+**বাংলা:** কোনো Process যেন Critical Section-এ প্রবেশ করার জন্য অনির্দিষ্টকাল অপেক্ষা না করে।
+
+## 5. Process Synchronization Techniques
+
+| Technique | Description |
+|---|---|
+| Mutex Lock | Allows only one process or thread to access a shared resource at a time. |
+| Semaphore | Controls access to shared resources using a counter. |
+| Monitor | A high-level synchronization mechanism. |
+| Spinlock | Repeatedly checks a lock until it becomes available. |
+| Peterson's Algorithm | A software solution for mutual exclusion between two processes. |
+
+## 6. Types of Semaphore
+
+A Semaphore is a synchronization tool used to control access to shared resources.
+
+### 6.1 Binary Semaphore
+
+- Its value is either 0 or 1.
+- Used for mutual exclusion.
+- Controls access to a single resource at a time.
+
+**Example:**
+
+```text
+Semaphore = 1
+
+Process P1 enters
+Semaphore = 0
+
+Process P2 must wait
+```
+
+### 6.2 Counting Semaphore
+
+- Its value can be greater than 1.
+- Controls access to multiple instances of a resource.
+- Useful when several identical resources are available.
+
+**Example:**
+
+Suppose there are 3 printers.
+
+```text
+Semaphore = 3
+
+P1 → Gets Printer 1
+P2 → Gets Printer 2
+P3 → Gets Printer 3
+
+Semaphore = 0
+
+P4 → Must wait
+```
+
+When a printer is released, another process can use it.
+
+## 7. Semaphore Operations
+
+There are two important semaphore operations:
+
+### 7.1 wait()
+
+- Decreases the semaphore value.
+- If the resource is unavailable, the process may be blocked.
+
+### 7.2 signal()
+
+- Increases the semaphore value.
+- Releases a resource and may wake up a waiting process.
+
+**Pseudocode:**
+
+```text
+wait(S) {
+    S = S - 1;
+}
+
+signal(S) {
+    S = S + 1;
+}
+```
+
+**Note:** Real semaphore operations must be atomic.
+
+## 8. Difference Between Binary and Counting Semaphore
+
+| Binary Semaphore | Counting Semaphore |
+|---|---|
+| Value is 0 or 1. | Value can be 0 or greater. |
+| Controls access to one resource at a time. | Controls multiple resource instances. |
+| Used for mutual exclusion. | Used for resource management. |
+| Example: Single printer. | Example: Three printers. |
+
+## 9. Process Synchronization vs Race Condition
+
+| Process Synchronization | Race Condition |
+|---|---|
+| A technique to coordinate processes. | An undesirable situation. |
+| Maintains data consistency. | Can cause data inconsistency. |
+| Controls access to shared resources. | Occurs due to improper concurrent access. |
+| Helps prevent race conditions. | Can be prevented using synchronization. |
+
+
+
