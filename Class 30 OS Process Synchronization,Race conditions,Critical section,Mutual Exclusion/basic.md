@@ -493,8 +493,10 @@ flag[1] = true
 
 turn decides who enters first.
 ```
+**bank_IT_tutorial: time **
+
 <img width="924" height="441" alt="image" src="https://github.com/user-attachments/assets/502c21ce-3ee9-4e31-b684-d85cf8c682e3" />
-bank_IT_tutorial: time 50min
+**bank_IT_tutorial: time **
 **বাংলা:** দুটি Process একই সময়ে Critical Section-এ প্রবেশ করতে চাইলে Peterson's Algorithm তাদের মধ্যে সমন্বয় করে।
 
 **Important:** It satisfies Mutual Exclusion, Progress, and Bounded Waiting under its assumptions.
