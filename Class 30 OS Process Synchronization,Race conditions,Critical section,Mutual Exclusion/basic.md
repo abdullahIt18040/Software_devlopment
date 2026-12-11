@@ -493,20 +493,14 @@ flag[1] = true
 
 turn decides who enters first.
 ```
-
+<img width="924" height="441" alt="image" src="https://github.com/user-attachments/assets/502c21ce-3ee9-4e31-b684-d85cf8c682e3" />
+bank_IT_tutorial: time 50min
 **বাংলা:** দুটি Process একই সময়ে Critical Section-এ প্রবেশ করতে চাইলে Peterson's Algorithm তাদের মধ্যে সমন্বয় করে।
 
 **Important:** It satisfies Mutual Exclusion, Progress, and Bounded Waiting under its assumptions.
 
-#### D. Dekker's Algorithm
+#### D. Dekker's Algorithm(Never come exam)
 
-Dekker's Algorithm is a software-based mutual exclusion solution for two processes.
-
-It uses:
-- Two Boolean flags.
-- One turn variable.
-
-**বাংলা:** দুটি Process-এর মধ্যে Critical Section Access নিয়ন্ত্রণ করার একটি Software-Based Algorithm।
 
 ---
 
