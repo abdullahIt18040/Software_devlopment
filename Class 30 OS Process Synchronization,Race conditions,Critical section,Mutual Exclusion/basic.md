@@ -471,6 +471,7 @@ P0 → Wait
 **বাংলা:** Turn Variable নির্ধারণ করে কোন Process Critical Section-এ প্রবেশ করবে।
 
 **Limitation:** It violates the Progress requirement because a process may have to wait for its turn even when the other process does not want to enter.
+<img width="715" height="588" alt="image" src="https://github.com/user-attachments/assets/bf77b183-14a2-4a33-8062-9b20df047759" />
 
 #### C. Peterson's Algorithm
 
