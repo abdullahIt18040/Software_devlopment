@@ -577,6 +577,11 @@ P2 wakes up.
 **বাংলা:**
 - Sleep → Process-কে অপেক্ষায় পাঠানো।
 - Wakeup → অপেক্ষারত Process-কে জাগিয়ে তোলা।
+  ### producer consumer can occure deadlock(loss wake up signal)
+  <img width="931" height="484" alt="image" src="https://github.com/user-attachments/assets/2509fa3e-9bd5-4c3c-933f-688cecb6bb58" />
+  <img width="621" height="312" alt="image" src="https://github.com/user-attachments/assets/26ed7fe6-56e8-4ab2-892a-a62cfe7cddfc" />
+
+  <img width="542" height="420" alt="image" src="https://github.com/user-attachments/assets/2ca751f9-cfaf-47b2-8687-e8ccab21f4b2" />
 
 ### C. Monitor
 
