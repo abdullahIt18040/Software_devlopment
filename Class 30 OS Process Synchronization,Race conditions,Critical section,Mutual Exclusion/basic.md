@@ -551,6 +551,9 @@ P4 → Must wait
 ```
 
 **বাংলা:** Semaphore একটি Counter ব্যবহার করে Shared Resource-এর Access নিয়ন্ত্রণ করে।
+<img width="805" height="365" alt="image" src="https://github.com/user-attachments/assets/8f794648-a907-4657-a995-35d3fa79368d" />
+<img width="458" height="258" alt="image" src="https://github.com/user-attachments/assets/93ddfa38-e0ff-45fa-a17f-134c1ceeff4d" />
+<img width="770" height="465" alt="image" src="https://github.com/user-attachments/assets/33b7c15a-bd08-46b7-93c7-aa807db95bd2" />
 
 ### B. Sleep and Wakeup
 
