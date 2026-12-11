@@ -533,7 +533,8 @@ A Semaphore is a synchronization tool used to control access to shared resources
 - `wait()` → Requests or acquires a resource.
 - `signal()` → Releases a resource.
 
-**Example:**
+**Example:Farhan Hossan tutorial**
+<img width="1231" height="684" alt="image" src="https://github.com/user-attachments/assets/d18a88d8-cd49-40cc-990e-b8b70c2ae449" />
 
 Suppose a system has three printers.
 
