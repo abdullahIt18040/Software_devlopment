@@ -601,7 +601,7 @@ Producer নতুন Data তৈরি করে Shared Buffer-এ রাখে
 <img width="631" height="392" alt="image" src="https://github.com/user-attachments/assets/193d8363-1217-4477-8b9e-41acb9b66323" />
 <img width="620" height="426" alt="image" src="https://github.com/user-attachments/assets/80af1b23-7909-467f-b1fd-69a2be93a94f" />
 
-## 3. Solution Using Semaphores
+##  Solution Synchronization Issues Using Semaphores
 
 Three semaphores are used to solve the Producer-Consumer problem.
 
@@ -619,7 +619,7 @@ Three semaphores are used to solve the Producer-Consumer problem.
 - `empty = N` → শুরুতে সব Buffer Slot খালি।
 - `full = 0` → শুরুতে Buffer-এ কোনো Item নেই।
 
-## 4. Producer Process
+##  Producer Process
 
 ```c
 while (true) {
@@ -645,7 +645,7 @@ while (true) {
 6. `signal(mutex)` → Buffer ব্যবহারের অনুমতি ছেড়ে দেবে।
 7. `signal(full)` → Filled Slot-এর সংখ্যা বাড়াবে।
 
-## 5. Consumer Process
+##  Consumer Process
 
 ```c
 while (true) {
