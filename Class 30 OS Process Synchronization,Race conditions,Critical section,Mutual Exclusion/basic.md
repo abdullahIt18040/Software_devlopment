@@ -583,6 +583,168 @@ P2 wakes up.
 
   <img width="542" height="420" alt="image" src="https://github.com/user-attachments/assets/2ca751f9-cfaf-47b2-8687-e8ccab21f4b2" />
 <img width="812" height="128" alt="image" src="https://github.com/user-attachments/assets/e4ab7f67-6287-4ba4-a962-a539ac475816" />
+# Producer-Consumer Problem in Operating Systems
+
+**Important for:** Bank IT Officer, Assistant Programmer, Programmer, ICT/MIS Officer  
+**Question:** AP Bank 2026
+
+## 1. What is the Producer-Consumer Problem?
+
+<img width="550" height="139" alt="image" src="https://github.com/user-attachments/assets/4d45251f-d2e4-4016-8861-df2c06887066" />
+
+
+**বাংলা ব্যাখ্যা:**
+
+Producer নতুন Data তৈরি করে Shared Buffer-এ রাখে এবং Consumer সেই Buffer থেকে Data নিয়ে ব্যবহার করে।
+
+## 2. What are the Main Synchronization Issues?
+<img width="631" height="392" alt="image" src="https://github.com/user-attachments/assets/193d8363-1217-4477-8b9e-41acb9b66323" />
+<img width="620" height="426" alt="image" src="https://github.com/user-attachments/assets/80af1b23-7909-467f-b1fd-69a2be93a94f" />
+
+## 3. Solution Using Semaphores
+
+Three semaphores are used to solve the Producer-Consumer problem.
+
+| Semaphore | Initial Value | Purpose |
+|---|---:|---|
+| `mutex` | 1 | Ensures Mutual Exclusion |
+| `empty` | N | Counts empty buffer slots |
+| `full` | 0 | Counts filled buffer slots |
+
+**Here, N represents the total capacity of the buffer.**
+
+**বাংলা ব্যাখ্যা:**
+
+- `mutex = 1` → Buffer ব্যবহারের অনুমতি।
+- `empty = N` → শুরুতে সব Buffer Slot খালি।
+- `full = 0` → শুরুতে Buffer-এ কোনো Item নেই।
+
+## 4. Producer Process
+
+```c
+while (true) {
+    produce_item();
+
+    wait(empty);
+    wait(mutex);
+
+    add_item_to_buffer();
+
+    signal(mutex);
+    signal(full);
+}
+```
+
+**বাংলা ব্যাখ্যা:**
+
+1. `while (true)` → Producer বারবার কাজ করবে।
+2. `produce_item()` → নতুন Item তৈরি করবে।
+3. `wait(empty)` → Buffer-এ খালি জায়গা না থাকলে অপেক্ষা করবে।
+4. `wait(mutex)` → Buffer ব্যবহারের অনুমতি নেবে।
+5. `add_item_to_buffer()` → Buffer-এ Item যোগ করবে।
+6. `signal(mutex)` → Buffer ব্যবহারের অনুমতি ছেড়ে দেবে।
+7. `signal(full)` → Filled Slot-এর সংখ্যা বাড়াবে।
+
+## 5. Consumer Process
+
+```c
+while (true) {
+    wait(full);
+    wait(mutex);
+
+    remove_item_from_buffer();
+
+    signal(mutex);
+    signal(empty);
+
+    consume_item();
+}
+```
+
+**বাংলা ব্যাখ্যা:**
+
+1. `while (true)` → Consumer বারবার কাজ করবে।
+2. `wait(full)` → Buffer খালি থাকলে অপেক্ষা করবে।
+3. `wait(mutex)` → Buffer ব্যবহারের অনুমতি নেবে।
+4. `remove_item_from_buffer()` → Buffer থেকে Item সরিয়ে নেবে।
+5. `signal(mutex)` → Buffer ব্যবহারের অনুমতি ছেড়ে দেবে।
+6. `signal(empty)` → Empty Slot-এর সংখ্যা বাড়াবে।
+7. `consume_item()` → Item ব্যবহার করবে।
+
+## 6. Difference Between Producer and Consumer
+
+| Producer | Consumer |
+|---|---|
+| Produces data | Consumes data |
+| Adds items to buffer | Removes items from buffer |
+| Uses `wait(empty)` | Uses `wait(full)` |
+| Uses `signal(full)` | Uses `signal(empty)` |
+| Waits if buffer is full | Waits if buffer is empty |
+
+## 7. Example: Buffer Capacity = 8
+
+Suppose the buffer capacity is 8.
+
+Initial values:
+
+```text
+mutex = 1
+empty = 8
+full  = 0
+```
+
+After Producer adds one item:
+
+```text
+empty = 7
+full  = 1
+```
+
+After Consumer removes one item:
+
+```text
+empty = 8
+full  = 0
+```
+
+**Important Formula:**
+
+\[
+empty + full = N
+\]
+
+For N = 8:
+
+\[
+empty + full = 8
+\]
+
+## 8. Advantages of Using Semaphores
+
+1. Prevents Race Conditions.
+2. Ensures Mutual Exclusion.
+3. Prevents Buffer Overflow.
+4. Prevents Buffer Underflow.
+5. Maintains proper synchronization between processes.
+
+## 9. Exam-Ready Short Answer
+
+**Question: What specific synchronization issue must be solved in the Producer-Consumer problem?**
+
+**Answer:**
+
+The main synchronization issue is to ensure proper coordination between Producer and Consumer using Mutual Exclusion and Process Synchronization.
+
+The system must ensure that:
+
+1. Producer waits when the buffer is full.
+2. Consumer waits when the buffer is empty.
+3. Only one process accesses the shared buffer at a time.
+4. Race Condition, Buffer Overflow, and Buffer Underflow are prevented.
+
+**Solution:** Semaphores (`mutex`, `empty`, and `full`) are used to ensure proper synchronization.
+
+
 
 ### C. Monitor
 
