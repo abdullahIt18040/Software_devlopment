@@ -602,6 +602,7 @@ Producer নতুন Data তৈরি করে Shared Buffer-এ রাখে
 <img width="620" height="426" alt="image" src="https://github.com/user-attachments/assets/80af1b23-7909-467f-b1fd-69a2be93a94f" />
 
 ##  Solution Synchronization Issues Using Semaphores
+<img width="732" height="52" alt="image" src="https://github.com/user-attachments/assets/90db2d20-8298-48fe-98d1-49e6b50f371c" />
 
 Three semaphores are used to solve the Producer-Consumer problem.
 
@@ -744,7 +745,13 @@ The system must ensure that:
 
 **Solution:** Semaphores (`mutex`, `empty`, and `full`) are used to ensure proper synchronization.
 
+<img width="905" height="510" alt="image" src="https://github.com/user-attachments/assets/09a0ac60-126c-4401-916c-d9f7af4c3da2" />
 
+<img width="731" height="327" alt="image" src="https://github.com/user-attachments/assets/da4d8376-ab68-491c-b25a-c6903d4cb60c" />
+What is the main Philosopher problem?
+## Explain in class 30 BANK IT Last e
+এই সমস্যার প্রধান সমস্যা হলো Deadlock এবং Starvation।
+<img width="638" height="476" alt="image" src="https://github.com/user-attachments/assets/b7b1b215-8627-4887-9297-bfcea55386e8" />
 
 ### C. Monitor
 
