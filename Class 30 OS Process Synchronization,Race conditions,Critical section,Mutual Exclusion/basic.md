@@ -582,6 +582,7 @@ P2 wakes up.
   <img width="621" height="312" alt="image" src="https://github.com/user-attachments/assets/26ed7fe6-56e8-4ab2-892a-a62cfe7cddfc" />
 
   <img width="542" height="420" alt="image" src="https://github.com/user-attachments/assets/2ca751f9-cfaf-47b2-8687-e8ccab21f4b2" />
+<img width="812" height="128" alt="image" src="https://github.com/user-attachments/assets/e4ab7f67-6287-4ba4-a962-a539ac475816" />
 
 ### C. Monitor
 
