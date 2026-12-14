@@ -43,3 +43,6 @@
 7. Disk Space Management – Managing available storage space.
 
 ---
+<img width="982" height="379" alt="image" src="https://github.com/user-attachments/assets/993d285f-3f6d-4576-bcec-6042dacc6249" />
+<img width="551" height="313" alt="image" src="https://github.com/user-attachments/assets/c4042f76-c3b7-4557-8f86-8d0bd7b01a72" />
+
