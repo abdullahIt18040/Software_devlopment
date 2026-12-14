@@ -45,4 +45,15 @@
 ---
 <img width="982" height="379" alt="image" src="https://github.com/user-attachments/assets/993d285f-3f6d-4576-bcec-6042dacc6249" />
 <img width="551" height="313" alt="image" src="https://github.com/user-attachments/assets/c4042f76-c3b7-4557-8f86-8d0bd7b01a72" />
+<img width="832" height="571" alt="image" src="https://github.com/user-attachments/assets/6a543183-7e92-4b1a-91de-c1a53ff50ac2" />
+
+
+## Example:
+```
+- Reading a text file line by line.
+- Playing an audio or video file sequentially.
+- Magnetic Tape.
+```
+<img width="1025" height="607" alt="image" src="https://github.com/user-attachments/assets/9d8ffde5-c821-4185-8889-511bfe9f9a7c" />
+<img width="847" height="589" alt="image" src="https://github.com/user-attachments/assets/ed4d592b-7d8f-4264-b4c2-44cf84c7cf67" />
 
