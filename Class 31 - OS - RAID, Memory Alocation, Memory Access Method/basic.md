@@ -564,105 +564,12 @@ Selects the first suitable block starting from the previous allocation position.
 **Note:** The result depends on the previous search position.
 
 <img width="849" height="229" alt="image" src="https://github.com/user-attachments/assets/1a48bee6-d35e-4811-9f35-e6aa4a9bfe77" />
+<img width="892" height="394" alt="image" src="https://github.com/user-attachments/assets/151aa8a7-365d-46cf-b692-41cf2c1575a9" />
+<img width="743" height="197" alt="image" src="https://github.com/user-attachments/assets/cc8d7525-d187-4841-bfaa-cbfee4ad4150" />
+<img width="877" height="396" alt="image" src="https://github.com/user-attachments/assets/a1c1c9fb-79a9-4259-a9be-128eaa01498f" />
 
-### Final Comparison
+<img width="512" height="287" alt="image" src="https://github.com/user-attachments/assets/ae992287-5385-4936-8a05-7c7d46db0a7e" />
 
-| Algorithm | Selected Block | Remaining Space |
-|---|---:|---:|
-| First Fit | 500 KB | 288 KB |
-| Best Fit | 300 KB | 88 KB |
-| Worst Fit | 600 KB | 388 KB |
-
----
-
-## 6. Contiguous vs Non-Contiguous Allocation
-
-| Feature | Contiguous | Non-Contiguous |
-|---|---|---|
-| Memory Location | Continuous | Different locations |
-| Process Division | Single continuous block | Divided into parts |
-| Examples | Fixed / Variable Partitioning | Paging / Segmentation |
-| Fragmentation | Internal / External | Depends on technique |
-| Memory Utilization | May be less efficient | Generally more flexible |
-
----
-
-## 7. Paging vs Segmentation
-
-| Feature | Paging | Segmentation |
-|---|---|---|
-| Division | Fixed-size pages | Variable-size segments |
-| Memory Unit | Page and Frame | Segment |
-| Size | Fixed | Variable |
-| Fragmentation | Internal | External |
-| Purpose | Physical memory management | Logical program organization |
-| Programmer View | Usually transparent | Logical segments |
-
----
-
-### Allocation Algorithms
-
-```text
-First Fit  = First suitable block
-Best Fit   = Smallest suitable block
-Worst Fit  = Largest available block
-Next Fit   = Search from previous position
-```
-**1. FCFS (First Come First Serve)**
-- Requests are served in arrival order.
-- Simple but may cause high seek time.
-
-**2. SSTF (Shortest Seek Time First)**
-- Selects the request closest to the current head position.
-- Reduces average seek time.
-- May cause starvation.
-
-**3. SCAN (Elevator Algorithm)**
-- Disk head moves in one direction, serving requests.
-- Then reverses direction.
-
-**4. C-SCAN (Circular SCAN)**
-- Services requests in one direction only.
-- After reaching the end, returns to the beginning.
-
-**5. LOOK**
-- Similar to SCAN.
-- Reverses direction at the last pending request instead of going to the physical disk end.
-
-**6. C-LOOK**
-- Similar to C-SCAN.
-- Jumps from the last pending request to the first pending request.
-
----
-
-## 5. Important Storage Concepts
-
-| Concept | Definition |
-|---|---|
-| Fragmentation | Data or free space becomes divided into scattered parts. |
-| Defragmentation | Rearranging fragmented data on a disk. |
-| Sector | Smallest physical addressable unit on a traditional HDD. |
-| Block | Unit of data allocation by a file system. |
-| Cluster | Group of sectors used as an allocation unit. |
-| RAID | Redundant Array of Independent Disks. |
-| Partition | Logical division of a physical storage device. |
-| Mounting | Making a file system accessible to the OS. |
-| Journaling | Recording file system changes in a journal before applying them. |
-| Swap Space | Disk space used as an extension of RAM. |
-
-### Types of Fragmentation
-
-**1. Internal Fragmentation**
-- Wasted space inside an allocated memory or storage block.
-
-**2. External Fragmentation**
-- Free space exists in small scattered areas.
-
-**Remember:**
-- Contiguous allocation → External fragmentation.
-- Fixed-size allocation → May cause internal fragmentation.
-
----
 
 ## 6. RAID Levels
 
