@@ -357,8 +357,257 @@ Internal Fragmentation = 12 - 10
 | LOOK | SCAN without going to the disk end unnecessarily |
 | C-LOOK | Circular LOOK |
 
-### Explanation
+# Memory Allocation Methods in Operating System (OS)
 
+## 1. What is Memory Allocation?
+
+**Definition:** Memory Allocation is the process of assigning available main memory (RAM) to processes so that they can execute.
+
+**বাংলা:** Operating System যখন কোনো Process চালানোর জন্য RAM-এর জায়গা বরাদ্দ করে, সেই প্রক্রিয়াকে Memory Allocation বলে।
+
+### Types of Memory Allocation
+
+There are two major types:
+
+1. Contiguous Memory Allocation
+2. Non-Contiguous Memory Allocation
+
+---
+
+## 2. Contiguous Memory Allocation
+
+**Definition:** In Contiguous Memory Allocation, each process is allocated a single continuous block of memory.
+
+**বাংলা:** একটি Process-কে RAM-এর পাশাপাশি থাকা একটি নির্দিষ্ট Memory Block বরাদ্দ করা হয়।
+
+### Types of Contiguous Allocation
+
+#### A. Fixed Partitioning
+
+- Memory is divided into fixed-size partitions.
+- Each partition can hold one process.
+- May cause Internal Fragmentation.
+- Number of processes is limited by the number of partitions.
+
+**বাংলা:** RAM-কে আগে থেকেই নির্দিষ্ট আকারের কয়েকটি Partition-এ ভাগ করা হয়।
+
+#### B. Variable (Dynamic) Partitioning
+
+- Partitions are created according to process requirements.
+- Reduces Internal Fragmentation.
+- May cause External Fragmentation.
+
+**বাংলা:** Process-এর প্রয়োজন অনুযায়ী Memory Partition তৈরি করা হয়।
+
+---
+
+## 3. Non-Contiguous Memory Allocation
+
+**Definition:** In Non-Contiguous Memory Allocation, a process is divided into smaller parts, and these parts are stored in different locations of physical memory.
+
+**বাংলা:** একটি Process-কে ছোট ছোট অংশে ভাগ করে RAM-এর বিভিন্ন জায়গায় সংরক্ষণ করা হয়।
+
+### Types of Non-Contiguous Allocation
+
+#### A. Paging
+
+**Definition:** Paging is a memory management technique that divides logical memory into fixed-size pages and physical memory into fixed-size frames.
+
+**বাংলা:** Process-এর Logical Memory-কে Page এবং Physical Memory-কে Frame-এ ভাগ করা হয়।
+
+**Important Points:**
+- Pages and frames have the same size.
+- Pages can be stored in different frames.
+- Eliminates External Fragmentation.
+- May cause Internal Fragmentation.
+
+#### B. Segmentation
+
+**Definition:** Segmentation is a memory management technique that divides a process into variable-sized logical segments.
+
+**বাংলা:** Process-কে তার কাজ অনুযায়ী বিভিন্ন Logical Segment-এ ভাগ করা হয়।
+
+**Examples:**
+- Code Segment
+- Data Segment
+- Stack Segment
+
+**Important Points:**
+- Segments have variable sizes.
+- Reflects the logical structure of a program.
+- May cause External Fragmentation.
+
+---
+
+## 4. Memory Allocation Algorithms
+
+Memory Allocation Algorithms are used to select an appropriate free memory block for a process.
+
+There are four major algorithms:
+
+### A. First Fit
+
+**Definition:** First Fit allocates the first available memory block that is large enough for the process.
+
+**বাংলা:** শুরু থেকে খুঁজে প্রথম যে Memory Block যথেষ্ট বড় পাওয়া যায়, সেটি বরাদ্দ করা হয়।
+
+**Advantages:**
+- Simple and fast.
+- Requires less searching in many cases.
+
+**Disadvantages:**
+- Can cause External Fragmentation.
+- Small free blocks may accumulate near the beginning.
+
+### B. Best Fit
+
+**Definition:** Best Fit allocates the smallest available memory block that is large enough for the process.
+
+**বাংলা:** Process-এর জন্য যথেষ্ট বড় Block-গুলোর মধ্যে সবচেয়ে ছোট Block নির্বাচন করা হয়।
+
+**Advantages:**
+- Minimizes leftover space for an individual allocation.
+
+**Disadvantages:**
+- May create many small unusable free blocks.
+- Can require searching many blocks.
+
+### C. Worst Fit
+
+**Definition:** Worst Fit allocates the largest available memory block to the process.
+
+**বাংলা:** সবচেয়ে বড় Available Memory Block-টি Process-কে বরাদ্দ করা হয়।
+
+**Advantages:**
+- Leaves a relatively large remaining block.
+
+**Disadvantages:**
+- May waste large memory blocks.
+- Can lead to external fragmentation.
+
+### D. Next Fit
+
+**Definition:** Next Fit is similar to First Fit, but searching starts from the location of the previous allocation.
+
+**বাংলা:** First Fit-এর মতো, তবে আগের Allocation যেখানে শেষ হয়েছিল, সেখান থেকে খোঁজা শুরু হয়।
+
+**Advantages:**
+- Does not always restart searching from the beginning.
+- Can reduce repeated searching near the beginning.
+
+**Disadvantages:**
+- Can cause External Fragmentation.
+- May skip suitable blocks before the current search position.
+
+### Comparison of Allocation Algorithms
+
+| Algorithm | Selection Method |
+|---|---|
+| First Fit | First sufficient block |
+| Best Fit | Smallest sufficient block |
+| Worst Fit | Largest available block |
+| Next Fit | First sufficient block from previous search position |
+
+---
+
+## 5. Numerical Example of Memory Allocation
+
+Suppose available memory blocks are:
+
+```text
+100 KB, 500 KB, 200 KB, 300 KB, 600 KB
+```
+
+A process requests:
+
+```text
+Process Size = 212 KB
+```
+
+### First Fit
+
+Selects the first block that is large enough.
+
+```text
+100 KB → Not suitable
+500 KB → Selected
+
+Remaining = 500 - 212 = 288 KB
+```
+
+### Best Fit
+
+Selects the smallest block that is large enough.
+
+```text
+Suitable blocks = 500 KB, 300 KB, 600 KB
+
+Selected = 300 KB
+
+Remaining = 300 - 212 = 88 KB
+```
+
+### Worst Fit
+
+Selects the largest available block.
+
+```text
+Largest block = 600 KB
+
+Remaining = 600 - 212 = 388 KB
+```
+
+### Next Fit
+
+Selects the first suitable block starting from the previous allocation position.
+
+**Note:** The result depends on the previous search position.
+
+<img width="849" height="229" alt="image" src="https://github.com/user-attachments/assets/1a48bee6-d35e-4811-9f35-e6aa4a9bfe77" />
+
+### Final Comparison
+
+| Algorithm | Selected Block | Remaining Space |
+|---|---:|---:|
+| First Fit | 500 KB | 288 KB |
+| Best Fit | 300 KB | 88 KB |
+| Worst Fit | 600 KB | 388 KB |
+
+---
+
+## 6. Contiguous vs Non-Contiguous Allocation
+
+| Feature | Contiguous | Non-Contiguous |
+|---|---|---|
+| Memory Location | Continuous | Different locations |
+| Process Division | Single continuous block | Divided into parts |
+| Examples | Fixed / Variable Partitioning | Paging / Segmentation |
+| Fragmentation | Internal / External | Depends on technique |
+| Memory Utilization | May be less efficient | Generally more flexible |
+
+---
+
+## 7. Paging vs Segmentation
+
+| Feature | Paging | Segmentation |
+|---|---|---|
+| Division | Fixed-size pages | Variable-size segments |
+| Memory Unit | Page and Frame | Segment |
+| Size | Fixed | Variable |
+| Fragmentation | Internal | External |
+| Purpose | Physical memory management | Logical program organization |
+| Programmer View | Usually transparent | Logical segments |
+
+---
+
+### Allocation Algorithms
+
+```text
+First Fit  = First suitable block
+Best Fit   = Smallest suitable block
+Worst Fit  = Largest available block
+Next Fit   = Search from previous position
+```
 **1. FCFS (First Come First Serve)**
 - Requests are served in arrival order.
 - Simple but may cause high seek time.
