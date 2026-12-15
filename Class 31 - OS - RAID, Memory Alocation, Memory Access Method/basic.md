@@ -633,4 +633,324 @@ The operating system manages free and allocated disk blocks.
 
 ---
 
+<img width="1048" height="372" alt="image" src="https://github.com/user-attachments/assets/74ce5e71-ad64-4835-a67a-0457706aed36" />
 
+# RAID (Redundant Array of Independent Disks)
+
+## 1. What is RAID?
+
+**RAID (Redundant Array of Independent Disks)** is a storage technology that combines multiple physical hard disks or SSDs into one logical storage unit to improve performance, reliability, data availability, or a combination of these.
+
+**বাংলা:** RAID হলো এমন একটি প্রযুক্তি, যেখানে একাধিক Hard Disk বা SSD একসাথে ব্যবহার করে ডেটা সংরক্ষণ করা হয়। এর মাধ্যমে Storage Performance, Reliability এবং Availability বাড়ানো যায়।
+
+### Why do we use RAID?
+
+1. **Performance:** Faster data read/write operations.
+2. **Redundancy:** Stores additional data for recovery.
+3. **Fault Tolerance:** Allows the system to continue working after certain disk failures.
+4. **Availability:** Helps maintain access to stored data.
+
+---
+# Types of RAID
+
+RAID implementation is mainly classified into two types:
+
+## 1. Hardware RAID
+- Uses a dedicated RAID controller or RAID card.
+- RAID operations are managed by the hardware controller.
+- Usually has higher hardware costs.
+- Generally reduces RAID processing workload on the host CPU.
+- Examples: Dell PERC, HPE Smart Array.
+
+## 2. Software RAID
+- Managed by the Operating System without a dedicated RAID controller.
+- Uses the host CPU and system resources.
+- Less expensive and flexible.
+- Examples: Linux `mdadm`, Windows Storage Spaces.
+
+## Hardware RAID vs Software RAID
+
+| Feature | Hardware RAID | Software RAID |
+|---|---|---|
+| Management | RAID Controller | Operating System |
+| Dedicated Controller | Required | Not required |
+| Cost | Higher | Lower |
+| CPU Usage | Usually lower host CPU usage | Uses host CPU |
+| Example | Dell PERC | Linux mdadm |
+
+
+## 2. RAID Levels
+
+### 2.1 RAID 0 – Striping
+
+- Data is divided into blocks and distributed across multiple disks.
+- Provides high read/write performance.
+- No redundancy or fault tolerance.
+- If one disk fails, the entire array's data may become unavailable.
+
+**বাংলা:** ডেটাকে কয়েকটি ভাগে ভাগ করে একাধিক Disk-এ সংরক্ষণ করা হয়।
+
+**Key Point:** RAID 0 = Striping = Performance, No Fault Tolerance.
+
+Example:
+
+```text
+Disk 1       Disk 2
+-------      -------
+Block A1     Block A2
+Block B1     Block B2
+Block C1     Block C2
+```
+
+### 2.2 RAID 1 – Mirroring
+
+- Stores identical copies of data on two or more disks.
+- Provides data redundancy.
+- Can tolerate one disk failure in a two-disk mirror.
+- Usable capacity of a two-disk mirror is 50% of total capacity.
+
+**বাংলা:** একই ডেটার হুবহু কপি একাধিক Disk-এ সংরক্ষণ করা হয়।
+
+**Key Point:** RAID 1 = Mirroring = Data Redundancy.
+
+Example:
+
+```text
+Disk 1       Disk 2
+-------      -------
+Block A      Block A
+Block B      Block B
+Block C      Block C
+```
+
+### 2.3 RAID 5 – Striping with Distributed Parity
+
+- Requires at least 3 disks.
+- Uses distributed parity.
+- Can tolerate one disk failure.
+- Provides a balance between performance, storage efficiency, and reliability.
+
+**বাংলা:** RAID 5-এ একাধিক Disk-এ Data Striping করা হয় এবং Parity Information বিভিন্ন Disk-এ ভাগ করে রাখা হয়।
+
+**Key Point:** RAID 5 = Distributed Parity = One Disk Failure Tolerance.
+
+### 2.4 RAID 6 – Striping with Double Parity
+
+- Requires at least 4 disks.
+- Uses double distributed parity.
+- Can tolerate two disk failures simultaneously.
+- Offers more fault tolerance than RAID 5.
+
+**বাংলা:** RAID 6-এ Double Parity ব্যবহার করা হয়, তাই একই সময়ে দুটি Disk নষ্ট হলেও ডেটা পুনরুদ্ধার করা সম্ভব।
+
+**Key Point:** RAID 6 = Double Parity = Two Disk Failure Tolerance.
+
+### 2.5 RAID 10 (RAID 1+0) – Mirroring + Striping
+
+- Requires at least 4 disks.
+- Combines RAID 1 (Mirroring) and RAID 0 (Striping).
+- Provides high performance and redundancy.
+- Usable capacity is approximately 50% of total disk capacity.
+- Can tolerate multiple disk failures if they do not affect both disks in the same mirror pair.
+
+**বাংলা:** RAID 10 হলো RAID 1 এবং RAID 0-এর সমন্বয়। এতে Mirroring এবং Striping উভয় সুবিধা পাওয়া যায়।
+
+**Key Point:** RAID 10 = Mirroring + Striping = Performance + Redundancy.
+
+---
+
+## 3. RAID Comparison Table
+
+| RAID Level | Minimum Disks | Technique | Disk Failure Tolerance |
+|---|---:|---|---:|
+| RAID 0 | 2 | Striping | 0 |
+| RAID 1 | 2 | Mirroring | 1 (two-disk mirror) |
+| RAID 5 | 3 | Distributed Parity | 1 |
+| RAID 6 | 4 | Double Parity | 2 |
+| RAID 10 | 4 | Mirroring + Striping | Depends on failed disks |
+
+---
+
+## 4. RAID Storage Capacity Calculation
+
+Assume each disk has 1 TB capacity.
+
+| RAID Level | Number of Disks | Usable Capacity |
+|---|---:|---:|
+| RAID 0 | 2 | 2 TB |
+| RAID 1 | 2 | 1 TB |
+| RAID 5 | 3 | 2 TB |
+| RAID 6 | 4 | 2 TB |
+| RAID 10 | 4 | 2 TB |
+
+**Important Formulas:**
+
+- RAID 0: `N × S`
+- RAID 1 (two disks): `S`
+- RAID 5: `(N - 1) × S`
+- RAID 6: `(N - 2) × S`
+- RAID 10: `(N / 2) × S` (with an even number of equal-sized disks)
+
+Where:
+- `N` = Number of disks
+- `S` = Capacity of the smallest disk
+
+---
+
+## 5. Important RAID Terminology
+
+### Striping
+Dividing data into blocks and distributing them across multiple disks.
+
+**বাংলা:** ডেটাকে কয়েকটি ভাগে ভাগ করে বিভিন্ন Disk-এ রাখা।
+
+### Mirroring
+Keeping identical copies of data on multiple disks.
+
+**বাংলা:** একই ডেটার একাধিক কপি রাখা।
+
+### Parity
+Additional calculated information used to reconstruct lost data after a disk failure.
+
+**বাংলা:** Disk নষ্ট হলে হারানো ডেটা পুনরুদ্ধারের জন্য ব্যবহৃত অতিরিক্ত গণনাকৃত তথ্য।
+
+### Redundancy
+Keeping additional copies or information to protect against data loss.
+
+**বাংলা:** ডেটা সুরক্ষার জন্য অতিরিক্ত কপি বা তথ্য রাখা।
+
+### Fault Tolerance
+The ability of a system to continue operating despite the failure of one or more components.
+
+**বাংলা:** কোনো Component নষ্ট হলেও System চালু রাখার সক্ষমতা।
+
+---
+
+## 6. Important Differences
+
+### RAID 0 vs RAID 1
+
+| RAID 0 | RAID 1 |
+|---|---|
+| Uses Striping | Uses Mirroring |
+| High performance | Data redundancy |
+| No fault tolerance | Can tolerate one disk failure in a two-disk mirror |
+| Uses full combined capacity | Uses approximately 50% capacity |
+
+### RAID 5 vs RAID 6
+
+| RAID 5 | RAID 6 |
+|---|---|
+| Minimum 3 disks | Minimum 4 disks |
+| Single parity | Double parity |
+| Tolerates 1 disk failure | Tolerates 2 disk failures |
+| More usable capacity | Less usable capacity |
+
+### RAID 10 vs RAID 5
+
+| RAID 10 | RAID 5 |
+|---|---|
+| Mirroring + Striping | Striping + Parity |
+| Minimum 4 disks | Minimum 3 disks |
+| Approximately 50% capacity | Approximately (N-1) × S |
+| Good write performance | Parity calculation adds write overhead |
+
+---
+
+## 7. Important IT Job Exam Questions (MCQ)
+
+**Q1. Which RAID level provides high performance but no fault tolerance?**
+
+- A. RAID 0
+- B. RAID 1
+- C. RAID 5
+- D. RAID 6
+
+**Answer: A. RAID 0**
+
+Explanation: RAID 0 uses Striping without redundancy.
+
+**Q2. Which RAID level uses Mirroring?**
+
+- A. RAID 0
+- B. RAID 1
+- C. RAID 5
+- D. RAID 6
+
+**Answer: B. RAID 1**
+
+**Q3. What is the minimum number of disks required for RAID 5?**
+
+- A. 2
+- B. 3
+- C. 4
+- D. 5
+
+**Answer: B. 3**
+
+**Q4. Which RAID level can tolerate two disk failures simultaneously?**
+
+- A. RAID 0
+- B. RAID 1
+- C. RAID 5
+- D. RAID 6
+
+**Answer: D. RAID 6**
+
+**Q5. Which RAID level combines Mirroring and Striping?**
+
+- A. RAID 0
+- B. RAID 1
+- C. RAID 5
+- D. RAID 10
+
+**Answer: D. RAID 10**
+
+**Q6. Which RAID level uses Distributed Parity?**
+
+- A. RAID 0
+- B. RAID 1
+- C. RAID 5
+- D. RAID 10
+
+**Answer: C. RAID 5**
+
+**Q7. What is the usable capacity of RAID 5 with four 1 TB disks?**
+
+- A. 1 TB
+- B. 2 TB
+- C. 3 TB
+- D. 4 TB
+
+**Answer: C. 3 TB**
+
+Explanation: `(N - 1) × S = (4 - 1) × 1 = 3 TB`.
+
+**Q8. Which RAID level provides double parity?**
+
+- A. RAID 0
+- B. RAID 1
+- C. RAID 5
+- D. RAID 6
+
+**Answer: D. RAID 6**
+
+---
+
+## 8. Quick Revision for IT Job Exams
+
+| RAID | Remember |
+|---|---|
+| RAID 0 | Striping – Performance |
+| RAID 1 | Mirroring – Redundancy |
+| RAID 5 | Distributed Single Parity – 1 Disk Failure |
+| RAID 6 | Double Parity – 2 Disk Failures |
+| RAID 10 | Mirroring + Striping |
+
+### Important Note
+
+**RAID is NOT a replacement for Backup.**
+
+RAID protects against certain disk failures, but it does not protect against accidental deletion, ransomware, or disasters.
+
+**Exam Answer:** RAID improves storage performance and/or reliability by combining multiple physical disks into one logical storage unit.
