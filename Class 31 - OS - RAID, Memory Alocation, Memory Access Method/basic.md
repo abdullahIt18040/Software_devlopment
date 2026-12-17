@@ -701,6 +701,7 @@ Block A1     Block A2
 Block B1     Block B2
 Block C1     Block C2
 ```
+<img width="937" height="667" alt="image" src="https://github.com/user-attachments/assets/6ea79d6d-051c-4e37-b319-dd521e2fef86" />
 
 ### 2.2 RAID 1 – Mirroring
 
