@@ -732,6 +732,7 @@ Block C      Block C
 - Provides a balance between performance, storage efficiency, and reliability.
 
 **বাংলা:** RAID 5-এ একাধিক Disk-এ Data Striping করা হয় এবং Parity Information বিভিন্ন Disk-এ ভাগ করে রাখা হয়।
+<img width="656" height="748" alt="image" src="https://github.com/user-attachments/assets/1928e671-b713-493d-b0ae-3eeaff4a2173" />
 
 **Key Point:** RAID 5 = Distributed Parity = One Disk Failure Tolerance.
 
