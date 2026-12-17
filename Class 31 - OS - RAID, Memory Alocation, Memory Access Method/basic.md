@@ -766,6 +766,7 @@ Block C      Block C
 
 ---
 <img width="1179" height="384" alt="image" src="https://github.com/user-attachments/assets/8d65b790-2150-41a3-873f-224441f51eaa" />
+<img width="1266" height="667" alt="image" src="https://github.com/user-attachments/assets/37c34702-2ba9-4691-8d1f-10ae14808564" />
 
 ## 3. RAID Comparison Table
 
