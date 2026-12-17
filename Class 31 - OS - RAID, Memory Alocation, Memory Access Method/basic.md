@@ -711,6 +711,7 @@ Block C1     Block C2
 - Usable capacity of a two-disk mirror is 50% of total capacity.
 
 **বাংলা:** একই ডেটার হুবহু কপি একাধিক Disk-এ সংরক্ষণ করা হয়।
+<img width="960" height="598" alt="image" src="https://github.com/user-attachments/assets/bfde040a-1ecb-443d-a0a7-a9942956eb60" />
 
 **Key Point:** RAID 1 = Mirroring = Data Redundancy.
 
@@ -733,6 +734,8 @@ Block C      Block C
 
 **বাংলা:** RAID 5-এ একাধিক Disk-এ Data Striping করা হয় এবং Parity Information বিভিন্ন Disk-এ ভাগ করে রাখা হয়।
 <img width="656" height="748" alt="image" src="https://github.com/user-attachments/assets/1928e671-b713-493d-b0ae-3eeaff4a2173" />
+<img width="970" height="535" alt="image" src="https://github.com/user-attachments/assets/cc116f0e-0ea0-4289-8bcc-4dc9212b496c" />
+<img width="1249" height="662" alt="image" src="https://github.com/user-attachments/assets/2caffc92-c865-4c11-a002-a63a1b120844" />
 
 **Key Point:** RAID 5 = Distributed Parity = One Disk Failure Tolerance.
 
@@ -744,6 +747,7 @@ Block C      Block C
 - Offers more fault tolerance than RAID 5.
 
 **বাংলা:** RAID 6-এ Double Parity ব্যবহার করা হয়, তাই একই সময়ে দুটি Disk নষ্ট হলেও ডেটা পুনরুদ্ধার করা সম্ভব।
+<img width="1187" height="680" alt="image" src="https://github.com/user-attachments/assets/3d68e7b9-7446-4e80-af30-e63947629641" />
 
 **Key Point:** RAID 6 = Double Parity = Two Disk Failure Tolerance.
 
@@ -756,10 +760,12 @@ Block C      Block C
 - Can tolerate multiple disk failures if they do not affect both disks in the same mirror pair.
 
 **বাংলা:** RAID 10 হলো RAID 1 এবং RAID 0-এর সমন্বয়। এতে Mirroring এবং Striping উভয় সুবিধা পাওয়া যায়।
+<img width="1048" height="685" alt="image" src="https://github.com/user-attachments/assets/d8714d6e-7d30-428b-a4e6-f9edd8ceb138" />
 
 **Key Point:** RAID 10 = Mirroring + Striping = Performance + Redundancy.
 
 ---
+<img width="1179" height="384" alt="image" src="https://github.com/user-attachments/assets/8d65b790-2150-41a3-873f-224441f51eaa" />
 
 ## 3. RAID Comparison Table
 
