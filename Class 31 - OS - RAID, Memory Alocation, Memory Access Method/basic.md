@@ -767,6 +767,11 @@ Block C      Block C
 ---
 <img width="1179" height="384" alt="image" src="https://github.com/user-attachments/assets/8d65b790-2150-41a3-873f-224441f51eaa" />
 <img width="1266" height="667" alt="image" src="https://github.com/user-attachments/assets/37c34702-2ba9-4691-8d1f-10ae14808564" />
+<img width="1220" height="584" alt="image" src="https://github.com/user-attachments/assets/f697f2d5-52dd-4776-b426-77695011c26e" />
+<img width="1139" height="560" alt="image" src="https://github.com/user-attachments/assets/5932220e-eed7-4b5b-98a6-75ddce66bb86" />
+<img width="1197" height="600" alt="image" src="https://github.com/user-attachments/assets/9f9ba98b-5eb6-482d-b4f6-96a704ad37bf" />
+<img width="1187" height="592" alt="image" src="https://github.com/user-attachments/assets/58346e37-ddd2-4061-9b9e-006e3e4ca2c2" />
+<img width="1238" height="522" alt="image" src="https://github.com/user-attachments/assets/f8f123dd-ad7c-42e6-947c-3939ca15a2fa" />
 
 ## 3. RAID Comparison Table
 
