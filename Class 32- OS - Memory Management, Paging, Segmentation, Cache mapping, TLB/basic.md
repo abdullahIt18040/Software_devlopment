@@ -1,1 +1,24 @@
-# mamory management 
+<img width="905" height="453" alt="image" src="https://github.com/user-attachments/assets/3f484feb-648a-4e74-a36e-001417f628b1" />
+<img width="925" height="451" alt="image" src="https://github.com/user-attachments/assets/5a44cbec-0e47-4ba2-baaa-a4f001db4f9d" />
+<img width="740" height="665" alt="image" src="https://github.com/user-attachments/assets/95b15d8f-01dc-4e84-8e88-33b1b61123b9" />
+# Variable Partitioning (Dynamic Partitioning) in Operating System
+
+## 1. Definition
+
+Variable Partitioning is a memory management technique in which main memory (RAM) is divided into multiple  partitions according to the memory requirements of processes.
+
+**বাংলা:** Process-এর প্রয়োজন অনুযায়ী RAM-এ বিভিন্ন সাইজের Partition তৈরি করা হয়। আগে থেকে Partition-এর Size নির্দিষ্ট থাকে না।
+
+<img width="644" height="523" alt="image" src="https://github.com/user-attachments/assets/47b5f22f-dd6b-48f3-a4d3-982068940db6" />
+
+## 2. Working Process
+
+1. A process requests memory.
+2. The OS searches for a suitable free memory block.
+3. The OS allocates the required memory.
+4. When the process finishes, its memory is released.
+5. The released memory becomes available for other processes.
+
+
+
+
