@@ -177,6 +177,7 @@ physical address is 4000kb it means RAM address or size is 4000kb.
 
 ```
 <img width="583" height="191" alt="image" src="https://github.com/user-attachments/assets/59ea83da-d9df-4ebe-92be-97cd70cc906b" />
+<img width="942" height="509" alt="image" src="https://github.com/user-attachments/assets/0354a426-04d1-415c-9134-aaad4c1700a7" />
 
 ## 10. Important IT Job Exam Questions
 
