@@ -33,3 +33,8 @@ Variable Partitioning is a memory management technique in which main memory (RAM
 
 <img width="697" height="662" alt="image" src="https://github.com/user-attachments/assets/e72dd8a7-5b72-4374-84be-50de1ef3fac8" />
 <img width="727" height="730" alt="image" src="https://github.com/user-attachments/assets/4f049e35-883b-4c3c-9903-3d3e72b45d89" />
+<img width="670" height="365" alt="image" src="https://github.com/user-attachments/assets/0056e7c6-c27c-4017-b4e9-2c7e51c7cc77" />
+<img width="725" height="490" alt="image" src="https://github.com/user-attachments/assets/56bdc82f-3cea-4f99-8acc-a6474fb888d9" />
+<img width="663" height="660" alt="image" src="https://github.com/user-attachments/assets/457b36b6-33f1-4cf4-ba83-5dc3a88b11af" />
+<img width="930" height="481" alt="image" src="https://github.com/user-attachments/assets/0fc0c43e-dde5-4e7d-a6b7-8c383c351d5e" />
+
