@@ -38,3 +38,166 @@ Variable Partitioning is a memory management technique in which main memory (RAM
 <img width="663" height="660" alt="image" src="https://github.com/user-attachments/assets/457b36b6-33f1-4cf4-ba83-5dc3a88b11af" />
 <img width="930" height="481" alt="image" src="https://github.com/user-attachments/assets/0fc0c43e-dde5-4e7d-a6b7-8c383c351d5e" />
 
+<img width="931" height="493" alt="image" src="https://github.com/user-attachments/assets/a1210d63-1a58-4e56-8a5c-50aa3e2c947d" />
+# Paging in Operating System (OS)
+
+## 1. Definition
+
+Paging is a **non-contiguous memory management technique** in which a process is divided into fixed-size blocks called **Pages**, and physical memory (RAM) is divided into equal-size blocks called **Frames**.
+
+### বাংলা:
+Paging হলো এমন একটি Memory Management Technique, যেখানে একটি Process-কে সমান আকারের ছোট ছোট অংশে ভাগ করা হয়, যেগুলোকে Page বলে। অন্যদিকে, RAM-কে একই আকারের অংশে ভাগ করা হয়, যেগুলোকে Frame বলে।
+
+## 2. Important Terminology
+
+| Term | Definition |
+|---|---|
+| Page | Fixed-size block of Virtual Memory |
+| Frame | Fixed-size block of Physical Memory (RAM) |
+| Page Table | Maps Pages to Frames |
+| Page Number | Identifies a Page |
+| Frame Number | Identifies a Frame |
+| Page Offset | Specifies the location within a Page |
+
+**Important:** Page Size = Frame Size.
+
+## 3. How Paging Works
+
+1. A process is divided into fixed-size Pages.
+2. Physical memory (RAM) is divided into equal-size Frames.
+3. Pages are loaded into available Frames.
+4. Pages can be stored in non-contiguous locations in RAM.
+5. The Operating System maintains a Page Table.
+6. The Page Table maps Page Numbers to Frame Numbers.
+
+### Example
+
+Suppose:
+- Process Size = 16 KB
+- Page Size = 4 KB
+- Frame Size = 4 KB
+
+Number of Pages:
+
+Number of Pages = Process Size / Page Size
+
+= 16 / 4 = 4 Pages
+
+### Page Table Example
+
+| Page Number | Frame Number |
+|---|---|
+| 0 | 2 |
+| 1 | 6 |
+| 2 | 0 |
+| 3 | 4 |
+
+Here, Pages are stored in different physical Frames.
+
+## 4. Logical Address and Physical Address
+
+A Logical Address consists of two parts:
+
+1. Page Number (p)
+2. Page Offset (d)
+
+**Logical Address = Page Number + Page Offset**
+
+The Page Table maps the Page Number to a Frame Number.
+
+**Physical Address = Frame Number + Page Offset**
+
+## 5. Fragmentation in Paging
+
+Paging eliminates External Fragmentation but may cause Internal Fragmentation.
+
+### Internal Fragmentation
+
+Unused memory inside the allocated Page.
+
+Example:
+- Process Size = 10 KB
+- Page Size = 4 KB
+- Required Pages = 3
+- Allocated Memory = 12 KB
+- Internal Fragmentation = 2 KB
+
+### External Fragmentation
+
+Paging eliminates External Fragmentation because Pages can be allocated to non-contiguous Frames.
+
+## 6. Advantages of Paging
+
+1. Eliminates External Fragmentation.
+2. Supports Non-contiguous Memory Allocation.
+3. Improves Memory Utilization.
+4. Supports Virtual Memory.
+5. No need for a large contiguous free memory block.
+
+## 7. Disadvantages of Paging
+
+1. Internal Fragmentation may occur.
+2. Page Table requires additional memory.
+3. Address translation creates overhead.
+4. Page Faults may reduce system performance.
+
+## 8. Paging vs Segmentation
+
+| Feature | Paging | Segmentation |
+|---|---|---|
+| Division | Fixed-size | Variable-size |
+| Unit | Page | Segment |
+| Physical memory unit | Frame | Segment allocation |
+| Fragmentation | Internal | External |
+| Basis | Memory management | Logical structure |
+
+## 9. Important Formulas
+
+**Number of Pages:**
+
+Ceiling(Process Size / Page Size)
+
+**Allocated Memory:**
+
+Number of Pages × Page Size
+
+**Internal Fragmentation:**
+
+Allocated Memory − Process Size
+
+## 10. Important IT Job Exam Questions
+
+1. Which memory management technique divides a process into fixed-size blocks?
+   - Answer: Paging.
+
+2. What is a fixed-size block of virtual memory called?
+   - Answer: Page.
+
+3. What is a fixed-size block of physical memory called?
+   - Answer: Frame.
+
+4. Which data structure maps pages to frames?
+   - Answer: Page Table.
+
+5. Does Paging cause External Fragmentation?
+   - Answer: No.
+
+6. Which fragmentation may occur in Paging?
+   - Answer: Internal Fragmentation.
+
+7. Are Page Size and Frame Size equal?
+   - Answer: Yes.
+
+8. Which memory allocation technique supports non-contiguous allocation?
+   - Answer: Paging.
+
+## 11. Key Points to Remember
+
+- Paging = Non-contiguous Memory Allocation.
+- Process → Pages.
+- RAM → Frames.
+- Page Size = Frame Size.
+- Page Table → Maps Pages to Frames.
+- Paging eliminates External Fragmentation.
+- Paging may cause Internal Fragmentation.
+- Paging supports Virtual Memory.
