@@ -164,6 +164,9 @@ Number of Pages × Page Size
 **Internal Fragmentation:**
 
 Allocated Memory − Process Size
+<img width="739" height="767" alt="image" src="https://github.com/user-attachments/assets/6d70f0d9-a3c3-4196-a7dd-81832e8fa525" />
+<img width="677" height="751" alt="image" src="https://github.com/user-attachments/assets/853a1084-792e-4f70-bc8a-48289481c34e" />
+
 
 ## 10. Important IT Job Exam Questions
 
