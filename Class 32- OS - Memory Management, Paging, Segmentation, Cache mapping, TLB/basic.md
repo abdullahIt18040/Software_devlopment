@@ -1,7 +1,12 @@
 <img width="905" height="453" alt="image" src="https://github.com/user-attachments/assets/3f484feb-648a-4e74-a36e-001417f628b1" />
-## Fixed Partitioning causes Internal Fragmentation.
 
 <img width="925" height="451" alt="image" src="https://github.com/user-attachments/assets/5a44cbec-0e47-4ba2-baaa-a4f001db4f9d" />
+
+```
+dff
+```
+## Fixed Partitioning causes Internal Fragmentation.
+
 <img width="740" height="665" alt="image" src="https://github.com/user-attachments/assets/95b15d8f-01dc-4e84-8e88-33b1b61123b9" />
 # Variable Partitioning (Dynamic Partitioning) in Operating System
 
