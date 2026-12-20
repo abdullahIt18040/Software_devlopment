@@ -215,3 +215,158 @@ physical address is 4000kb it means RAM address or size is 4000kb.
 - Paging eliminates External Fragmentation.
 - Paging may cause Internal Fragmentation.
 - Paging supports Virtual Memory.
+<img width="1098" height="646" alt="image" src="https://github.com/user-attachments/assets/6d02ed22-360b-44a4-804f-1aad9dc8a549" />
+<img width="1361" height="721" alt="image" src="https://github.com/user-attachments/assets/4b39a8b7-e60e-4813-8b89-5bae295f99a1" />
+<img width="924" height="174" alt="image" src="https://github.com/user-attachments/assets/640caf04-3111-4f7b-96f9-e603b8e1b2d7" />
+# Paging in Operating System – Address Space Calculation
+
+## 1. Address Space
+
+Address Space means the total number of memory locations that can be addressed.
+
+**Formula:**
+
+\[
+Address\ Space = 2^n
+\]
+
+Here, `n` = Number of address bits.
+
+### Example 1: Physical Address Space
+
+Given:
+- Physical Address = 12 bits
+
+Calculation:
+
+\[
+2^{12}=4096\ words
+\]
+
+\[
+=4K\ words
+\]
+
+**Answer: Physical Address Space = 4K words**
+
+### Example 2: Logical Address Space
+
+Given:
+- Logical Address = 13 bits
+
+Calculation:
+
+\[
+2^{13}=8192\ words
+\]
+
+\[
+=8K\ words
+\]
+
+**Answer: Logical Address Space = 8K words**
+
+> Note: 1K = 1024 words.
+
+---
+
+## 2. Page Size and Frame Size
+
+Given:
+
+- Page Size = 1K words
+- Frame Size = 1K words
+
+\[
+1K=1024=2^{10}
+\]
+
+Therefore:
+
+- Page Size = 1024 words
+- Frame Size = 1024 words
+- Offset Bits = 10 bits
+
+**Important:** Page Size and Frame Size are always equal in Paging.
+
+---
+
+## 3. Number of Pages
+
+Number of Pages means the total number of pages in Logical Memory.
+
+**Formula:**
+
+<img width="640" height="290" alt="image" src="https://github.com/user-attachments/assets/2d92fd59-6541-43b7-9d94-f5f438035649" />
+
+
+**Answer: Total Pages = 8**
+
+### Page Number Bits
+
+\[
+Page\ Number\ Bits=\log_2(8)=3
+\]
+
+---
+
+## 4. Number of Frames
+
+Number of Frames means the total number of frames in Physical Memory.
+
+**Formula:**
+<img width="705" height="271" alt="image" src="https://github.com/user-attachments/assets/9f65f19b-fc89-4823-b69f-1c4c6b220269" />
+
+
+**Answer: Total Frames = 4**
+
+### Frame Number Bits
+
+\[
+Frame\ Number\ Bits=\log_2(4)=2
+\]
+
+---
+
+## 5. Logical Address Structure
+
+Given:
+- Logical Address = 13 bits
+- Page Number = 3 bits
+- Page Offset = 10 bits
+
+\[
+13=3+10
+\]
+
+| Page Number | Page Offset |
+|---|---|
+| 3 bits | 10 bits |
+
+**Logical Address = Page Number + Offset**
+
+---
+
+## 6. Physical Address Structure
+
+Given:
+- Physical Address = 12 bits
+- Frame Number = 2 bits
+- Frame Offset = 10 bits
+
+\[
+12=2+10
+\]
+
+| Frame Number | Offset |
+|---|---|
+| 2 bits | 10 bits |
+
+**Physical Address = Frame Number + Offset**
+
+---
+
+<img width="761" height="579" alt="image" src="https://github.com/user-attachments/assets/c0170180-4712-4444-a656-403831ed1899" />
+
+<img width="836" height="321" alt="image" src="https://github.com/user-attachments/assets/3feacdf3-198d-4a27-835d-3880fff26f32" />
+
