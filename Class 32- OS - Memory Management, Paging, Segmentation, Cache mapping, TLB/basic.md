@@ -863,17 +863,231 @@ Answer: SRAM.
 
 Answer: Maintaining consistent data across multiple caches.
 
-## 14. Important Points to Remember
+# Cache Mapping Techniques in Operating System
 
-- Cache Memory is faster than RAM.
-- Cache Memory is smaller than RAM.
-- CPU Cache generally uses SRAM.
-- Main Memory generally uses DRAM.
-- L1 is the fastest cache.
-- L3 is generally the largest cache.
-- Cache Hit improves performance.
-- Cache Miss increases access time.
-- Temporal Locality = Recently used data.
-- Spatial Locality = Nearby data.
-- Cache Mapping = Direct, Associative and Set-Associative.
+## 1. What is Cache Mapping?
+
+**Cache Mapping** is a technique that determines how blocks of data from Main Memory (RAM) are placed into Cache Memory.
+
+**বাংলা:** Main Memory-এর কোন Data Block Cache Memory-এর কোথায় সংরক্ষণ হবে, তা নির্ধারণ করার পদ্ধতিকে Cache Mapping বলে।
+<img width="821" height="455" alt="image" src="https://github.com/user-attachments/assets/f66b360a-84ab-40ba-94fd-64ac8e93ca71" />
+
+**Main Purpose:**
+- Efficiently utilize Cache Memory.
+- Reduce Cache Misses.
+- Improve memory access performance.
+
+## 2. Types of Cache Mapping Techniques
+
+There are three main Cache Mapping Techniques:
+
+1. Direct Mapping
+2. Fully Associative Mapping
+3. Set-Associative Mapping
+
+---
+
+## 3. Direct Mapping
+<img width="704" height="369" alt="image" src="https://github.com/user-attachments/assets/f19ea008-7b64-4836-9684-de6987699c55" />
+
+**Definition:** In Direct Mapping, each block of Main Memory can be placed in only one specific Cache Line.
+
+**বাংলা:** Main Memory-এর প্রতিটি Block Cache-এর নির্দিষ্ট একটি Line-এ সংরক্ষিত হয়।
+
+### Formula
+
+Cache Line = Block Number MOD Number of Cache Lines
+
+### Example
+
+Suppose:
+- Main Memory Blocks = 16
+- Cache Lines = 4
+- Main Memory Blocks % Total cache line  = palce in cache line 
+| Memory Block | Cache Line |
+|---|---|
+| 0 | 0 |
+| 1 | 1 |
+| 2 | 2 |
+| 3 | 3 |
+| 4 | 0 |
+| 5 | 1 |
+| 6 | 2 |
+| 7 | 3 |
+| 8 | 0 |
+
+Calculation:
+
+Block 4 MOD 4 = 0
+
+Therefore, Block 4 will be placed in Cache Line 0.
+
+### Advantages
+- Simple implementation.
+- Low hardware cost.
+- Fast searching.
+
+### Disadvantages
+- More conflict misses.
+- Multiple blocks may compete for the same Cache Line.
+- Less flexible.
+
+---
+
+## 4. Fully Associative Mapping
+
+**Definition:** In Fully Associative Mapping, any Main Memory Block can be placed in any Cache Line.
+
+**বাংলা:** Main Memory-এর যেকোনো Block Cache Memory-এর যেকোনো Line-এ সংরক্ষণ করা যায়।
+
+### Example
+
+Suppose Cache has 4 Lines.
+
+| Memory Block | Possible Cache Line |
+|---|---|
+| Block 0 | 0, 1, 2, or 3 |
+| Block 1 | 0, 1, 2, or 3 |
+| Block 2 | 0, 1, 2, or 3 |
+| Block 3 | 0, 1, 2, or 3 |
+
+### Advantages
+- Flexible placement.
+- Fewer conflict misses.
+- Better Cache utilization.
+
+### Disadvantages
+- Expensive hardware.
+- Complex searching.
+- Requires comparing tags across cache lines.
+
+---
+
+## 5. Set-Associative Mapping
+
+**Definition:** Set-Associative Mapping is a combination of Direct Mapping and Fully Associative Mapping.
+
+**বাংলা:** Cache Memory-কে কয়েকটি Set-এ ভাগ করা হয়। Main Memory-এর প্রতিটি Block নির্দিষ্ট একটি Set-এ যাবে, কিন্তু সেই Set-এর যেকোনো Cache Line-এ থাকতে পারবে।
+
+### Formula
+
+Set Number = Block Number MOD Number of Sets
+
+### Example
+
+Suppose:
+- Total Cache Lines = 4
+- Number of Sets = 2
+- Each Set contains 2 Cache Lines (2-way Set Associative).
+
+| Set | Cache Lines |
+|---|---|
+| Set 0 | Line 0, Line 1 |
+| Set 1 | Line 2, Line 3 |
+
+Calculation:
+
+Block 4 MOD 2 = 0
+
+Therefore, Block 4 can be placed in either Line 0 or Line 1 (Set 0).
+
+### Advantages
+- More flexible than Direct Mapping.
+- Fewer conflict misses.
+- Less expensive than Fully Associative Mapping.
+
+### Disadvantages
+- More complex than Direct Mapping.
+- Requires multiple tag comparisons within a set.
+
+---
+
+## 6. Comparison of Three Cache Mapping Techniques
+
+| Feature | Direct | Fully Associative | Set-Associative |
+|---|---|---|---|
+| Placement | One fixed line | Any line | Any line in a fixed set |
+| Flexibility | Low | Highest | Medium |
+| Hardware Cost | Low | High | Medium |
+| Searching | Simple | Complex | Medium |
+| Conflict Miss | More likely | Least likely | Moderate |
+| Complexity | Low | High | Medium |
+
+---
+
+## 7. Important Cache Mapping Terms
+
+| Term | Meaning |
+|---|---|
+| Cache Block | Block of data transferred from Main Memory |
+| Cache Line | Storage location in Cache |
+| Tag | Identifies which memory block is stored |
+| Index | Identifies a Cache Line or Set |
+| Offset | Identifies a byte or word within a block |
+| Conflict Miss | Occurs when multiple memory blocks compete for the same cache location |
+
+---
+
+## 8. Important Formulas
+
+### Direct Mapping
+
+Cache Line = Block Number MOD Number of Cache Lines
+
+### Set-Associative Mapping
+
+Set Number = Block Number MOD Number of Sets
+
+### Fully Associative Mapping
+
+Any memory block can be placed in any available Cache Line.
+
+---
+
+## 9. Important MCQ for IT Job Exams
+
+**Q1. How many main Cache Mapping Techniques are there?**
+
+Answer: Three.
+
+**Q2. Which mapping allows a block to be placed in any Cache Line?**
+
+Answer: Fully Associative Mapping.
+
+**Q3. Which mapping technique is the simplest?**
+
+Answer: Direct Mapping.
+
+**Q4. Which mapping is a combination of Direct and Fully Associative Mapping?**
+
+Answer: Set-Associative Mapping.
+
+**Q5. Which mapping generally has the highest hardware complexity?**
+
+Answer: Fully Associative Mapping.
+
+**Q6. In Direct Mapping, where can a memory block be placed?**
+
+Answer: In only one specific Cache Line.
+
+**Q7. What is Conflict Miss?**
+
+Answer: A Cache Miss that occurs when multiple memory blocks compete for the same cache location.
+
+**Q8. Which mapping technique provides the highest placement flexibility?**
+
+Answer: Fully Associative Mapping.
+
+---
+
+## 10. Important Points to Remember
+
+- Direct Mapping → One fixed Cache Line.
+- Fully Associative → Any Cache Line.
+- Set-Associative → Any Line within a specific Set.
+- Direct Mapping → Simple and inexpensive.
+- Fully Associative → Most flexible, higher hardware complexity.
+- Set-Associative → Combination of Direct and Fully Associative.
+- Direct Mapping Formula → Block Number MOD Cache Lines.
+- Set-Associative Formula → Block Number MOD Number of Sets.
 
