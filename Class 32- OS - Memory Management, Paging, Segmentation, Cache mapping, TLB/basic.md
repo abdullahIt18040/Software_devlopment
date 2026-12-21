@@ -457,5 +457,12 @@ If Offset >= Limit, a segmentation fault (addressing error) occurs.
 
 <img width="846" height="418" alt="image" src="https://github.com/user-attachments/assets/08fa67d5-d6c1-484b-a6cd-12e4ae655a77" />
 
+<img width="997" height="624" alt="image" src="https://github.com/user-attachments/assets/615aee32-5772-4cc1-a8c0-625ba8494dee" />
+<img width="777" height="237" alt="image" src="https://github.com/user-attachments/assets/324433d8-9ee3-4840-9e56-9f3b4e7a963a" />
+
+<img width="822" height="550" alt="image" src="https://github.com/user-attachments/assets/42fba7b2-24fe-4d1a-bda1-9d08037a5bcf" />
+<img width="755" height="362" alt="image" src="https://github.com/user-attachments/assets/2bec5346-8044-4875-b68b-92f165602410" />
+
+
 
 
