@@ -888,7 +888,11 @@ There are three main Cache Mapping Techniques:
 ---
 
 ## 3. Direct Mapping
-<img width="704" height="369" alt="image" src="https://github.com/user-attachments/assets/f19ea008-7b64-4836-9684-de6987699c55" />
+
+ modulus kore line ber korbo . block number mod total line in cache 
+ 
+<img width="874" height="446" alt="image" src="https://github.com/user-attachments/assets/cd04a93b-2fc4-45b4-9e22-d3b0b8e7fb08" />
+
 
 **Definition:** In Direct Mapping, each block of Main Memory can be placed in only one specific Cache Line.
 
@@ -903,7 +907,9 @@ Cache Line = Block Number MOD Number of Cache Lines
 Suppose:
 - Main Memory Blocks = 16
 - Cache Lines = 4
-- Main Memory Blocks % Total cache line  = palce in cache line 
+- Main Memory Blocks % Total cache line  = palce in cache line
+
+  
 | Memory Block | Cache Line |
 |---|---|
 | 0 | 0 |
@@ -940,6 +946,8 @@ Therefore, Block 4 will be placed in Cache Line 0.
 
 **বাংলা:** Main Memory-এর যেকোনো Block Cache Memory-এর যেকোনো Line-এ সংরক্ষণ করা যায়।
 
+<img width="881" height="420" alt="image" src="https://github.com/user-attachments/assets/0a7fc923-42d3-4725-8ab8-5fbd5e1999bc" />
+
 ### Example
 
 Suppose Cache has 4 Lines.
@@ -968,6 +976,7 @@ Suppose Cache has 4 Lines.
 **Definition:** Set-Associative Mapping is a combination of Direct Mapping and Fully Associative Mapping.
 
 **বাংলা:** Cache Memory-কে কয়েকটি Set-এ ভাগ করা হয়। Main Memory-এর প্রতিটি Block নির্দিষ্ট একটি Set-এ যাবে, কিন্তু সেই Set-এর যেকোনো Cache Line-এ থাকতে পারবে।
+<img width="869" height="462" alt="image" src="https://github.com/user-attachments/assets/787e165d-1c9f-425f-91b4-f867fbfd2555" />
 
 ### Formula
 
@@ -986,7 +995,7 @@ Suppose:
 | Set 1 | Line 2, Line 3 |
 
 Calculation:
-
+ blocked MOD  total set
 Block 4 MOD 2 = 0
 
 Therefore, Block 4 can be placed in either Line 0 or Line 1 (Set 0).
