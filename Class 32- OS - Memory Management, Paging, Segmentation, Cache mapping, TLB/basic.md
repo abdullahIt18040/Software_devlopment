@@ -383,5 +383,75 @@ Given:
 
 <img width="1171" height="321" alt="image" src="https://github.com/user-attachments/assets/8876285f-39a5-44a7-9c5e-cc8966e83a3d" />
 <img width="945" height="472" alt="image" src="https://github.com/user-attachments/assets/2fff20ec-ba9e-4259-a000-1b47d034103d" />
+# Segmentation in Operating System (OS)
+
+## 1. What is Segmentation?
+
+Segmentation is a memory management technique in which a process is divided into different variable-sized logical parts called **segments**.
+
+বাংলায়: একটি Process-কে তার Logical Structure অনুযায়ী বিভিন্ন ছোট ছোট অংশে ভাগ করাকে Segmentation বলে।
+
+## 2. Types of Segments
+
+A process can be divided into the following segments:
+
+1. **Code Segment:** Stores program instructions.
+2. **Data Segment:** Stores global and static variables.
+3. **Stack Segment:** Stores local variables and function calls.
+4. **Heap Segment:** Stores dynamically allocated memory.
+
+## 3. How Segmentation Works
+
+Each segment has two important components:
+
+- **Base:** Starting physical memory address of a segment.
+- **Limit:** Size or length of a segment.
+
+### Example: Segment Table
+
+| Segment | Base | Limit |
+|---|---:|---:|
+| Code | 1000 | 400 |
+| Data | 2000 | 300 |
+| Stack | 3000 | 500 |
+
+Suppose:
+
+- Segment Number = 1
+- Offset = 100
+
+**Physical Address = Base + Offset**
+
+= 2000 + 100
+
+= **2100**
+
+Condition: Offset must be smaller than the Limit.
+
+If Offset >= Limit, a segmentation fault (addressing error) occurs.
+
+## 4. Advantages of Segmentation
+
+1. Supports logical division of programs.
+2. Provides memory protection.
+3. Allows sharing of code and data.
+4. Segments can grow independently.
+
+## 5. Disadvantages of Segmentation
+
+1. Causes External Fragmentation.
+2. Memory allocation is complex.
+3. May require memory compaction.
+
+## 6. Segmentation vs Paging
+
+| Paging | Segmentation |
+|---|---|
+| Divides process into fixed-size pages. | Divides process into variable-size segments. |
+| Page size is fixed. | Segment size is variable. |
+| Based on fixed-size memory blocks. | Based on logical program structure. |
+| Causes Internal Fragmentation. | Causes External Fragmentation. |
+| Uses Page Table. | Uses Segment Table. |
+
 
 
