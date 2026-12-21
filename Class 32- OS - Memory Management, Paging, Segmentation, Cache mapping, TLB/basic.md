@@ -464,5 +464,146 @@ If Offset >= Limit, a segmentation fault (addressing error) occurs.
 <img width="755" height="362" alt="image" src="https://github.com/user-attachments/assets/2bec5346-8044-4875-b68b-92f165602410" />
 
 
+# Translation Lookaside Buffer (TLB) in Operating System
+
+## 1. What is TLB?
+<img width="852" height="472" alt="image" src="https://github.com/user-attachments/assets/12372d9d-4cfd-4024-8e0d-57c2df7b993c" />
+
+**Translation Lookaside Buffer (TLB)** is a small, high-speed cache memory inside the Memory Management Unit (MMU) that stores recently used Page Table Entries (PTEs).
+
+**বাংলায়:** TLB হলো একটি ছোট ও দ্রুতগতির memory, যেখানে সম্প্রতি ব্যবহৃত Page Number এবং Frame Number সংরক্ষণ করা হয়। এটি বারবার Page Table access করার প্রয়োজন কমায়।
+
+## 2. Why is TLB Used?
+
+In paging, the CPU generates a logical address (virtual address), which needs to be translated into a physical address.
+
+Without TLB:
+- CPU generates a logical address.
+- Accesses the Page Table in main memory.
+- Gets the corresponding Frame Number.
+- Accesses the actual data in main memory.
+
+This requires two memory accesses (assuming a single-level page table).
+
+**With TLB:** Recently used page table entries are stored in TLB, reducing address translation time.
+
+## 3. How Does TLB Work?
+<img width="533" height="348" alt="image" src="https://github.com/user-attachments/assets/548215ca-d32f-40a7-bd06-54ed67b497d4" />
+
+There are two situations:
+
+### A. TLB Hit
+- CPU searches for the Page Number in TLB.
+- If found, TLB returns the corresponding Frame Number.
+- The physical address is generated.
+- Main memory is accessed to retrieve the data.
+
+### B. TLB Miss
+- CPU searches for the Page Number in TLB.
+- If not found, the MMU accesses the Page Table in main memory.
+- The corresponding Frame Number is retrieved.
+- The TLB may be updated with the new entry.
+- Main memory is accessed to retrieve the data.
+
+## 4. TLB Hit vs TLB Miss
+
+| TLB Hit | TLB Miss |
+|---|---|
+| Page Number found in TLB | Page Number not found in TLB |
+| Faster address translation | Slower address translation |
+| No Page Table access required | Page Table access required |
+| Less memory access time | More memory access time |
+
+**Note:** TLB Miss does not necessarily mean Page Fault. If the page is present in RAM, the Page Table can provide its frame number.
+
+## 5. TLB Effective Access Time (EAT)
+
+### Formula
+
+EAT = h × (T + M) + (1 - h) × (T + 2M)
+
+Where:
+
+- h = TLB Hit Ratio
+- T = TLB Access Time
+- M = Main Memory Access Time
+
+### Example
+
+Given:
+- TLB Access Time = 10 ns
+- Memory Access Time = 100 ns
+- TLB Hit Ratio = 80% = 0.8
+
+Calculation:
+
+EAT = 0.8 × (10 + 100) + 0.2 × (10 + 200)
+
+EAT = 0.8 × 110 + 0.2 × 210
+
+EAT = 88 + 42
+
+**EAT = 130 ns**
+<img width="997" height="632" alt="image" src="https://github.com/user-attachments/assets/ebeb7904-0d5f-41ba-8731-b1586c1e20fd" />
+
+<img width="526" height="366" alt="image" src="https://github.com/user-attachments/assets/ca439932-6928-4614-8caa-a16feb57fe59" />
+<img width="852" height="472" alt="image" src="https://github.com/user-attachments/assets/9136b193-04fc-4fde-a2b1-8d1a5be08923" />
+<img width="880" height="669" alt="image" src="https://github.com/user-attachments/assets/acb28813-27e9-4894-baab-f4c3f0e80a7f" />
+<img width="664" height="527" alt="image" src="https://github.com/user-attachments/assets/84f56f22-c2ae-4e4a-9a22-b8ee0296686f" />
+<img width="752" height="572" alt="image" src="https://github.com/user-attachments/assets/b937e0d0-ec07-414d-8b11-22482b01e8db" />
+
+<img width="820" height="366" alt="image" src="https://github.com/user-attachments/assets/6e175319-11d3-4374-9e7c-6454e44fa9b8" />
+
+
+## 6. Important Terms
+
+| Term | Meaning |
+|---|---|
+| TLB | Translation Lookaside Buffer |
+| MMU | Memory Management Unit |
+| TLB Hit | Page Number found in TLB |
+| TLB Miss | Page Number not found in TLB |
+| Hit Ratio | Percentage of successful TLB searches |
+| EAT | Effective Access Time |
+| PTE | Page Table Entry |
+
+## 7. Advantages of TLB
+
+1. Reduces address translation time.
+2. Reduces frequent Page Table accesses.
+3. Improves memory access performance.
+4. Makes virtual memory translation faster.
+
+## 8. TLB vs Page Table
+
+| TLB | Page Table |
+|---|---|
+| Small and fast cache | Data structure in memory |
+| Stores recently used entries | Stores page-to-frame mappings |
+| Usually implemented using associative memory | Usually stored in main memory |
+| Faster access | Comparatively slower access |
+
+## 9. Important MCQ for IT Job Exams
+
+**Q1. What is the main purpose of TLB?**
+
+Answer: To reduce virtual-to-physical address translation time.
+
+**Q2. TLB is associated with which component?**
+
+Answer: MMU (Memory Management Unit).
+
+**Q3. What happens during a TLB Hit?**
+
+Answer: The required Page Number is found in TLB.
+
+**Q4. What happens during a TLB Miss?**
+
+Answer: The MMU accesses the Page Table to find the corresponding Frame Number.
+
+**Q5. Does TLB Miss always cause a Page Fault?**
+
+Answer: No. TLB Miss and Page Fault are different conditions.
+
 
 
