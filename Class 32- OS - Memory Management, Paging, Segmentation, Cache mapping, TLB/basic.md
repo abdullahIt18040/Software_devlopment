@@ -391,6 +391,8 @@ Segmentation is a memory management technique in which a process is divided into
 
 বাংলায়: একটি Process-কে তার Logical Structure অনুযায়ী বিভিন্ন ছোট ছোট অংশে ভাগ করাকে Segmentation বলে।
 
+<img width="842" height="434" alt="image" src="https://github.com/user-attachments/assets/a9c73449-4d29-4a53-bf45-fa7304c0d8f8" />
+
 ## 2. Types of Segments
 
 A process can be divided into the following segments:
@@ -452,6 +454,8 @@ If Offset >= Limit, a segmentation fault (addressing error) occurs.
 | Based on fixed-size memory blocks. | Based on logical program structure. |
 | Causes Internal Fragmentation. | Causes External Fragmentation. |
 | Uses Page Table. | Uses Segment Table. |
+
+<img width="846" height="418" alt="image" src="https://github.com/user-attachments/assets/08fa67d5-d6c1-484b-a6cd-12e4ae655a77" />
 
 
 
