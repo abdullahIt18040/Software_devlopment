@@ -554,6 +554,7 @@ EAT = 88 + 42
 
 <img width="820" height="366" alt="image" src="https://github.com/user-attachments/assets/6e175319-11d3-4374-9e7c-6454e44fa9b8" />
 
+<img width="782" height="681" alt="image" src="https://github.com/user-attachments/assets/32c38fe1-a218-4c69-9b1e-fd78c4507769" />
 
 ## 6. Important Terms
 
