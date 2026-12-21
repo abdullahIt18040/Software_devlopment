@@ -606,5 +606,274 @@ Answer: The MMU accesses the Page Table to find the corresponding Frame Number.
 
 Answer: No. TLB Miss and Page Fault are different conditions.
 
+<img width="881" height="460" alt="image" src="https://github.com/user-attachments/assets/b5dd35dd-6def-4923-b50c-ac034cf4b73b" />
 
+# Cache Memory in Operating System
+
+## 1. What is Cache Memory?
+
+**Cache Memory** is a small, high-speed memory located inside or close to the CPU that stores frequently used data and instructions to reduce memory access time.
+
+**বাংলা:** Cache Memory হলো CPU-এর কাছাকাছি থাকা ছোট ও দ্রুতগতির Memory, যেখানে বারবার ব্যবহৃত Data ও Instructions সংরক্ষণ করা হয়।
+
+## 2. Why is Cache Memory Used?
+
+- CPU is much faster than RAM.
+- Cache reduces the speed gap between CPU and RAM.
+- It reduces average memory access time.
+- It improves overall system performance.
+
+**Main Purpose:** To provide frequently used data to the CPU quickly.
+
+## 3. How Does Cache Memory Work?
+
+There are two situations:
+
+### A. Cache Hit
+- CPU searches for data in Cache.
+- Requested data is found in Cache.
+- CPU gets data quickly.
+- RAM access is not required for that request.
+
+### B. Cache Miss
+- CPU searches for data in Cache.
+- Requested data is not found.
+- Data is retrieved from a lower memory level, usually RAM.
+- The data may be copied into Cache for future use.
+
+## 4. Types of Cache Memory
+
+Modern CPUs generally have three levels of cache.
+
+### L1 Cache (Level 1)
+- Closest to the CPU core.
+- Smallest capacity.
+- Fastest cache memory.
+- Usually dedicated to each CPU core.
+
+### L2 Cache (Level 2)
+- Larger than L1 Cache.
+- Slower than L1 Cache.
+- Usually dedicated to a CPU core.
+
+### L3 Cache (Level 3)
+- Larger than L2 Cache.
+- Slower than L1 and L2 Cache.
+- Often shared among multiple CPU cores.
+
+### Comparison of L1, L2 and L3
+<img width="571" height="238" alt="image" src="https://github.com/user-attachments/assets/3ebbea06-b4d7-4596-bb4b-c2ab3b552d83" />
+
+| Feature | L1 | L2 | L3 |
+|---|---|---|---|
+| Speed | Fastest | Medium | Slowest |
+| Size | Smallest | Medium | Largest |
+| Location | CPU Core | On/near Core | Often Shared |
+| Capacity | Lowest | Medium | Highest |
+
+**Remember:** L1 > L2 > L3 in speed.
+
+## 5. Cache Hit vs Cache Miss
+
+| Cache Hit | Cache Miss |
+|---|---|
+| Data found in Cache | Data not found in Cache |
+| Faster access | Slower access |
+| No RAM access needed for that request | Lower memory level must be accessed |
+
+## 6. Cache Hit Ratio and Miss Ratio
+
+### Cache Hit Ratio
+
+The percentage of memory requests successfully found in Cache.
+
+Formula:
+
+Hit Ratio = Cache Hits / Total Requests
+
+### Cache Miss Ratio
+
+The percentage of memory requests not found in Cache.
+
+Formula:
+
+Miss Ratio = 1 - Hit Ratio
+
+### Example
+
+Given:
+- Total Requests = 100
+- Cache Hits = 80
+- Cache Misses = 20
+
+Hit Ratio:
+
+= 80 / 100
+
+= 0.8 = 80%
+
+Miss Ratio:
+
+= 1 - 0.8
+
+= 0.2 = 20%
+
+## 7. Effective Access Time (EAT)
+
+### Formula
+<img width="669" height="329" alt="image" src="https://github.com/user-attachments/assets/329b05b3-1b72-44a8-8ad7-315e6652694b" />
+
+EAT = h × C + (1 - h) × (C + M)
+
+Where:
+- h = Cache Hit Ratio
+- C = Cache Access Time
+- M = Main Memory Access Time
+
+### Example
+
+Given:
+- Cache Access Time = 5 ns
+- Main Memory Access Time = 100 ns
+- Cache Hit Ratio = 80% = 0.8
+
+Calculation:
+
+EAT = 0.8 × 5 + (1 - 0.8) × (5 + 100)
+
+= 0.8 × 5 + 0.2 × 105
+
+= 4 + 21
+
+**EAT = 25 ns**
+
+Note: This formula assumes sequential cache lookup followed by one RAM access on a cache miss.
+<img width="835" height="335" alt="image" src="https://github.com/user-attachments/assets/d79286dd-fd04-4cdb-b88a-734280c97437" />
+<img width="866" height="527" alt="image" src="https://github.com/user-attachments/assets/5949ff62-1025-431e-ac74-8ade65916c7d" />
+<img width="973" height="722" alt="image" src="https://github.com/user-attachments/assets/e61377b4-71df-46e0-a92d-da32abe4b090" />
+<img width="686" height="500" alt="image" src="https://github.com/user-attachments/assets/1fe9672e-3103-4407-9b8d-d13fd2668d1e" />
+<img width="652" height="499" alt="image" src="https://github.com/user-attachments/assets/af625c7d-da91-4fa2-b7c0-d77d29aab02f" />
+<img width="888" height="613" alt="image" src="https://github.com/user-attachments/assets/9ec897f2-545f-4986-b96f-dd8b5d97a521" />
+
+
+## 8. Cache Memory vs RAM
+
+| Cache Memory | RAM |
+|---|---|
+| Very high speed | Comparatively slower |
+| Small capacity | Larger capacity |
+| More expensive per bit | Cheaper per bit |
+| Stores frequently used data | Stores currently running programs and data |
+| Generally uses SRAM | Generally uses DRAM |
+
+## 9. Types of Locality of Reference
+
+Locality of Reference means a program tends to access the same or nearby memory locations repeatedly.
+
+### A. Temporal Locality
+
+Recently accessed data is likely to be accessed again.
+
+Example: A loop variable used repeatedly.
+
+### B. Spatial Locality
+
+Nearby memory locations are likely to be accessed soon.
+
+Example: Accessing consecutive elements of an array.
+
+### C. Sequential Locality
+
+Instructions or data are accessed in sequence.
+
+Example: Executing instructions one after another.
+
+## 10. Important Cache Concepts
+
+| Term | Meaning |
+|---|---|
+| Cache Hit | Requested data found in Cache |
+| Cache Miss | Requested data not found in Cache |
+| Hit Ratio | Percentage of successful Cache searches |
+| Miss Ratio | Percentage of unsuccessful Cache searches |
+| Cache Line | Fixed-size block of data transferred between memory and cache |
+| Cache Coherence | Maintaining data consistency across multiple CPU caches |
+| Locality of Reference | Tendency to access the same or nearby memory locations |
+
+## 11. Cache Mapping Techniques
+
+Cache mapping determines where a block of main memory can be placed in Cache.
+
+### A. Direct Mapping
+Each main memory block maps to exactly one specific cache line.
+
+### B. Fully Associative Mapping
+A main memory block can be placed in any cache line.
+
+### C. Set-Associative Mapping
+A main memory block maps to a particular set but can occupy any line within that set.
+
+## 12. Advantages of Cache Memory
+
+1. Reduces memory access time.
+2. Improves CPU performance.
+3. Reduces frequent RAM accesses.
+4. Provides faster access to frequently used data.
+5. Helps reduce the CPU-RAM speed gap.
+
+## 13. Important MCQ for IT Job Exams
+
+**Q1. Which cache level is the fastest?**
+
+Answer: L1 Cache.
+
+**Q2. Which technology is generally used in CPU Cache?**
+
+Answer: SRAM (Static Random Access Memory).
+
+**Q3. What is the main purpose of Cache Memory?**
+
+Answer: To reduce average memory access time.
+
+**Q4. What is Cache Hit?**
+
+Answer: When requested data is found in Cache Memory.
+
+**Q5. What is Cache Miss?**
+
+Answer: When requested data is not found in Cache Memory.
+
+**Q6. What is Temporal Locality?**
+
+Answer: Recently accessed data is likely to be accessed again.
+
+**Q7. What is Spatial Locality?**
+
+Answer: Nearby memory locations are likely to be accessed soon.
+
+**Q8. Which is generally larger: L1 or L3 Cache?**
+
+Answer: L3 Cache.
+
+**Q9. Which RAM technology is generally used for Cache?**
+
+Answer: SRAM.
+
+**Q10. What is Cache Coherence?**
+
+Answer: Maintaining consistent data across multiple caches.
+
+## 14. Important Points to Remember
+
+- Cache Memory is faster than RAM.
+- Cache Memory is smaller than RAM.
+- CPU Cache generally uses SRAM.
+- Main Memory generally uses DRAM.
+- L1 is the fastest cache.
+- L3 is generally the largest cache.
+- Cache Hit improves performance.
+- Cache Miss increases access time.
+- Temporal Locality = Recently used data.
+- Spatial Locality = Nearby data.
+- Cache Mapping = Direct, Associative and Set-Associative.
 
