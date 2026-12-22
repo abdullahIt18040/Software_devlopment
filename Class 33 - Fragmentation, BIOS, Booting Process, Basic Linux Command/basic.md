@@ -371,22 +371,6 @@ System Services
 User Login
 ```
 
-### Important Windows Boot Files
-
-| File | Purpose |
-|---|---|
-| `bootmgr` | Windows Boot Manager (Legacy BIOS) |
-| `bootmgfw.efi` | Windows Boot Manager (UEFI) |
-| `winload.exe` | Windows OS Loader (BIOS) |
-| `winload.efi` | Windows OS Loader (UEFI) |
-| `ntoskrnl.exe` | Windows Kernel |
-| `BCD` | Boot Configuration Data |
-
-### Conclusion
-
-The Windows booting process initializes hardware, loads the kernel, starts system services and makes the computer ready for user interaction.
-
----
 
 ## Q3. Explain BIOS in Server. How does it affect Booting Configuration in Hardware Maintenance?
 
