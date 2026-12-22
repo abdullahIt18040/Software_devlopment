@@ -407,28 +407,23 @@ Modern servers commonly use UEFI firmware instead of traditional BIOS.
 
 ### Effects on Booting Configuration During Hardware Maintenance (Hardware Maintenance-এর সময় Booting Configuration-এর ওপর BIOS/UEFI-এর প্রভাব )
 
-**1. Boot Order Configuration**
-- Ensures the correct boot device is selected after hardware replacement.
-- Prevents boot failure due to incorrect boot priority.
 
-**2. Storage Configuration**
+- Ensures the correct boot device is selected after hardware replacement.
+
+
 - Verifies RAID configuration after storage replacement.
 
-**3. Memory Configuration**
-- Detects newly installed or replaced RAM.
-- Helps ensure proper memory initialization.
 
-**4. Boot Mode Configuration**
+-  ensure proper memory initialization.
+
+
 - Configures Legacy BIOS or UEFI boot mode.
-- Ensures compatibility with the installed Operating System.
 
-**5. Firmware Update**
+
 - Updates BIOS/UEFI firmware.
-- Improves hardware compatibility, stability and security.
 
-**6. Secure Boot Configuration**
-- Verifies trusted boot components.
-- Helps prevent unauthorized bootloaders.
+
+-  prevent unauthorized bootloaders.
 
 ### Practical Example
 
