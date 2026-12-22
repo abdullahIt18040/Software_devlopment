@@ -272,15 +272,156 @@ BIOS follows these steps to start the Operating System.
 
 ---
 
-### Full Flow of how to run OS 
+# Booting Process in Operating System (OS)
 
-<img width="939" height="829" alt="image" src="https://github.com/user-attachments/assets/149d6073-e22d-49b2-a523-d83c76132642" />
+## 1. What is Booting?
 
+**Booting** is the process of starting a computer and loading the Operating System (OS) into RAM so that the computer becomes ready to use.
 
-<img width="1079" height="539" alt="image" src="https://github.com/user-attachments/assets/a903b7f7-17b2-4638-8b08-d79e5336887f" />
+**Example:** When you press the Power button on your computer, the booting process starts.
+
+### Why is Booting Needed?
+
+- To initialize hardware components.
+- To check hardware functionality.
+- To load the Operating System into RAM.
+- To make the computer ready for user interaction.
+
+---
+
+## 2. Steps of Booting Process
+
+```text
+        Power ON
+            |
+            v
+       BIOS / UEFI
+            |
+            v
+           POST
+            |
+            v
+    Boot Device Selection
+            |
+            v
+        Bootloader
+            |
+            v
+       Kernel Loading
+            |
+            v
+      OS Initialization
+            |
+            v
+       Login Screen
+```
+
+### Step 1: Power ON
+
+- User presses the Power button.
+- Power Supply Unit (PSU) provides electrical power.
+- CPU starts executing firmware instructions.
+
+### Step 2: BIOS / UEFI
+
+- BIOS or UEFI firmware starts.
+- Initializes essential hardware components.
+- Prepares the computer for booting.
+
+### Step 3: POST (Power-On Self-Test)
+
+**Definition:** POST is a diagnostic process performed by BIOS/UEFI to check whether essential hardware components are functioning properly.
+
+Examples:
+- RAM
+- CPU
+- Keyboard
+- Display hardware
+
+If a critical hardware problem occurs, the system may display an error or produce beep codes.
+
+### Step 4: Boot Device Selection
+
+BIOS/UEFI searches for a bootable device according to the configured boot order.
+
+Examples:
+- HDD
+- SSD
+- USB Drive
+- DVD
+
+### Step 5: Bootloader
+
+**Definition:** A bootloader is a small program that loads the Operating System kernel into RAM.
+
+Examples:
+- Windows Boot Manager
+- GRUB (Linux)
+
+### Step 6: Kernel Loading
+
+**Definition:** The Kernel is the core component of an Operating System that manages hardware and system resources.
+
+Main responsibilities:
+- Memory Management
+- Process Management
+- Device Management
+- CPU Scheduling
+
+### Step 7: OS Initialization
+
+- Initializes system services.
+- Starts essential background processes.
+- Prepares the user environment.
+
+### Step 8: Login Screen
+
+The Operating System displays the login screen or desktop, and the computer becomes ready to use.
+
+---
+
+## 3. Types of Booting
+
+There are mainly two types of booting:
+
+### 3.1 Cold Booting
+
+**Definition:** Starting a computer from a completely powered-off state is called Cold Booting.
+
+**Example:** Pressing the Power button when the computer is turned off.
+
+### 3.2 Warm Booting
+
+**Definition:** Restarting a computer without completely switching off its power is called Warm Booting.
+
+**Examples:**
+- Clicking Restart in Windows.
+- Pressing Ctrl + Alt + Delete and selecting Restart.
+
+### Difference Between Cold Booting and Warm Booting
+
+| Cold Booting | Warm Booting |
+|---|---|
+| Starts from powered-off state. | Restarts an already running system. |
+| Power is initially off. | Power remains supplied. |
+| Also called Hard Boot (informally). | Also called Soft Boot (informally). |
+| Example: Pressing Power button. | Example: Clicking Restart. |
+
+---
+
+## 4. BIOS Booting vs UEFI Booting
+
+| BIOS Booting | UEFI Booting |
+|---|---|
+| Traditional boot process. | Modern boot process. |
+| Commonly uses MBR. | Commonly uses GPT. |
+| Loads boot code from MBR. | Loads EFI bootloader from ESP. |
+| Legacy boot mode. | UEFI boot mode. |
+| No Secure Boot feature. | Supports Secure Boot. |
 
 ### BIOS Boot Sequence
 
+```text
 Power ON
    |
    v
@@ -303,10 +444,11 @@ OS Kernel
    |
    v
 Operating System
+```
 
 ### UEFI Boot Sequence
 
-
+```text
 Power ON
    |
    v
@@ -326,3 +468,20 @@ OS Kernel
    |
    v
 Operating System
+```
+
+---
+
+
+
+### Remember the Booting Sequence
+
+**Power ON → BIOS/UEFI → POST → Boot Device → Bootloader → Kernel → OS Initialization → Login Screen**
+### Full Flow of how to run OS 
+
+<img width="939" height="829" alt="image" src="https://github.com/user-attachments/assets/149d6073-e22d-49b2-a523-d83c76132642" />
+
+
+<img width="1079" height="539" alt="image" src="https://github.com/user-attachments/assets/a903b7f7-17b2-4638-8b08-d79e5336887f" />
+
+
