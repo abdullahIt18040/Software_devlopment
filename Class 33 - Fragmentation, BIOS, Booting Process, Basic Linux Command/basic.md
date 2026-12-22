@@ -594,3 +594,16 @@ chmod 755 file.sh
 | `/usr` | User applications and utilities |
 
 **Exam Preparation Priority:** Basic Commands → File Management → Permissions → Process Management → Networking → Disk Management → System Administration.
+<img width="441" height="271" alt="image" src="https://github.com/user-attachments/assets/dc83d0a2-80e3-47a2-8870-2e1abac93345" />
+<img width="829" height="428" alt="image" src="https://github.com/user-attachments/assets/767ca7f9-8162-41b7-8d5b-d3263e969a4b" />
+<img width="1144" height="415" alt="image" src="https://github.com/user-attachments/assets/71686481-0ec6-40c5-af1b-ea90c39948e9" />
+<img width="1161" height="488" alt="image" src="https://github.com/user-attachments/assets/68dfa028-4ac9-4e59-a2ed-9d27b9ea8a4f" />
+<img width="1029" height="532" alt="image" src="https://github.com/user-attachments/assets/8a62430d-17b6-41b3-8bf4-25dcfd8c2033" />
+<img width="1205" height="508" alt="image" src="https://github.com/user-attachments/assets/26394edd-5d1d-43e0-846b-995300325f55" />
+<img width="1105" height="564" alt="image" src="https://github.com/user-attachments/assets/b25c94fd-c89a-4258-8f1a-4bf4d5691ec3" />
+
+<img width="1122" height="536" alt="image" src="https://github.com/user-attachments/assets/2c5ae45e-76a3-4ed7-a735-431ad1546675" />
+
+<img width="1235" height="452" alt="image" src="https://github.com/user-attachments/assets/230cc5a3-037e-41a0-83ed-865490b2f3cc" />
+
+
