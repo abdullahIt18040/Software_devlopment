@@ -278,3 +278,51 @@ BIOS follows these steps to start the Operating System.
 
 
 <img width="1079" height="539" alt="image" src="https://github.com/user-attachments/assets/a903b7f7-17b2-4638-8b08-d79e5336887f" />
+
+### BIOS Boot Sequence
+
+Power ON
+   |
+   v
+BIOS Initialization
+   |
+   v
+POST
+   |
+   v
+Boot Device Selection
+   |
+   v
+MBR
+   |
+   v
+Bootloader
+   |
+   v
+OS Kernel
+   |
+   v
+Operating System
+
+### UEFI Boot Sequence
+
+
+Power ON
+   |
+   v
+UEFI Initialization
+   |
+   v
+POST
+   |
+   v
+UEFI Boot Manager
+   |
+   v
+EFI Bootloader (ESP)
+   |
+   v
+OS Kernel
+   |
+   v
+Operating System
