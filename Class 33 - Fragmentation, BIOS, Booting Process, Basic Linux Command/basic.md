@@ -287,4 +287,167 @@ BIOS follows these steps to start the Operating System.
 
 <img width="1079" height="539" alt="image" src="https://github.com/user-attachments/assets/a903b7f7-17b2-4638-8b08-d79e5336887f" />
 
+# Booting Process – Job Exam Notes
+
+## Q1. Arrange the following in the correct chronological order of a computer's boot process.
+
+### Answer
+
+**Correct Chronological Order:**
+
+1. BIOS/UEFI POST
+2. MBR/GPT Lookup
+3. OS Kernel Load
+4. Driver Initialization
+5. User Login
+
+
+
+## Q2. Describe the Booting Process in Windows System.
+
+### Definition
+
+Windows booting is the process of starting a computer and loading the Windows Operating System into memory (RAM).
+
+### Steps of Windows Booting Process
+
+**1. Power ON**
+- The computer receives electrical power.
+- CPU starts executing firmware instructions.
+
+**2. BIOS/UEFI POST**
+- Checks hardware components such as CPU, RAM and storage.
+- Initializes essential hardware.
+
+**3. Windows Boot Manager**
+- Selects the Windows boot entry.
+- Starts the Windows OS Loader.
+
+**4. Windows OS Loader**
+- Loads the Windows kernel (`ntoskrnl.exe`).
+- Loads Hardware Abstraction Layer (HAL).
+- Loads required boot-start drivers.
+
+**5. Kernel Initialization**
+- Initializes memory management.
+- Initializes process management and system resources.
+
+**6. Driver Initialization**
+- Initializes necessary hardware drivers.
+- Enables communication between OS and hardware.
+
+**7. System Services**
+- Starts essential Windows services.
+- Starts background processes.
+
+**8. User Login**
+- Displays the Windows login screen.
+- Allows the user to access the system.
+
+### Flowchart
+
+```text
+Power ON
+   |
+   v
+BIOS/UEFI POST
+   |
+   v
+Windows Boot Manager
+   |
+   v
+Windows OS Loader
+   |
+   v
+Kernel Initialization
+   |
+   v
+Driver Initialization
+   |
+   v
+System Services
+   |
+   v
+User Login
+```
+
+### Important Windows Boot Files
+
+| File | Purpose |
+|---|---|
+| `bootmgr` | Windows Boot Manager (Legacy BIOS) |
+| `bootmgfw.efi` | Windows Boot Manager (UEFI) |
+| `winload.exe` | Windows OS Loader (BIOS) |
+| `winload.efi` | Windows OS Loader (UEFI) |
+| `ntoskrnl.exe` | Windows Kernel |
+| `BCD` | Boot Configuration Data |
+
+### Conclusion
+
+The Windows booting process initializes hardware, loads the kernel, starts system services and makes the computer ready for user interaction.
+
+---
+
+## Q3. Explain BIOS in Server. How does it affect Booting Configuration in Hardware Maintenance?
+
+### Definition
+
+BIOS (Basic Input/Output System) is firmware stored on the server motherboard that initializes hardware, performs POST and starts the Operating System booting process.
+
+Modern servers commonly use UEFI firmware instead of traditional BIOS.
+
+### Functions of BIOS in a Server
+
+1. **POST:** Checks CPU, RAM and other hardware components.
+2. **Hardware Initialization:** Initializes server hardware devices.
+3. **Boot Device Selection:** Selects HDD, SSD, RAID or network boot device.
+4. **Hardware Configuration:** Manages hardware-related settings.
+5. **Boot Management:** Starts the Operating System bootloader.
+6. **Security:** Supports firmware security features such as Secure Boot in UEFI.
+
+### Effects on Booting Configuration During Hardware Maintenance (Hardware Maintenance-এর সময় Booting Configuration-এর ওপর BIOS/UEFI-এর প্রভাব )
+
+**1. Boot Order Configuration**
+- Ensures the correct boot device is selected after hardware replacement.
+- Prevents boot failure due to incorrect boot priority.
+
+**2. Storage Configuration**
+- Verifies RAID configuration after storage replacement.
+
+**3. Memory Configuration**
+- Detects newly installed or replaced RAM.
+- Helps ensure proper memory initialization.
+
+**4. Boot Mode Configuration**
+- Configures Legacy BIOS or UEFI boot mode.
+- Ensures compatibility with the installed Operating System.
+
+**5. Firmware Update**
+- Updates BIOS/UEFI firmware.
+- Improves hardware compatibility, stability and security.
+
+**6. Secure Boot Configuration**
+- Verifies trusted boot components.
+- Helps prevent unauthorized bootloaders.
+
+### Practical Example
+
+Suppose a bank server requires SSD replacement during hardware maintenance.
+
+The administrator should:
+
+1. Install the new SSD.
+2. Check whether BIOS/UEFI detects the SSD.
+3. Verify RAID or storage controller configuration.
+4. Check the boot order.
+5. Verify the correct UEFI or Legacy boot mode.
+6. Start the server and verify that the Operating System loads successfully.
+
+### Conclusion
+
+BIOS/UEFI plays an important role in server hardware initialization, boot configuration, hardware compatibility and system reliability.
+
+---
+<img width="984" height="519" alt="image" src="https://github.com/user-attachments/assets/2ff03a78-fca5-43c2-8a4f-19abeb5a81b2" />
+
 
