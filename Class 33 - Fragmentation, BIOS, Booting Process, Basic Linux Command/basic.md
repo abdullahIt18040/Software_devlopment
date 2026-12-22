@@ -255,23 +255,14 @@ BIOS follows these steps to start the Operating System.
 ---
 <img width="506" height="202" alt="image" src="https://github.com/user-attachments/assets/4553c72b-29d4-4d11-bc86-a6e0cf09101c" />
 
-## 8. What is Secure Boot?
+## 9. What is Booting ?
 
-**Secure Boot** is a security feature of UEFI that verifies the digital signatures of boot components before allowing them to run.
+**Booting** is the process of starting a computer and loading the Operating System (OS) into RAM from hard disk so that the computer becomes ready to use.
 
-**বাংলা:** Secure Boot নিশ্চিত করে যে কম্পিউটার চালু হওয়ার সময় অনুমোদিত ও বিশ্বস্ত Bootloader চালু হচ্ছে।
+বাংলা: Booting হলো কম্পিউটার চালু করার পর Operating System-কে Storage Device (HDD/SSD) থেকে RAM-এ Load করার প্রক্রিয়া।
 
-### Purpose
+<img width="730" height="680" alt="image" src="https://github.com/user-attachments/assets/0a984574-32c1-4d61-ae65-9b3c7988f937" />
 
-- Prevents unauthorized bootloaders.
-- Protects against boot-level malware.
-- Improves system security.
-
----
-
-## 9. What is ESP?
-
-**ESP (EFI System Partition)** is a special partition on a GPT disk that stores UEFI bootloaders and other boot-related files.
 
 ### Features
 
@@ -281,93 +272,9 @@ BIOS follows these steps to start the Operating System.
 
 ---
 
-## 10. Important Exam Questions
+### Full Flow of how to run OS 
 
-| Question | Answer |
-|---|---|
-| Full form of BIOS? | Basic Input/Output System |
-| Full form of UEFI? | Unified Extensible Firmware Interface |
-| Modern replacement for BIOS? | UEFI |
-| What is POST? | Power-On Self-Test |
-| Which supports Secure Boot? | UEFI |
-| Which commonly uses MBR? | Legacy BIOS |
-| Which commonly uses GPT? | UEFI |
-| What is ESP? | EFI System Partition |
-| What is MBR? | Master Boot Record |
-| What is GPT? | GUID Partition Table |
-| Where is BIOS firmware stored? | Motherboard firmware storage |
-| What is a bootloader? | Program that starts OS loading |
+<img width="939" height="829" alt="image" src="https://github.com/user-attachments/assets/149d6073-e22d-49b2-a523-d83c76132642" />
 
----
 
-## 11. MCQ Practice
-
-**Q1. What is the full form of BIOS?**
-
-- A. Basic Input Output System
-- B. Binary Input Output System
-- C. Basic Internal Operating System
-- D. Boot Input Operating System
-
-**Answer: A. Basic Input Output System**
-
-**Q2. Which firmware supports Secure Boot?**
-
-- A. BIOS
-- B. UEFI
-- C. MBR
-- D. POST
-
-**Answer: B. UEFI**
-
-**Q3. What does POST stand for?**
-
-- A. Power Operating System Test
-- B. Power-On Self-Test
-- C. Program On System Test
-- D. Primary Operating System Tool
-
-**Answer: B. Power-On Self-Test**
-
-**Q4. Which partition scheme is commonly used with UEFI?**
-
-- A. MBR
-- B. FAT16
-- C. GPT
-- D. NTFS
-
-**Answer: C. GPT**
-
-**Q5. Where is the EFI bootloader stored?**
-
-- A. MBR
-- B. EFI System Partition
-- C. RAM
-- D. CPU Cache
-
-**Answer: B. EFI System Partition**
-
----
-
-## 12. Quick Revision
-
-```text
-BIOS = Traditional Firmware
-UEFI = Modern Firmware Interface
-POST = Hardware Checking Process
-MBR = Traditional Partitioning Scheme
-GPT = Modern Partitioning Scheme
-Secure Boot = UEFI Security Feature
-ESP = EFI System Partition
-Bootloader = Starts OS Loading
-```
-
-**Exam Tip:**
-
-Remember these important relationships:
-
-- Legacy BIOS → MBR (commonly)
-- UEFI → GPT (commonly)
-- UEFI → Secure Boot support
-- UEFI → EFI System Partition (ESP)
-- POST → Hardware checking process
+<img width="1079" height="539" alt="image" src="https://github.com/user-attachments/assets/a903b7f7-17b2-4638-8b08-d79e5336887f" />
