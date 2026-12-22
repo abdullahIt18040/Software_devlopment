@@ -429,4 +429,168 @@ BIOS/UEFI plays an important role in server hardware initialization, boot config
 ---
 <img width="984" height="519" alt="image" src="https://github.com/user-attachments/assets/2ff03a78-fca5-43c2-8a4f-19abeb5a81b2" />
 
+# Linux Commands – IT Job Exam Preparation
 
+## 1. Basic Commands
+
+| Command | Description |
+|---|---|
+| `pwd` | Display current working directory |
+| `ls` | List files and directories |
+| `ls -a` | Display hidden files |
+| `cd` | Change directory |
+| `mkdir` | Create a directory |
+| `rmdir` | Remove an empty directory |
+| `touch` | Create an empty file |
+| `clear` | Clear terminal screen |
+| `whoami` | Display current username |
+| `history` | Display previously executed commands |
+
+## 2. File Management Commands
+
+| Command | Description |
+|---|---|
+| `cat file.txt` | Display file content |
+| `cp a.txt b.txt` | Copy a file |
+| `mv a.txt b.txt` | Move or rename a file |
+| `rm file.txt` | Delete a file |
+| `rm -r folder` | Delete a directory recursively |
+| `head file.txt` | Display first 10 lines |
+| `tail file.txt` | Display last 10 lines |
+| `grep "word" file.txt` | Search text inside a file |
+| `find / -name file.txt` | Search for a file |
+| `wc file.txt` | Count lines, words and characters |
+
+## 3. User and Permission Commands
+
+| Command | Description |
+|---|---|
+| `who` | Display logged-in users |
+| `id` | Display User ID and Group ID |
+| `useradd username` | Create a new user |
+| `passwd username` | Change user password |
+| `chmod` | Change file permissions |
+| `chown` | Change file ownership |
+| `sudo` | Execute command with elevated privileges |
+| `su` | Switch user |
+
+### Linux File Permissions
+
+| Permission | Symbol | Numeric Value |
+|---|---|---|
+| Read | `r` | 4 |
+| Write | `w` | 2 |
+| Execute | `x` | 1 |
+
+**Example:**
+
+```bash
+chmod 755 file.sh
+```
+
+- Owner = 7 (Read + Write + Execute)
+- Group = 5 (Read + Execute)
+- Others = 5 (Read + Execute)
+
+## 4. Process Management Commands
+
+| Command | Description |
+|---|---|
+| `ps` | Display running processes |
+| `ps aux` | Display all running processes |
+| `top` | Monitor running processes |
+| `kill PID` | Terminate a process |
+| `kill -9 PID` | Forcefully terminate a process |
+| `jobs` | Display background jobs |
+
+## 5. Networking Commands
+
+| Command | Description |
+|---|---|
+| `ping` | Test network connectivity |
+| `ip addr` | Display IP addresses |
+| `ip route` | Display routing table |
+| `ifconfig` | Display network interface information |
+| `netstat` | Display network statistics and connections |
+| `ss` | Display socket information |
+| `traceroute` | Trace network path |
+| `nslookup` | Query DNS information |
+| `ssh` | Secure remote login |
+| `scp` | Securely copy files between systems |
+| `hostname` | Display system hostname |
+| `curl` | Transfer data using URLs |
+
+## 6. Disk and Memory Commands
+
+| Command | Description |
+|---|---|
+| `df -h` | Display available disk space |
+| `du -sh folder` | Display directory size |
+| `free -h` | Display RAM usage |
+| `lsblk` | Display block storage devices |
+| `fdisk -l` | Display disk partition information |
+| `mount` | Mount a filesystem |
+| `umount` | Unmount a filesystem |
+
+## 7. System Administration Commands
+
+| Command | Description |
+|---|---|
+| `uname -a` | Display complete system information |
+| `uname -r` | Display Linux kernel version |
+| `uptime` | Display system running time |
+| `reboot` | Restart the system |
+| `shutdown` | Shut down the system |
+| `systemctl` | Manage system services |
+| `journalctl` | Display system logs |
+| `dmesg` | Display kernel messages |
+| `crontab -e` | Edit scheduled tasks |
+| `man command` | Display command manual |
+
+## 8. Compression and Archive Commands
+
+| Command | Description |
+|---|---|
+| `tar -cvf file.tar folder/` | Create TAR archive |
+| `tar -xvf file.tar` | Extract TAR archive |
+| `gzip file.txt` | Compress a file |
+| `gunzip file.txt.gz` | Decompress a GZIP file |
+
+---
+
+## 9. Most Important Exam Facts
+
+| Question | Answer |
+|---|---|
+| Command to show current directory? | `pwd` |
+| Command to list hidden files? | `ls -a` |
+| Command to change permissions? | `chmod` |
+| Command to change ownership? | `chown` |
+| Command to display processes? | `ps` |
+| Command to terminate a process? | `kill` |
+| Command to check network connectivity? | `ping` |
+| Command to check IP address? | `ip addr` |
+| Command to check disk space? | `df -h` |
+| Command to check RAM usage? | `free -h` |
+| Command to check kernel version? | `uname -r` |
+| Command for secure remote login? | `ssh` |
+| Command to search text? | `grep` |
+| Command to search files? | `find` |
+| Command to display system logs? | `journalctl` |
+
+## 10. Important Linux Directories
+
+| Directory | Purpose |
+|---|---|
+| `/` | Root directory |
+| `/home` | User home directories |
+| `/root` | Root user's home directory |
+| `/etc` | System configuration files |
+| `/var` | Variable data and log files |
+| `/bin` | Essential user commands |
+| `/boot` | Boot-related files |
+| `/dev` | Device files |
+| `/tmp` | Temporary files |
+| `/usr` | User applications and utilities |
+
+**Exam Preparation Priority:** Basic Commands → File Management → Permissions → Process Management → Networking → Disk Management → System Administration.
