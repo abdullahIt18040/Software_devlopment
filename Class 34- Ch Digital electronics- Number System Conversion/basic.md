@@ -11,6 +11,11 @@
 
 A Number System is a method of representing numbers using a set of digits and a base (Radix).
 
+
+<img width="778" height="395" alt="image" src="https://github.com/user-attachments/assets/3a63388b-2a27-4e43-99db-6c3f384f0ed9" />
+## দশমিকের (Decimal Point) পর প্রতিটি অঙ্ককে ঋণাত্মক ঘাত (-1 থেকে -n) দিয়ে গুণ করতে হয়।
+<img width="726" height="365" alt="image" src="https://github.com/user-attachments/assets/a3877921-5026-4577-910a-4b0d8958a4b8" />
+
 ## 2. Types of Number System
 
 | Number System | Base (Radix) | Digits |
@@ -112,6 +117,7 @@ Example:
 
 Answer: 101111₂
 ```
+<img width="788" height="565" alt="image" src="https://github.com/user-attachments/assets/fb6bf24a-e818-4ac8-9752-20cfe419c2da" />
 
 ### F. Hexadecimal to Binary
 
@@ -127,6 +133,8 @@ F = 1111
 
 Answer: 10101111₂
 ```
+<img width="792" height="437" alt="image" src="https://github.com/user-attachments/assets/a16e6c9c-8e56-47e7-839e-e50917682168" />
+<img width="659" height="558" alt="image" src="https://github.com/user-attachments/assets/7cd02dc8-a791-4866-9a1f-f51c5c2eebb4" />
 
 ## 4. Important Conversion Table
 
