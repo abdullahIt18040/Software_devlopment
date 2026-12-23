@@ -45,6 +45,9 @@ Formula:
 = 8 + 0 + 2 + 0
 = 10₁₀
 ```
+<img width="1025" height="687" alt="image" src="https://github.com/user-attachments/assets/68bdb925-fcdf-41c2-9532-7a6ff3dc8e88" />
+<img width="1006" height="691" alt="image" src="https://github.com/user-attachments/assets/bd1e94cb-c985-4c7b-b190-15ae4a0f655f" />
+<img width="724" height="219" alt="image" src="https://github.com/user-attachments/assets/d653dc2e-b171-4c4f-a3bf-7cb120f0f47d" />
 
 ### B. Decimal to Binary
 
