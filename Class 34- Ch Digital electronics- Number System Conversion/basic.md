@@ -1,1 +1,227 @@
-## digital electronic
+# Number System (Computer Fundamentals)
+
+## 1. Definition
+
+A Number System is a method of representing numbers using a set of digits and a base (Radix).
+
+## 2. Types of Number System
+
+| Number System | Base (Radix) | Digits |
+|---|---:|---|
+| Binary | 2 | 0, 1 |
+| Octal | 8 | 0–7 |
+| Decimal | 10 | 0–9 |
+| Hexadecimal | 16 | 0–9, A–F |
+
+### Hexadecimal Values
+
+| Character | Decimal Value |
+|---|---:|
+| A | 10 |
+| B | 11 |
+| C | 12 |
+| D | 13 |
+| E | 14 |
+| F | 15 |
+
+## 3. Number System Conversion
+
+### A. Binary to Decimal
+
+**Example:** Convert `1010₂` into Decimal.
+
+Formula:
+
+```text
+1010₂
+= 1×2³ + 0×2² + 1×2¹ + 0×2⁰
+= 8 + 0 + 2 + 0
+= 10₁₀
+```
+
+### B. Decimal to Binary
+
+**Example:** Convert `10₁₀` into Binary.
+
+Divide by 2 and collect remainders.
+
+| Division | Quotient | Remainder |
+|---|---:|---:|
+| 10 ÷ 2 | 5 | 0 |
+| 5 ÷ 2 | 2 | 1 |
+| 2 ÷ 2 | 1 | 0 |
+| 1 ÷ 2 | 0 | 1 |
+
+Read remainders from bottom to top.
+
+```text
+10₁₀ = 1010₂
+```
+
+### C. Binary to Octal
+
+- Make groups of 3 bits from right to left.
+- Convert each group into an octal digit.
+
+Example:
+
+```text
+101101₂
+= 101 101
+=   5   5
+
+Answer: 55₈
+```
+
+### D. Binary to Hexadecimal
+
+- Make groups of 4 bits from right to left.
+- Convert each group into a hexadecimal digit.
+
+Example:
+
+```text
+10101111₂
+= 1010 1111
+=    A    F
+
+Answer: AF₁₆
+```
+
+### E. Octal to Binary
+
+Each octal digit is represented by 3 binary bits.
+
+Example:
+
+```text
+(57)₈
+
+5 = 101
+7 = 111
+
+Answer: 101111₂
+```
+
+### F. Hexadecimal to Binary
+
+Each hexadecimal digit is represented by 4 binary bits.
+
+Example:
+
+```text
+(AF)₁₆
+
+A = 1010
+F = 1111
+
+Answer: 10101111₂
+```
+
+## 4. Important Conversion Table
+
+| Decimal | Binary | Octal | Hexadecimal |
+|---:|---:|---:|---:|
+| 0 | 0000 | 0 | 0 |
+| 1 | 0001 | 1 | 1 |
+| 2 | 0010 | 2 | 2 |
+| 3 | 0011 | 3 | 3 |
+| 4 | 0100 | 4 | 4 |
+| 5 | 0101 | 5 | 5 |
+| 6 | 0110 | 6 | 6 |
+| 7 | 0111 | 7 | 7 |
+| 8 | 1000 | 10 | 8 |
+| 9 | 1001 | 11 | 9 |
+| 10 | 1010 | 12 | A |
+| 11 | 1011 | 13 | B |
+| 12 | 1100 | 14 | C |
+| 13 | 1101 | 15 | D |
+| 14 | 1110 | 16 | E |
+| 15 | 1111 | 17 | F |
+
+## 5. Important Formulas
+
+### A. Number of Bits
+
+For representing N distinct values:
+
+```text
+Bits = ceil(log₂ N)
+```
+
+Example:
+
+```text
+N = 256
+
+Bits = log₂ 256
+     = 8 bits
+```
+
+### B. Maximum Unsigned Value
+
+For n bits:
+
+```text
+Maximum = 2ⁿ - 1
+```
+
+Example:
+
+```text
+8 bits = 2⁸ - 1
+       = 255
+```
+
+### C. Number of Unsigned Values
+
+```text
+Total Values = 2ⁿ
+```
+
+Example:
+
+```text
+8 bits = 256 values (0 to 255)
+```
+
+### D. Signed Integer Range (Two's Complement)
+
+```text
+Minimum = -2ⁿ⁻¹
+
+Maximum = 2ⁿ⁻¹ - 1
+```
+
+Example (8 bits):
+
+```text
+Range = -128 to +127
+```
+
+## 6. Important Rules for Conversion
+
+| Conversion | Rule |
+|---|---|
+| Binary → Decimal | Multiply bits by powers of 2 |
+| Decimal → Binary | Repeated division by 2 |
+| Binary → Octal | Group 3 bits |
+| Binary → Hexadecimal | Group 4 bits |
+| Octal → Binary | Each digit = 3 bits |
+| Hexadecimal → Binary | Each digit = 4 bits |
+
+## 7. Important Exam Facts
+
+- Binary base = 2.
+- Octal base = 8.
+- Decimal base = 10.
+- Hexadecimal base = 16.
+- 1 Nibble = 4 bits.
+- 1 Byte = 8 bits.
+- 1 Word = CPU-dependent size.
+- 1 KiB = 1024 Bytes.
+- 1 MiB = 1024 KiB.
+- 1 GiB = 1024 MiB.
+- Binary is used internally by computers.
+- Hexadecimal is commonly used in memory addresses and color codes.
+
