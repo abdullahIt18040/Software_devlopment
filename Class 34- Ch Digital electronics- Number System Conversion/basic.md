@@ -1,5 +1,11 @@
 # Number System (Computer Fundamentals)
 
+<img width="912" height="572" alt="image" src="https://github.com/user-attachments/assets/35aa49ca-484f-4401-a4c1-55909824a68e" />
+<img width="454" height="208" alt="image" src="https://github.com/user-attachments/assets/622191cc-035d-4c37-af00-3221f22b740b" />
+
+<img width="924" height="369" alt="image" src="https://github.com/user-attachments/assets/dc0c1a77-3041-4fdc-91b9-c27c4599f9e0" />
+<img width="559" height="362" alt="image" src="https://github.com/user-attachments/assets/f390d236-d367-4a27-9855-103cb6fa1a54" />
+
 ## 1. Definition
 
 A Number System is a method of representing numbers using a set of digits and a base (Radix).
