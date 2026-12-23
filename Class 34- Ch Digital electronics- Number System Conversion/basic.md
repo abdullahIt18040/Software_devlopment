@@ -246,3 +246,7 @@ Range = -128 to +127
 - Binary is used internally by computers.
 - Hexadecimal is commonly used in memory addresses and color codes.
 
+<img width="1029" height="616" alt="image" src="https://github.com/user-attachments/assets/82b79d7c-566a-4f4c-bf58-58d62d5693df" />
+<img width="1007" height="619" alt="image" src="https://github.com/user-attachments/assets/9afcaf1f-15da-4e35-858e-e36a1736bfba" />
+<img width="583" height="364" alt="image" src="https://github.com/user-attachments/assets/55c227d6-9730-499e-aae8-6c03886addad" />
+
