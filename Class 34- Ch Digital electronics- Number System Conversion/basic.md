@@ -15,7 +15,9 @@ A Number System is a method of representing numbers using a set of digits and a 
 <img width="778" height="395" alt="image" src="https://github.com/user-attachments/assets/3a63388b-2a27-4e43-99db-6c3f384f0ed9" />
 ## দশমিকের (Decimal Point) পর প্রতিটি অঙ্ককে ঋণাত্মক ঘাত (-1 থেকে -n) দিয়ে গুণ করতে হয়।
 <img width="824" height="479" alt="image" src="https://github.com/user-attachments/assets/78444c60-8f2a-46e7-8ab7-6815e4c10e8b" />
-<img width="772" height="444" alt="image" src="https://github.com/user-attachments/assets/6cd72484-ce1b-4f4f-bf7f-064503c67381" />
+<img width="694" height="47" alt="image" src="https://github.com/user-attachments/assets/bda60e9d-8c03-49ed-bbcc-68bd6804c5dc" />
+<img width="675" height="485" alt="image" src="https://github.com/user-attachments/assets/08175319-41c9-4dd0-b600-f58d8df64ea8" />
+
 
 ## 2. Types of Number System
 
