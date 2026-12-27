@@ -357,6 +357,7 @@ Here, `1011` represents -5 in 4-bit signed 2's Complement.
 <img width="816" height="463" alt="image" src="https://github.com/user-attachments/assets/4a6caabd-0d2e-41e6-a7fd-38af3a33a88e" />
 <img width="813" height="628" alt="image" src="https://github.com/user-attachments/assets/c30d9509-3688-485a-8f4e-c5177a431eb2" />
 <img width="693" height="365" alt="image" src="https://github.com/user-attachments/assets/9cb9214a-e1dc-44f9-a236-f9a1f98367d8" />
+<img width="922" height="395" alt="image" src="https://github.com/user-attachments/assets/c67db069-0cc0-447d-812d-bf9861b05774" />
 
 ## 1. Introduction
 
