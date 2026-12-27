@@ -1,1 +1,92 @@
-# boolean algebra
+
+
+# Product of Sum (POS) and Sum of Products (SOP) – DLD
+<img width="956" height="549" alt="image" src="https://github.com/user-attachments/assets/2e7f06c0-b540-46ca-87a5-4d164afaaede" />
+
+## 1. Sum of Products (SOP)
+
+**Definition:** In SOP, multiple Product (AND) terms are combined using Sum (OR) operation.
+<img width="647" height="372" alt="image" src="https://github.com/user-attachments/assets/545b059b-9c86-4ba2-9539-0513f30a7f71" />
+
+- Product = AND (.)
+- Sum = OR (+)
+- SOP = AND → OR
+- Based on Minterms (Σ).
+
+**Example:**
+
+\[
+F(A,B)=AB+\bar{A}B
+\]
+
+Explanation:
+- `AB` = Product term (AND).
+- `A'B` = Product term (AND).
+- Both terms are combined using OR (+).
+
+**Logic Gate:** AND gates followed by an OR gate.
+
+---
+
+## 2. Product of Sums (POS)
+
+**Definition:** In POS, multiple Sum (OR) terms are combined using Product (AND) operation.
+<img width="498" height="335" alt="image" src="https://github.com/user-attachments/assets/c04c880b-48ba-4a53-9c0a-9c5fbc0b4018" />
+
+- Sum = OR (+)
+- Product = AND (.)
+- POS = OR → AND
+- Based on Maxterms (Π).
+
+**Example:**
+
+\[
+F(A,B)=(A+B)(\bar{A}+B)
+\]
+
+Explanation:
+- `(A+B)` = Sum term (OR).
+- `(A'+B)` = Sum term (OR).
+- Both terms are combined using AND (.).
+
+**Logic Gate:** OR gates followed by an AND gate.
+
+---
+
+## 3. Difference Between SOP and POS
+
+| Topics | SOP | POS |
+|---|---|---|
+| Full Form | Sum of Products | Product of Sums |
+| First Operation | AND | OR |
+| Second Operation | OR | AND |
+| Gate Sequence | AND → OR | OR → AND |
+| Boolean Terms | Product Terms | Sum Terms |
+| Based On | Minterms | Maxterms |
+| Symbol | Σ (Sigma) | Π (Pi) |
+
+---
+<img width="663" height="398" alt="image" src="https://github.com/user-attachments/assets/43153526-a425-4f49-b8f7-4a110b3e358d" />
+<img width="657" height="411" alt="image" src="https://github.com/user-attachments/assets/51020b0a-0d25-4e07-97ef-1fe0d851317a" />
+<img width="429" height="251" alt="image" src="https://github.com/user-attachments/assets/6ee0c217-6a2f-4dc3-94e3-bf3ff27970e4" />
+
+## 4. Easy Tricks to Remember
+
+**SOP:**
+- First AND, then OR.
+- Multiplication before Addition.
+- Example: `AB + CD`
+
+**POS:**
+- First OR, then AND.
+- Addition before Multiplication.
+- Example: `(A+B)(C+D)`
+
+---
+সহজভাবে: Boolean expression-কে simplify করে সবচেয়ে কম AND ও OR operation দিয়ে প্রকাশ করাকে Minimal SOP Form বলে।
+<img width="501" height="154" alt="image" src="https://github.com/user-attachments/assets/2fd843fa-a396-481a-b8b2-5d06adcd839c" />
+
+<img width="869" height="490" alt="image" src="https://github.com/user-attachments/assets/6d04d5cf-bf71-446b-b7f0-160bed2d27b7" />
+<img width="1013" height="454" alt="image" src="https://github.com/user-attachments/assets/fee7486f-784f-4dd9-a393-09f9021f504a" />
+<img width="515" height="346" alt="image" src="https://github.com/user-attachments/assets/22c15c7e-2279-4190-ba5f-75fd8e0fc0d8" />
+
