@@ -89,7 +89,9 @@ Explanation:
 <img width="869" height="490" alt="image" src="https://github.com/user-attachments/assets/6d04d5cf-bf71-446b-b7f0-160bed2d27b7" />
 <img width="1013" height="454" alt="image" src="https://github.com/user-attachments/assets/fee7486f-784f-4dd9-a393-09f9021f504a" />
 <img width="975" height="541" alt="image" src="https://github.com/user-attachments/assets/f456b6e3-3378-40b7-8877-75d1160f8c86" />
+
 ## SUM of PRODUCT(SOP) can be represent 3 wayas theses wayes.
+
 <img width="999" height="231" alt="image" src="https://github.com/user-attachments/assets/a31e9cbf-2dba-451d-a422-ba0842303f59" />
 
 ## PRODUCT of sum (pos) can be represent 2 wayas theses wayes.
