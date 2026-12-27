@@ -344,7 +344,19 @@ Here, `1011` represents -5 in 4-bit signed 2's Complement.
 | -3 | 1100 | 1101 |
 
 ## FOR 8 bit register 
+
+<img width="909" height="324" alt="image" src="https://github.com/user-attachments/assets/f09e5d26-f3a9-4645-8022-96ab71845e19" />
+
 <img width="955" height="587" alt="image" src="https://github.com/user-attachments/assets/3c9f015f-d7ec-4e16-b99b-15e21f8c847a" />
+
+<img width="1009" height="438" alt="image" src="https://github.com/user-attachments/assets/a378261d-678f-4d53-b539-de8a544d71dc" />
+
+<img width="951" height="377" alt="image" src="https://github.com/user-attachments/assets/8f0c0911-e44c-40f1-9786-a778b23c4d95" />
+
+<img width="992" height="482" alt="image" src="https://github.com/user-attachments/assets/ac6a47ad-10d7-46db-901a-95c4261760b1" />
+<img width="816" height="463" alt="image" src="https://github.com/user-attachments/assets/4a6caabd-0d2e-41e6-a7fd-38af3a33a88e" />
+<img width="813" height="628" alt="image" src="https://github.com/user-attachments/assets/c30d9509-3688-485a-8f4e-c5177a431eb2" />
+<img width="693" height="365" alt="image" src="https://github.com/user-attachments/assets/9cb9214a-e1dc-44f9-a236-f9a1f98367d8" />
 
 ## 1. Introduction
 
