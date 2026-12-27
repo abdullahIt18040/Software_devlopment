@@ -270,11 +270,81 @@ Explanation:
 - [ ] Hexadecimal Fractional Addition
 - [ ] 
 # Subtraction of Different Number Systems (With Fractions)
-
-**Exam Tip:** FOR Subbstration  when 1st number is greater then 2 nd number then add  the base of the number 1st number , carry 1.carry add left  side next 2nd number
+(a-b)= R 
+**Exam Tip:** FOR Subbstration  when 1st number (a)  is greater then 2 nd number(b) then add  the base of the number 1st number , carry 1.carry add left  side next 2nd (b) number
  <img width="1249" height="455" alt="image" src="https://github.com/user-attachments/assets/1647ee66-86bc-472b-8701-e4d89d66f143" />
 
+# Register (Short Note)
+Register is a small, high-speed  memory location inside the CPU used to temporarily store data, instructions, and addresses during processing.
 
+<img width="808" height="431" alt="image" src="https://github.com/user-attachments/assets/a620e123-3899-4b07-b280-5e114ce1ab81" />
+
+# 1's Complement and 2's Complement
+
+## 1. 1's Complement
+
+**Definition:** 1's Complement is obtained by changing every `0` to `1` and every `1` to `0`.
+
+**Rule:**
+- 0 → 1
+- 1 → 0
+
+**Example:** Find 1's Complement of `0101`.
+
+```text
+Original:       0101
+1's Complement: 1010
+```
+
+Result = `1010`
+
+## 2. 2's Complement
+
+**Definition:** 2's Complement is obtained by adding `1` to the 1's Complement.
+
+**Formula:**
+
+```text
+
+2's Complement = 1's Complement + 1
+
+```
+
+**Example:** Find 2's Complement of `0101`.
+
+```text
+Original:       0101
+1's Complement: 1010
+Add 1:          0001
+                ----
+2's Complement: 1011
+```
+
+Result = `1011`
+
+Here, `1011` represents -5 in 4-bit signed 2's Complement.
+
+## 3. Difference Between 1's and 2's Complement
+
+| Feature | 1's Complement | 2's Complement |
+|---|---|---|
+| Method | Flip all bits | Flip all bits + 1 |
+| Positive 5 | 0101 | 0101 |
+| Negative 5 | 1010 | 1011 |
+| Zero representation | Two (+0 and -0) | One (0) |
+| Usage | Older representation | Commonly used in modern computers |
+
+## 4. Binary Representation (4-bit)
+
+| Decimal | 1's Complement | 2's Complement |
+|---|---|---|
+| +5 | 0101 | 0101 |
+| -5 | 1010 | 1011 |
+| +3 | 0011 | 0011 |
+| -3 | 1100 | 1101 |
+
+## FOR 8 bit register 
+<img width="955" height="587" alt="image" src="https://github.com/user-attachments/assets/3c9f015f-d7ec-4e16-b99b-15e21f8c847a" />
 
 ## 1. Introduction
 
