@@ -268,5 +268,292 @@ Explanation:
 - [ ] Decimal Fractional Addition
 - [ ] Hexadecimal Integer Addition
 - [ ] Hexadecimal Fractional Addition
+- [ ] 
+# Subtraction of Different Number Systems (With Fractions)
 
-**Exam Tip:** Always remember that carry depends on the base of the number system, not on base 10 alone.
+**Exam Tip:** FOR Subbstration  when 1st number is greater then 2 nd number then add  the base of the number 1st number , carry 1.carry add left  side next 2nd number
+ <img width="1249" height="455" alt="image" src="https://github.com/user-attachments/assets/1647ee66-86bc-472b-8701-e4d89d66f143" />
+
+
+
+## 1. Introduction
+
+Subtraction is the process of finding the difference between two numbers.
+
+There are four major number systems:
+
+1. Binary (Base 2)
+2. Octal (Base 8)
+3. Decimal (Base 10)
+4. Hexadecimal (Base 16)
+
+## 2. Basic Subtraction Rules
+
+| Number System | Base | Borrow Value |
+|---|---:|---:|
+| Binary | 2 | 2 |
+| Octal | 8 | 8 |
+| Decimal | 10 | 10 |
+| Hexadecimal | 16 | 16 |
+
+**Important Rules:**
+
+- Binary: Borrow = 2
+- Octal: Borrow = 8
+- Decimal: Borrow = 10
+- Hexadecimal: Borrow = 16
+
+For fractional subtraction, always align the radix points before subtraction.
+
+---
+
+## 3. Binary Subtraction (Base 2)
+
+Binary uses only two digits: `0` and `1`.
+
+### Basic Rules
+
+| Operation | Result |
+|---|---|
+| 0 - 0 | 0 |
+| 1 - 0 | 1 |
+| 1 - 1 | 0 |
+| 0 - 1 | 1 (Borrow 1) |
+
+### Example 1: Binary Integer Subtraction
+
+```text
+     1101
+   - 0101
+   -------
+     1000
+```
+
+Result:
+
+`(1101)₂ - (0101)₂ = (1000)₂`
+
+### Example 2: Binary Fractional Subtraction
+
+```text
+      101.10
+    - 010.01
+    --------
+       011.01
+```
+
+Result:
+
+`(101.10)₂ - (010.01)₂ = (11.01)₂`
+
+Explanation:
+
+- Fractional part: `.10 - .01 = .01`
+- Integer part: `101 - 010 = 011`
+
+### Example 3: Binary Fractional Subtraction with Borrow
+
+```text
+      100.00
+    - 000.01
+    --------
+       011.11
+```
+
+Result:
+
+`(100.00)₂ - (000.01)₂ = (11.11)₂`
+
+---
+
+## 4. Octal Subtraction (Base 8)
+
+Octal uses digits from `0` to `7`.
+
+### Important Rule
+
+When borrowing, add 8 to the current digit.
+
+### Example 1: Octal Integer Subtraction
+
+```text
+      57
+    - 26
+    ----
+      31
+```
+
+Result:
+
+`(57)₈ - (26)₈ = (31)₈`
+
+### Example 2: Octal Fractional Subtraction
+
+```text
+      25.6
+    - 12.4
+    ------
+      13.2
+```
+
+Result:
+
+`(25.6)₈ - (12.4)₈ = (13.2)₈`
+
+### Example 3: Octal Fractional Subtraction with Borrow
+
+```text
+      20.3
+    - 07.5
+    ------
+      10.6
+```
+
+Result:
+
+`(20.3)₈ - (07.5)₈ = (10.6)₈`
+
+Explanation:
+
+- Fractional part: 3 - 5 requires borrowing.
+- Borrow 1 from the integer part: 3 + 8 = 11.
+- 11 - 5 = 6.
+- Integer part becomes 17₈.
+- 17₈ - 7₈ = 10₈.
+
+---
+
+## 5. Decimal Subtraction (Base 10)
+
+Decimal uses digits from `0` to `9`.
+
+### Important Rule
+
+When borrowing, add 10 to the current digit.
+
+### Example 1: Decimal Integer Subtraction
+
+```text
+       257
+     - 186
+     -----
+        71
+```
+
+Result:
+
+`(257)₁₀ - (186)₁₀ = (71)₁₀`
+
+### Example 2: Decimal Fractional Subtraction
+
+```text
+       25.75
+     - 12.50
+     -------
+       13.25
+```
+
+Result:
+
+`(25.75)₁₀ - (12.50)₁₀ = (13.25)₁₀`
+
+### Example 3: Decimal Fractional Subtraction with Borrow
+
+```text
+       20.30
+     - 07.50
+     -------
+       12.80
+```
+
+Result:
+
+`(20.30)₁₀ - (07.50)₁₀ = (12.80)₁₀`
+
+Explanation:
+
+- 0 - 0 = 0 (hundredths).
+- 3 - 5 requires borrowing.
+- Borrow 1 from 20: 3 + 10 = 13.
+- 13 - 5 = 8.
+- Integer part: 19 - 7 = 12.
+
+---
+
+## 6. Hexadecimal Subtraction (Base 16)
+
+Hexadecimal uses digits from `0` to `9` and `A` to `F`.
+
+### Hexadecimal Conversion Table
+
+| Hexadecimal | Decimal |
+|---|---:|
+| A | 10 |
+| B | 11 |
+| C | 12 |
+| D | 13 |
+| E | 14 |
+| F | 15 |
+
+### Important Rule
+
+When borrowing, add 16 to the current digit.
+
+### Example 1: Hexadecimal Integer Subtraction
+
+```text
+       2A
+     - 1F
+     ----
+       0B
+```
+
+Result:
+
+`(2A)₁₆ - (1F)₁₆ = (0B)₁₆`
+
+### Example 2: Hexadecimal Fractional Subtraction
+
+```text
+       2A.F
+     - 1B.8
+     ------
+        F.7
+```
+
+Result:
+
+`(2A.F)₁₆ - (1B.8)₁₆ = (F.7)₁₆`
+
+Explanation:
+
+- F (15) - 8 = 7.
+- A (10) - B (11) requires borrowing.
+- Borrow 1 from 2: A + 16 = 26.
+- 26 - 11 = 15 = F.
+- 1 - 1 = 0.
+
+### Example 3: Hexadecimal Fractional Subtraction with Borrow
+
+```text
+       20.3
+     - 07.8
+     ------
+       18.B
+```
+
+Result:
+
+`(20.3)₁₆ - (07.8)₁₆ = (18.B)₁₆`
+
+Explanation:
+
+- 3 - 8 requires borrowing.
+- Borrow 1 from the integer part: 3 + 16 = 19.
+- 19 - 8 = 11 = B.
+- Integer part becomes 1F₁₆.
+- 1F₁₆ - 07₁₆ = 18₁₆.
+
+---
+
+
