@@ -102,6 +102,6 @@ For 2 variable left side 1 variable so 2^v = 2^1 =2 , 00,10, right side o 1 vari
 
 <img width="1133" height="598" alt="image" src="https://github.com/user-attachments/assets/8b9dd348-251e-46d1-8fb2-a30da7ce74e6" />
 For 4 variable left side 1 variable so 2^v = 2^1 =2 (0-1), 00,10, right side o 2 variable so 2^2 =4(0-3) 00,01,10,11
-
+ SOP  e  A=1 and A^ bar = 0
 <img width="1176" height="575" alt="image" src="https://github.com/user-attachments/assets/45c2f163-92bf-4a1e-9e70-2184c0725db4" />
 
