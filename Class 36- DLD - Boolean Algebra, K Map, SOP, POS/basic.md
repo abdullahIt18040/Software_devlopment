@@ -105,7 +105,8 @@ For 4 variable left side 1 variable so 2^v = 2^1 =2 (0-1), 00,10, right side o 2
  SOP  e  A=1 and A^ bar = 0
 <img width="1176" height="575" alt="image" src="https://github.com/user-attachments/assets/45c2f163-92bf-4a1e-9e70-2184c0725db4" />
 <img width="1056" height="396" alt="image" src="https://github.com/user-attachments/assets/e0c5e6b4-5253-48a0-a4ef-7eb94f80b59d" />
+<img width="1037" height="461" alt="image" src="https://github.com/user-attachments/assets/75763d92-d53c-4157-b33f-76860dc6aa7f" />
+
 if 1 element contain only one group .then single element create group
 <img width="764" height="479" alt="image" src="https://github.com/user-attachments/assets/c053340c-ce44-43ad-9e2f-16bdc4beb005" />
 
-<img width="1037" height="461" alt="image" src="https://github.com/user-attachments/assets/75763d92-d53c-4157-b33f-76860dc6aa7f" />
