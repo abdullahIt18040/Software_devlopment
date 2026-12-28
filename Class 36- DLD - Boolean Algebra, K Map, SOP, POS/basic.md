@@ -97,3 +97,8 @@ Explanation:
 ## PRODUCT of sum (pos) can be represent 2 wayas theses wayes.
 
 <img width="994" height="539" alt="image" src="https://github.com/user-attachments/assets/9b02513f-d9d6-4dce-b419-2355fe3c2d18" />
+<img width="1028" height="467" alt="image" src="https://github.com/user-attachments/assets/e397dede-a221-46e8-aaa3-b21a3d3e28bf" />
+<img width="1133" height="598" alt="image" src="https://github.com/user-attachments/assets/8b9dd348-251e-46d1-8fb2-a30da7ce74e6" />
+
+<img width="1176" height="575" alt="image" src="https://github.com/user-attachments/assets/45c2f163-92bf-4a1e-9e70-2184c0725db4" />
+
