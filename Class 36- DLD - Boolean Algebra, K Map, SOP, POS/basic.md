@@ -117,6 +117,7 @@ if 1 element contain only one group .then single element create group
 
 common gula nibo
 <img width="951" height="521" alt="image" src="https://github.com/user-attachments/assets/32eb1cc9-b6bb-4c47-9440-9b224003ef0a" />
+<img width="903" height="485" alt="image" src="https://github.com/user-attachments/assets/5950bff3-c610-4bbf-824c-03cd4bcc23f9" />
 
 ![Uploading image.png…]()
 
