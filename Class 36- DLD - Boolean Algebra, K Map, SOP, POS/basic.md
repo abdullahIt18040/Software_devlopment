@@ -113,10 +113,10 @@ if 1 element contain only one group .then single element create group
 <img width="902" height="390" alt="image" src="https://github.com/user-attachments/assets/bd0bf512-7f99-44c2-9076-b91ea8065166" />
 
 <img width="875" height="459" alt="image" src="https://github.com/user-attachments/assets/eaeb3fa2-4e5a-492e-aab7-cab0bcb7e415" />
-<img width="951" height="521" alt="image" src="https://github.com/user-attachments/assets/2ebc324d-d0b6-4b63-a0ec-a15f470ac5f2" />
+<img width="913" height="479" alt="image" src="https://github.com/user-attachments/assets/61a4e302-bfad-4980-8b53-79648a8d2a25" />
+
 common gula nibo
 <img width="951" height="521" alt="image" src="https://github.com/user-attachments/assets/32eb1cc9-b6bb-4c47-9440-9b224003ef0a" />
-<img width="913" height="479" alt="image" src="https://github.com/user-attachments/assets/61a4e302-bfad-4980-8b53-79648a8d2a25" />
 
 ![Uploading image.png…]()
 
