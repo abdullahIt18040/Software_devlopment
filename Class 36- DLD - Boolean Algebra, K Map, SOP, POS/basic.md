@@ -110,3 +110,10 @@ For 4 variable left side 1 variable so 2^v = 2^1 =2 (0-1), 00,10, right side o 2
 if 1 element contain only one group .then single element create group
 <img width="764" height="479" alt="image" src="https://github.com/user-attachments/assets/c053340c-ce44-43ad-9e2f-16bdc4beb005" />
 
+<img width="902" height="390" alt="image" src="https://github.com/user-attachments/assets/bd0bf512-7f99-44c2-9076-b91ea8065166" />
+
+<img width="875" height="459" alt="image" src="https://github.com/user-attachments/assets/eaeb3fa2-4e5a-492e-aab7-cab0bcb7e415" />
+![Uploading image.png…]()
+
+
+
