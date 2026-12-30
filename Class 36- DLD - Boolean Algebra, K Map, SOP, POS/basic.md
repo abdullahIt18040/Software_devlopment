@@ -122,5 +122,11 @@ common gula nibo
 <img width="786" height="496" alt="image" src="https://github.com/user-attachments/assets/369a1878-689c-4ca5-86db-ccb5ef38674a" />
 <img width="955" height="532" alt="image" src="https://github.com/user-attachments/assets/158c1057-16db-47a6-936f-6029c14a05d1" />
 
+When all box value 1 for 2,3,4,etc  variable  result is 1
+<img width="569" height="320" alt="image" src="https://github.com/user-attachments/assets/67468d69-feb9-410a-bcdf-f08fc87aba99" />
+##  solve it 
+ <img width="776" height="388" alt="image" src="https://github.com/user-attachments/assets/9e2072af-aa0c-4e66-9a65-dda018f47b09" />
+
+
 ![Uploading image.png…]()
 
