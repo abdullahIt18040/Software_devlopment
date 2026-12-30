@@ -158,6 +158,7 @@ When all box value 1 for 2,3,4,etc  variable  result is 1
 
 ## Q2: Solve this
 <img width="787" height="397" alt="image" src="https://github.com/user-attachments/assets/df10ca5d-191e-46ed-a8f9-dac071e5b819" />
+<img width="1053" height="573" alt="image" src="https://github.com/user-attachments/assets/07f73b94-9bf0-40b7-8886-649bd97257ab" />
 
 ![Uploading image.png…]()
 
