@@ -95,9 +95,11 @@ Explanation:
 <img width="999" height="231" alt="image" src="https://github.com/user-attachments/assets/a31e9cbf-2dba-451d-a422-ba0842303f59" />
 
 ## PRODUCT of sum (pos) can be represent 2 wayas theses wayes.
-<img width="843" height="602" alt="image" src="https://github.com/user-attachments/assets/1dff4308-b834-4c95-8e32-7ba21e1109f4" />
 
 <img width="994" height="539" alt="image" src="https://github.com/user-attachments/assets/9b02513f-d9d6-4dce-b419-2355fe3c2d18" />
+
+<img width="843" height="602" alt="image" src="https://github.com/user-attachments/assets/1dff4308-b834-4c95-8e32-7ba21e1109f4" />
+
 <img width="1028" height="467" alt="image" src="https://github.com/user-attachments/assets/e397dede-a221-46e8-aaa3-b21a3d3e28bf" />
 For 2 variable left side 1 variable so 2^v = 2^1 =2 , 00,10, right side o 1 variable so 2^1 =2 00,01
 
