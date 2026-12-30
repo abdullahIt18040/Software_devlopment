@@ -98,7 +98,6 @@ Explanation:
 
 <img width="994" height="539" alt="image" src="https://github.com/user-attachments/assets/9b02513f-d9d6-4dce-b419-2355fe3c2d18" />
 
-<img width="843" height="602" alt="image" src="https://github.com/user-attachments/assets/1dff4308-b834-4c95-8e32-7ba21e1109f4" />
 
 <img width="1028" height="467" alt="image" src="https://github.com/user-attachments/assets/e397dede-a221-46e8-aaa3-b21a3d3e28bf" />
 For 2 variable left side 1 variable so 2^v = 2^1 =2 , 00,10, right side o 1 variable so 2^1 =2 00,01
@@ -106,6 +105,7 @@ For 2 variable left side 1 variable so 2^v = 2^1 =2 , 00,10, right side o 1 vari
 <img width="1133" height="598" alt="image" src="https://github.com/user-attachments/assets/8b9dd348-251e-46d1-8fb2-a30da7ce74e6" />
 For 4 variable left side 1 variable so 2^v = 2^1 =2 (0-1), 00,10, right side o 2 variable so 2^2 =4(0-3) 00,01,10,11
  SOP  e  A=1 and A^ bar = 0
+<img width="843" height="602" alt="image" src="https://github.com/user-attachments/assets/1dff4308-b834-4c95-8e32-7ba21e1109f4" />
 
  <img width="1047" height="438" alt="image" src="https://github.com/user-attachments/assets/8c0f1c35-1f35-490a-974b-4184bd6e64a1" />
 
