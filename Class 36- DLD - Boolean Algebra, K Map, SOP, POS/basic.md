@@ -95,6 +95,7 @@ Explanation:
 <img width="999" height="231" alt="image" src="https://github.com/user-attachments/assets/a31e9cbf-2dba-451d-a422-ba0842303f59" />
 
 ## PRODUCT of sum (pos) can be represent 2 wayas theses wayes.
+<img width="843" height="602" alt="image" src="https://github.com/user-attachments/assets/1dff4308-b834-4c95-8e32-7ba21e1109f4" />
 
 <img width="994" height="539" alt="image" src="https://github.com/user-attachments/assets/9b02513f-d9d6-4dce-b419-2355fe3c2d18" />
 <img width="1028" height="467" alt="image" src="https://github.com/user-attachments/assets/e397dede-a221-46e8-aaa3-b21a3d3e28bf" />
@@ -103,11 +104,19 @@ For 2 variable left side 1 variable so 2^v = 2^1 =2 , 00,10, right side o 1 vari
 <img width="1133" height="598" alt="image" src="https://github.com/user-attachments/assets/8b9dd348-251e-46d1-8fb2-a30da7ce74e6" />
 For 4 variable left side 1 variable so 2^v = 2^1 =2 (0-1), 00,10, right side o 2 variable so 2^2 =4(0-3) 00,01,10,11
  SOP  e  A=1 and A^ bar = 0
+
+ <img width="1047" height="438" alt="image" src="https://github.com/user-attachments/assets/8c0f1c35-1f35-490a-974b-4184bd6e64a1" />
+
 <img width="1176" height="575" alt="image" src="https://github.com/user-attachments/assets/45c2f163-92bf-4a1e-9e70-2184c0725db4" />
 <img width="1056" height="396" alt="image" src="https://github.com/user-attachments/assets/e0c5e6b4-5253-48a0-a4ef-7eb94f80b59d" />
 <img width="1037" height="461" alt="image" src="https://github.com/user-attachments/assets/75763d92-d53c-4157-b33f-76860dc6aa7f" />
 
-if 1 element contain only one group .then single element create group
+## if 1 element contain only one group .then single element create group
+## how many way can create group
+<img width="822" height="297" alt="image" src="https://github.com/user-attachments/assets/5adde3ee-409d-4be7-a8b8-be3ca11f548f" />
+<img width="922" height="218" alt="image" src="https://github.com/user-attachments/assets/400cf8a8-f942-4ad3-9319-1e1dc4d2f427" />
+
+
 <img width="764" height="479" alt="image" src="https://github.com/user-attachments/assets/c053340c-ce44-43ad-9e2f-16bdc4beb005" />
 
 <img width="902" height="390" alt="image" src="https://github.com/user-attachments/assets/bd0bf512-7f99-44c2-9076-b91ea8065166" />
@@ -126,6 +135,17 @@ When all box value 1 for 2,3,4,etc  variable  result is 1
 <img width="569" height="320" alt="image" src="https://github.com/user-attachments/assets/67468d69-feb9-410a-bcdf-f08fc87aba99" />
 ##  solve it 
  <img width="776" height="388" alt="image" src="https://github.com/user-attachments/assets/9e2072af-aa0c-4e66-9a65-dda018f47b09" />
+
+## NOW SOP then POS
+## Sop
+<img width="829" height="426" alt="image" src="https://github.com/user-attachments/assets/b5682d90-b51c-428a-9e40-e449a53400b3" />
+<img width="843" height="602" alt="image" src="https://github.com/user-attachments/assets/ce6e7a8b-f4c3-4ec1-afdb-c3e961ba6e37" />
+
+## POS: 
+<img width="1051" height="533" alt="image" src="https://github.com/user-attachments/assets/881da4b0-14a8-4eb4-92b2-95ce9b4aaf9c" />
+
+<img width="786" height="373" alt="image" src="https://github.com/user-attachments/assets/14b59e72-02aa-47bf-b42e-2a26d1c0340b" />
+<img width="772" height="520" alt="image" src="https://github.com/user-attachments/assets/d5d30f1d-aba5-4a33-b69e-ca529b3dcc7e" />
 
 
 ![Uploading image.png…]()
