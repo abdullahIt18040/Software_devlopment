@@ -149,6 +149,12 @@ When all box value 1 for 2,3,4,etc  variable  result is 1
 <img width="786" height="373" alt="image" src="https://github.com/user-attachments/assets/14b59e72-02aa-47bf-b42e-2a26d1c0340b" />
 <img width="772" height="520" alt="image" src="https://github.com/user-attachments/assets/d5d30f1d-aba5-4a33-b69e-ca529b3dcc7e" />
 
+## Solve this equition using k-map
+<img width="591" height="91" alt="image" src="https://github.com/user-attachments/assets/8213bd26-0a24-4661-b1e5-b77bb87c6e4f" />
+<img width="795" height="334" alt="image" src="https://github.com/user-attachments/assets/e5340011-4b62-4949-9767-d5e4b5106bda" />
+<img width="823" height="329" alt="image" src="https://github.com/user-attachments/assets/80a03c46-03a7-43ed-ac44-8948a7c8695b" />
+
+
 
 ![Uploading image.png…]()
 
