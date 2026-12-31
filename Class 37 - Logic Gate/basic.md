@@ -250,6 +250,8 @@ NAND and NOR are called Universal Gates.
 <img width="1050" height="430" alt="image" src="https://github.com/user-attachments/assets/d22adab9-1054-4f1b-9068-fc5d2fd4a5af" />
 
 <img width="1252" height="699" alt="image" src="https://github.com/user-attachments/assets/f41f7ec2-62ae-48a0-8494-ba74e601ad10" />
+<img width="923" height="483" alt="image" src="https://github.com/user-attachments/assets/2f7209df-adb4-4e83-aa35-67aa6359e68c" />
+<img width="535" height="729" alt="image" src="https://github.com/user-attachments/assets/7bf708fe-7703-44a9-b148-c2c4ad51b327" />
 
 ## 9. Applications of Logic Gates
 
