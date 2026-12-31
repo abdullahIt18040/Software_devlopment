@@ -4,6 +4,7 @@
 
 An Encoder is a combinational logic circuit that converts 2^n input lines into n output lines.
 <img width="786" height="658" alt="image" src="https://github.com/user-attachments/assets/c316ab37-843b-4311-adf6-5296bb3a9806" />
+<img width="944" height="503" alt="image" src="https://github.com/user-attachments/assets/ed277cce-0845-489f-8f6a-f62588b23b64" />
 
 <img width="884" height="498" alt="image" src="https://github.com/user-attachments/assets/90a1b3b3-2d7a-444e-bcde-139f5717c097" />
 <img width="988" height="491" alt="image" src="https://github.com/user-attachments/assets/36c4021d-9b9c-4e65-9b8d-9bb053a06b91" />
