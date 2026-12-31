@@ -226,7 +226,7 @@ NAND and NOR are called Universal Gates.
 ### Double Complement Law
 - (A')' = A
 
-### De Morgan's Laws
+### De Morgan's Laws we used it when we transfer from to another gate such as AND to OR ,OR to NOR vise versa
 - (A · B)' = A' + B'
 - (A + B)' = A' · B'
 
@@ -238,6 +238,19 @@ NAND and NOR are called Universal Gates.
 | Same inputs → 0 | Different inputs → 0 |
 | Used in adders | Used in equality comparators |
 
+## 8. NAND and NOR are called Universal Gates.
+
+
+<img width="1143" height="663" alt="image" src="https://github.com/user-attachments/assets/c82bd20a-fb73-44fa-87a7-1b9cec2abc54" />
+<img width="991" height="664" alt="image" src="https://github.com/user-attachments/assets/1f7311ec-db6e-4067-9196-50f962840d87" />
+
+<img width="1157" height="664" alt="image" src="https://github.com/user-attachments/assets/33a55c7b-03e6-432b-9f2c-6afb829edbef" />
+<img width="1126" height="565" alt="image" src="https://github.com/user-attachments/assets/ec305895-bbfd-4a9b-9764-8f7f94194ec2" />
+<img width="1126" height="565" alt="image" src="https://github.com/user-attachments/assets/2f651d15-5593-471c-a634-367ce82a31a6" />
+<img width="1050" height="430" alt="image" src="https://github.com/user-attachments/assets/d22adab9-1054-4f1b-9068-fc5d2fd4a5af" />
+
+<img width="1252" height="699" alt="image" src="https://github.com/user-attachments/assets/f41f7ec2-62ae-48a0-8494-ba74e601ad10" />
+
 ## 9. Applications of Logic Gates
 
 - CPU and ALU
@@ -248,31 +261,6 @@ NAND and NOR are called Universal Gates.
 - Digital Counters
 - Memory Circuits
 
-## 10. Important Job Exam Points
 
-- Total basic logic gates = 7.
-- Universal Gates = NAND and NOR.
-- AND Gate gives 1 when all inputs are 1.
-- OR Gate gives 1 when any input is 1.
-- NOT Gate is also called an Inverter.
-- XOR Gate gives 1 for different inputs.
-- XNOR Gate gives 1 for identical inputs.
-- NAND = NOT + AND.
-- NOR = NOT + OR.
-- Logic Gates operate on binary values (0 and 1).
-
-## 11. Quick Revision
-
-| Gate | Remember |
-|---|---|
-| AND | All 1 → Output 1 |
-| OR | Any 1 → Output 1 |
-| NOT | Reverse input |
-| NAND | Opposite of AND |
-| NOR | Opposite of OR |
-| XOR | Different → 1 |
-| XNOR | Same → 1 |
-
-**Remember:** NAND and NOR are Universal Gates.
 
 **Logic Gates are the fundamental building blocks of Digital Electronics.**
